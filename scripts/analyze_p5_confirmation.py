@@ -69,7 +69,14 @@ def load_stream(path, snr, seeds, arms, frames, windows):
     return sums
 
 
+ONLINE = 'recursive_pilot_ar1'
+FROZEN = 'frozen_acquisition'
+CURRENT = 'current_pilot_aged_ar1'
+
+
 def session_metrics(sums, snr, seed, arms, windows):
+    if set(arms) != {ONLINE, FROZEN, CURRENT}:
+        raise ValueError(f'未预期的臂集合：{sorted(arms)}')
     window_ber = {}
     for arm in arms:
         window_ber[arm] = {
@@ -79,7 +86,7 @@ def session_metrics(sums, snr, seed, arms, windows):
     for arm, values in window_ber.items():
         if not all(math.isfinite(v['ber']) for v in values.values()):
             raise ValueError(f'非法 BER：{snr} {seed} {arm}')
-    O, F, B = arms
+    O, F, B = ONLINE, FROZEN, CURRENT
     own = window_ber[O]['plateau']['ber'] - window_ber[O]['early']['ber']
     adv_frozen = ((window_ber[F]['plateau']['ber'] - window_ber[O]['plateau']['ber'])
                   - (window_ber[F]['early']['ber'] - window_ber[O]['early']['ber']))

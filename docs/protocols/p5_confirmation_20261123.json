@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "description": "P5 独立确认：四 SNR、三臂（acquisition Frozen / 匹配老化当前 Pilot / 递归 Pilot），11719 帧，多轨迹分层 balanced seeds。",
-  "status": "running",
+  "status": "completed",
   "date": "2026-11-23",
   "purpose": "confirmation",
   "manifest": "docs/protocols/p5_confirmation_manifest_draft_20261123.json",
@@ -672,5 +672,7 @@
     "neural_forwards"
   ],
   "launched_utc": "2026-11-23T02:42:00Z",
-  "wrapper": "scripts/run_p5_confirmation_20261123.ps1"
+  "wrapper": "scripts/run_p5_confirmation_20261123.ps1",
+  "completed_utc": "2026-11-29T07:35:56Z",
+  "result_summary": "四 SNR 相对匹配当前 Pilot 增量确认；0/5 dB 自身改善与保持未确认。"
 }

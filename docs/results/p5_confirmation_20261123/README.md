@@ -1,6 +1,22 @@
-# P5 四 SNR 独立确认（运行中）
+# P5 四 SNR 独立确认（已完成）
 
-状态：**running**，2026-11-23 10:42 启动。协议与判据见 [`docs/protocols/p5_confirmation_20261123.json`](../../protocols/p5_confirmation_20261123.json) 和 [P5 框架草案](../../protocols/p5_confirmation_framework_draft_20261123.md)。
+状态：**completed**，2026-11-23 10:42 启动，2026-11-29 07:35 完成。协议与判据见 [`docs/protocols/p5_confirmation_20261123.json`](../../protocols/p5_confirmation_20261123.json) 和 [P5 框架草案](../../protocols/p5_confirmation_framework_draft_20261123.md)。
+
+## 最终结果（2026-11-29）
+
+- 审计：四组 `completed`，共 18,527,739 行，帧/臂/波形配对与有限值检查 0 问题（[audit.json](audit.json)）。
+- **主族确认**：四 SNR 相对匹配当前 Pilot 的增量均为正，Holm p ≤ 1.3e-27。均值（0/5/10/15 dB）：
+  +0.01213 / +0.01012 / +0.00494 / +0.00069。
+- **次族未确认**：0/5 dB 自身改善（最小效应 0.005 绝对）未通过；观测自身变化为 +0.00152 / +0.00342（正值表示 BER 上升），Holm p = 1。
+- **保持未确认**：TOST 在四个 SNR 均未达到等价，p = 0.263 / 0.347 / 0.982 / 0.992（Holm = 1）；区间宽度大于边界。
+- **绝对 BER**（session 均值，early/plateau/late/hold）：
+  - 递归 Pilot：0.1268/0.1284/0.1255/0.1277（0 dB），0.0360/0.0395/0.0401/0.0405（5 dB），0.00442/0.00507/0.00527/0.00577（10 dB），0.00071/0.00088/0.00091/0.00091（15 dB）；
+  - 当前 Pilot 与 Frozen 在各 SNR 均显著更差，Frozen 晚段退化最大。
+- 递归 Pilot 的绝对 BER 全 SNR 最低，但自身 early→plateau 略升；相对当前 Pilot 的优势扩大因此成立，而“四 SNR 自身改善/饱和保持”目标仍未达成。
+- 相对 Frozen 的优势（描述）为 +0.0393/+0.0544/+0.0619/+0.0521，主要由 Frozen 退化放大，不替代自身改善。
+- 分析脚本首次版本按数组顺序映射臂，发布前发现并修正为显式映射；错误结果未进入报告（[REPORT.md](REPORT.md) 已注明）。
+
+完整报告：[REPORT.md](REPORT.md)；统计：[analysis.json](analysis.json)；协议：[p5_confirmation_20261123.json](../../protocols/p5_confirmation_20261123.json)。
 
 ## 设计
 
