@@ -54,6 +54,10 @@ P5 确认已完成并通过完整性审计：四组 `completed`，18,527,739 行
 
 结论：**递归 Pilot 的“相对当前 Pilot 增量”已获独立确认；更强的主张（四 SNR 自身改善、饱和保持）未获确认。** 报告见[P5 归档](results/p5_confirmation_20261123/REPORT.md)，统计与审计见同目录 `analysis.json`/`audit.json`；原始 JSONL 仅本地保留。
 
+## 传统均衡器严格同条件对照（2026-11-29）
+
+开发对照，6 个新 seed（252003–252008）× 4 SNR × 512 帧；同 episode、同波形、同 acquisition CIR/CFO、同初始 tail 与 Pilot；传统方法不使用神经网络/标签。递归 Bayes Pilot 的 Data BER 为 0.1279/0.0396/0.00548/0.000989（0/5/10/15 dB）；CFO+DD-Phase LMMSE-FIR 为 0.446/0.180/0.0461/0.0234，DFE-RLS 为 0.439/0.186/0.0430/0.0181，SC-FDE-MMSE 约 0.50（未做 CFO/相位补偿，弱对照）。6/6 session 的传统−递归配对差为正。结论：**递归 Bayes CIR 在同条件下明显优于传统基线**；512 帧只覆盖早期窗口，不构成确认。见[对照归档](results/continual_v2_traditional_dev_20261129/README.md)。
+
 ## 已完成的仓库操作
 
 当前补充（2026-11-20）：P8已完整提交推送为a6e6d38，匹配老化先验对照整合为7e9d080，全量 **324 passed in 31.62s**。新seed237001的P9a四SNR四臂8帧共128行全部完成，完整schema3及源码原始字节核验通过；匹配两臂首帧保存的CIR/soft评分、误差和协方差诊断均精确一致，证据已提交推送为b96342b。单元测试另覆盖逐位logits/CIR一致性。短入口核验不作BER收益证明。

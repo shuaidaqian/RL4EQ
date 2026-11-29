@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "description": "v2 递归 Pilot 与传统均衡器的严格同条件开发对照；不使用确认 seed，不作确认结论。",
+  "status": "completed",
+  "date": "2026-11-29",
+  "purpose": "development",
+  "config": "configs/eme_long_memory_v2_online_dd_tail_v1.json",
+  "checkpoint": "pretrained/eme_bce_all_32_20260905_pilot256/model_best.pt",
+  "dynamics_file": "docs/results/continual_v2_channel_dynamics_20261119/offline_estimate_10x11719.json",
+  "dynamics_file_sha256": "392cae39e89b9ffdd564a77bf3c3ebf852200c81bec43edcfdf7bc690e5a2e29",
+  "seeds": [
+    252003,
+    252004,
+    252005,
+    252006,
+    252007,
+    252008
+  ],
+  "frames": 512,
+  "snrs": [
+    0,
+    5,
+    10,
+    15
+  ],
+  "methods": [
+    "recursive_pilot_ar1",
+    "CFO+DD-Phase LMMSE-FIR",
+    "CFO+DD-Phase DFE-RLS",
+    "SC-FDE-MMSE"
+  ],
+  "fairness": {
+    "same_episode_waveform": true,
+    "same_acquisition_cir_cfo": true,
+    "same_initial_tail": true,
+    "same_pilot_budget": true,
+    "traditional_no_neural_network": true,
+    "traditional_no_data_or_reward_labels": true,
+    "traditional_noise": "acquisition estimate (equivalent SNR)",
+    "recursive_state": "AR(1), process_noise=0, circular_all, causal"
+  },
+  "estimands": {
+    "overall_ber": "data mask, per SNR/method",
+    "paired": "session-level traditional minus recursive BER (positive means traditional worse)",
+    "early_window": [
+      64,
+      256
+    ]
+  },
+  "notes": [
+    "开发对照，不作确认；不据此改写 P5 确认结论。",
+    "512 帧覆盖 early 窗口；plateau/late/hold 窗口不在本对照范围。",
+    "SC-FDE-MMSE 未做 CFO/相位补偿，按历史口径仅作弱对照。"
+  ],
+  "completed_utc": "2026-11-29T09:00:00Z"
+}

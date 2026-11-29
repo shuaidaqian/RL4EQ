@@ -1,0 +1,252 @@
+{
+  "seeds": [
+    252002
+  ],
+  "frames": 16,
+  "methods": [
+    "recursive_pilot_ar1",
+    "CFO+DD-Phase LMMSE-FIR",
+    "CFO+DD-Phase DFE-RLS",
+    "SC-FDE-MMSE"
+  ],
+  "per_snr": {
+    "0": {
+      "methods": {
+        "recursive_pilot_ar1": {
+          "ber": 0.14176432291666666,
+          "elapsed_ms": 126.44011874726857,
+          "per_seed": {
+            "252002": 0.14176432291666666
+          },
+          "windows": {}
+        },
+        "CFO+DD-Phase LMMSE-FIR": {
+          "ber": 0.533935546875,
+          "elapsed_ms": 281.15491249627667,
+          "per_seed": {
+            "252002": 0.533935546875
+          },
+          "windows": {}
+        },
+        "CFO+DD-Phase DFE-RLS": {
+          "ber": 0.460693359375,
+          "elapsed_ms": 815.518531264388,
+          "per_seed": {
+            "252002": 0.460693359375
+          },
+          "windows": {}
+        },
+        "SC-FDE-MMSE": {
+          "ber": 0.5148111979166666,
+          "elapsed_ms": 0.8597500091127586,
+          "per_seed": {
+            "252002": 0.5148111979166666
+          },
+          "windows": {}
+        }
+      },
+      "paired": {
+        "CFO+DD-Phase LMMSE-FIR": {
+          "traditional_minus_recursive": 0.39217122395833337,
+          "ci95_halfwidth": null,
+          "sessions": 1,
+          "all_positive": true
+        },
+        "CFO+DD-Phase DFE-RLS": {
+          "traditional_minus_recursive": 0.31892903645833337,
+          "ci95_halfwidth": null,
+          "sessions": 1,
+          "all_positive": true
+        },
+        "SC-FDE-MMSE": {
+          "traditional_minus_recursive": 0.373046875,
+          "ci95_halfwidth": null,
+          "sessions": 1,
+          "all_positive": true
+        }
+      }
+    },
+    "5": {
+      "methods": {
+        "recursive_pilot_ar1": {
+          "ber": 0.042399088541666664,
+          "elapsed_ms": 66.10719374293694,
+          "per_seed": {
+            "252002": 0.042399088541666664
+          },
+          "windows": {}
+        },
+        "CFO+DD-Phase LMMSE-FIR": {
+          "ber": 0.13826497395833334,
+          "elapsed_ms": 292.00696873886045,
+          "per_seed": {
+            "252002": 0.13826497395833334
+          },
+          "windows": {}
+        },
+        "CFO+DD-Phase DFE-RLS": {
+          "ber": 0.112060546875,
+          "elapsed_ms": 853.5702562548977,
+          "per_seed": {
+            "252002": 0.112060546875
+          },
+          "windows": {}
+        },
+        "SC-FDE-MMSE": {
+          "ber": 0.5205891927083334,
+          "elapsed_ms": 1.0078124869323801,
+          "per_seed": {
+            "252002": 0.5205891927083334
+          },
+          "windows": {}
+        }
+      },
+      "paired": {
+        "CFO+DD-Phase LMMSE-FIR": {
+          "traditional_minus_recursive": 0.09586588541666669,
+          "ci95_halfwidth": null,
+          "sessions": 1,
+          "all_positive": true
+        },
+        "CFO+DD-Phase DFE-RLS": {
+          "traditional_minus_recursive": 0.06966145833333334,
+          "ci95_halfwidth": null,
+          "sessions": 1,
+          "all_positive": true
+        },
+        "SC-FDE-MMSE": {
+          "traditional_minus_recursive": 0.4781901041666667,
+          "ci95_halfwidth": null,
+          "sessions": 1,
+          "all_positive": true
+        }
+      }
+    },
+    "10": {
+      "methods": {
+        "recursive_pilot_ar1": {
+          "ber": 0.0033365885416666665,
+          "elapsed_ms": 74.2376187517948,
+          "per_seed": {
+            "252002": 0.0033365885416666665
+          },
+          "windows": {}
+        },
+        "CFO+DD-Phase LMMSE-FIR": {
+          "ber": 0.039469401041666664,
+          "elapsed_ms": 299.66888123817625,
+          "per_seed": {
+            "252002": 0.039469401041666664
+          },
+          "windows": {}
+        },
+        "CFO+DD-Phase DFE-RLS": {
+          "ber": 0.038736979166666664,
+          "elapsed_ms": 866.1782187482459,
+          "per_seed": {
+            "252002": 0.038736979166666664
+          },
+          "windows": {}
+        },
+        "SC-FDE-MMSE": {
+          "ber": 0.5260416666666666,
+          "elapsed_ms": 0.7545374937762972,
+          "per_seed": {
+            "252002": 0.5260416666666666
+          },
+          "windows": {}
+        }
+      },
+      "paired": {
+        "CFO+DD-Phase LMMSE-FIR": {
+          "traditional_minus_recursive": 0.0361328125,
+          "ci95_halfwidth": null,
+          "sessions": 1,
+          "all_positive": true
+        },
+        "CFO+DD-Phase DFE-RLS": {
+          "traditional_minus_recursive": 0.035400390625,
+          "ci95_halfwidth": null,
+          "sessions": 1,
+          "all_positive": true
+        },
+        "SC-FDE-MMSE": {
+          "traditional_minus_recursive": 0.522705078125,
+          "ci95_halfwidth": null,
+          "sessions": 1,
+          "all_positive": true
+        }
+      }
+    },
+    "15": {
+      "methods": {
+        "recursive_pilot_ar1": {
+          "ber": 0.000244140625,
+          "elapsed_ms": 85.51497499865945,
+          "per_seed": {
+            "252002": 0.000244140625
+          },
+          "windows": {}
+        },
+        "CFO+DD-Phase LMMSE-FIR": {
+          "ber": 0.019449869791666668,
+          "elapsed_ms": 289.5071187558642,
+          "per_seed": {
+            "252002": 0.019449869791666668
+          },
+          "windows": {}
+        },
+        "CFO+DD-Phase DFE-RLS": {
+          "ber": 0.013427734375,
+          "elapsed_ms": 869.2657312531082,
+          "per_seed": {
+            "252002": 0.013427734375
+          },
+          "windows": {}
+        },
+        "SC-FDE-MMSE": {
+          "ber": 0.5253092447916666,
+          "elapsed_ms": 0.8784187557466794,
+          "per_seed": {
+            "252002": 0.5253092447916666
+          },
+          "windows": {}
+        }
+      },
+      "paired": {
+        "CFO+DD-Phase LMMSE-FIR": {
+          "traditional_minus_recursive": 0.019205729166666668,
+          "ci95_halfwidth": null,
+          "sessions": 1,
+          "all_positive": true
+        },
+        "CFO+DD-Phase DFE-RLS": {
+          "traditional_minus_recursive": 0.01318359375,
+          "ci95_halfwidth": null,
+          "sessions": 1,
+          "all_positive": true
+        },
+        "SC-FDE-MMSE": {
+          "traditional_minus_recursive": 0.5250651041666666,
+          "ci95_halfwidth": null,
+          "sessions": 1,
+          "all_positive": true
+        }
+      }
+    }
+  },
+  "fairness": {
+    "per_frame_waveform_identical": true,
+    "traditional_uses_neural_network": false,
+    "traditional_uses_reward_or_data_labels": false
+  },
+  "config": "configs/eme_long_memory_v2_online_dd_tail_v1.json",
+  "checkpoint": "pretrained/eme_bce_all_32_20260905_pilot256/model_best.pt",
+  "snrs": [
+    0,
+    5,
+    10,
+    15
+  ],
+  "dynamics_sha256": "392cae39e89b9ffdd564a77bf3c3ebf852200c81bec43edcfdf7bc690e5a2e29"
+}

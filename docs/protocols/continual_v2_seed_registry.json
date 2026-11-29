@@ -15132,6 +15132,113 @@
         }
       },
       "completion_note": "Result status completed; row_count=4078212."
+    },
+    {
+      "experiment": "v2_traditional_smoke_20261129",
+      "purpose": "development",
+      "seeds": [
+        252001
+      ],
+      "status": "running",
+      "details": {
+        "config": "configs/eme_long_memory_v2_online_dd_tail_v1.json",
+        "checkpoint": "pretrained/eme_bce_all_32_20260905_pilot256/model_best.pt",
+        "dynamics_file": "docs/results/continual_v2_channel_dynamics_20261119/offline_estimate_10x11719.json",
+        "dynamics_file_sha256": "392cae39e89b9ffdd564a77bf3c3ebf852200c81bec43edcfdf7bc690e5a2e29",
+        "seeds": [
+          252001
+        ],
+        "frames": 8,
+        "snrs": [
+          0,
+          5,
+          10,
+          15
+        ],
+        "methods": [
+          "recursive_pilot_ar1",
+          "CFO+DD-Phase LMMSE-FIR",
+          "CFO+DD-Phase DFE-RLS",
+          "SC-FDE-MMSE"
+        ],
+        "purpose": "development_traditional_comparison",
+        "fairness": "same episode/waveform, acquisition CIR/CFO, initial tail and pilot; traditional no neural network and no Data/Reward labels."
+      }
+    },
+    {
+      "experiment": "v2_traditional_smoke_v2_20261129",
+      "purpose": "development",
+      "seeds": [
+        252002
+      ],
+      "status": "running",
+      "details": {
+        "config": "configs/eme_long_memory_v2_online_dd_tail_v1.json",
+        "checkpoint": "pretrained/eme_bce_all_32_20260905_pilot256/model_best.pt",
+        "dynamics_file": "docs/results/continual_v2_channel_dynamics_20261119/offline_estimate_10x11719.json",
+        "dynamics_file_sha256": "392cae39e89b9ffdd564a77bf3c3ebf852200c81bec43edcfdf7bc690e5a2e29",
+        "seeds": [
+          252002
+        ],
+        "frames": 16,
+        "snrs": [
+          0,
+          5,
+          10,
+          15
+        ],
+        "methods": [
+          "recursive_pilot_ar1",
+          "CFO+DD-Phase LMMSE-FIR",
+          "CFO+DD-Phase DFE-RLS",
+          "SC-FDE-MMSE"
+        ],
+        "purpose": "development_traditional_comparison",
+        "fairness": "same episode/waveform, acquisition CIR/CFO, initial tail and pilot; traditional no neural network and no Data/Reward labels."
+      }
+    },
+    {
+      "experiment": "v2_traditional_comparison_dev_6x512_20261129",
+      "purpose": "development",
+      "seeds": [
+        252003,
+        252004,
+        252005,
+        252006,
+        252007,
+        252008
+      ],
+      "status": "completed",
+      "details": {
+        "config": "configs/eme_long_memory_v2_online_dd_tail_v1.json",
+        "checkpoint": "pretrained/eme_bce_all_32_20260905_pilot256/model_best.pt",
+        "dynamics_file": "docs/results/continual_v2_channel_dynamics_20261119/offline_estimate_10x11719.json",
+        "dynamics_file_sha256": "392cae39e89b9ffdd564a77bf3c3ebf852200c81bec43edcfdf7bc690e5a2e29",
+        "seeds": [
+          252003,
+          252004,
+          252005,
+          252006,
+          252007,
+          252008
+        ],
+        "frames": 512,
+        "snrs": [
+          0,
+          5,
+          10,
+          15
+        ],
+        "methods": [
+          "recursive_pilot_ar1",
+          "CFO+DD-Phase LMMSE-FIR",
+          "CFO+DD-Phase DFE-RLS",
+          "SC-FDE-MMSE"
+        ],
+        "purpose": "development_traditional_comparison",
+        "fairness": "same episode/waveform, acquisition CIR/CFO, initial tail and pilot; traditional no neural network and no Data/Reward labels."
+      },
+      "completion_note": "Result status completed; row_count=None."
     }
   ],
   "historical_reserved_ranges": [
