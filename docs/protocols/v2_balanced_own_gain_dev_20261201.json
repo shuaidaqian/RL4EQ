@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "description": "own_gain 早期→平台轨迹平衡开发筛查：当前递归 Bayes 算法，不改方法。",
+  "status": "frozen_pending_run",
+  "date": "2026-12-01",
+  "purpose": "development",
+  "manifest": "docs/protocols/p5_confirmation_manifest_draft_20261123.json",
+  "config": "configs/eme_long_memory_v2_online_dd_tail_v1.json",
+  "checkpoint": "pretrained/eme_bce_all_32_20260905_pilot256/model_best.pt",
+  "dynamics_file": "docs/results/continual_v2_channel_dynamics_20261119/offline_estimate_10x11719.json",
+  "dynamics_file_sha256": "392cae39e89b9ffdd564a77bf3c3ebf852200c81bec43edcfdf7bc690e5a2e29",
+  "seeds": [
+    254001,
+    254013,
+    254040,
+    254055,
+    254090,
+    254091,
+    254107,
+    254129,
+    254135,
+    254160,
+    254168,
+    254196
+  ],
+  "frames": 2048,
+  "snrs": [
+    0,
+    5,
+    10,
+    15
+  ],
+  "arms": [
+    "frozen_acquisition",
+    "current_pilot_aged_ar1",
+    "recursive_pilot_ar1"
+  ],
+  "windows": {
+    "early": [
+      64,
+      256
+    ],
+    "plateau": [
+      1024,
+      2048
+    ]
+  },
+  "seed_selection": {
+    "output": "docs/protocols/balanced_own_gain_selection_20261201.json",
+    "rule": "按 early→plateau 真实 ESNR 漂移匹配均值 0、sd 等于候选池 sd 的对称目标；只使用生成器。",
+    "summary": {
+      "n": 12,
+      "drift_mean_db": 0.004264063078753297,
+      "drift_sd_db": 0.7691561237034574,
+      "drift_range_db": [
+        -1.3478888262793,
+        1.34384001724654
+      ]
+    }
+  },
+  "acceleration": "graph",
+  "minimal_diagnostics": true,
+  "checkpoint_interval": 256,
+  "purpose_note": "开发筛查，不是确认；用于检验 own_gain 失败是否由 early→plateau 轨迹采样造成。"
+}
