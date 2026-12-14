@@ -15733,6 +15733,88 @@
         }
       },
       "completion_note": "完成开发筛查，共9216行。"
+    },
+    {
+      "experiment": "eme_drift_dev01",
+      "purpose": "development",
+      "seeds": [
+        653001,
+        653002,
+        653003,
+        653004,
+        653005,
+        653006,
+        653007,
+        653008
+      ],
+      "status": "failed",
+      "details": {
+        "protocol": "eme_drift_dev01.json",
+        "hashes": {
+          "docs/protocols/eme_drift_dev01.json": "6b42edb85bddf815b9795aee291830d1fa574c0aab9cc7f0de0934940ddb7776",
+          "data/eme/camras/maps.npz": "f527f8d31ae2ae8775c43471d0b27cfc133f183b121260f9d561b6f687a2f1e4",
+          "data/eme/camras/fast.npz": "0d1dbb8ff2e711f9270cbf7acd3af74669a2977f93a69408ceb2c8a5102355e7",
+          "measured_eme/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "measured_eme/block_eval.py": "9d65ff543b09da04ec3bedad6f533b1dadf5d3fdee9e7c34c565bb8a13e03c25",
+          "measured_eme/blocks.py": "0e134574989e7230a640744580f1647ce21a1f57925e53edd060d758d652c61e",
+          "measured_eme/calibrate.py": "bcef119dad0b376b2b7b0b96997be5fa7246012a249474204cd09c41d1ac448b",
+          "measured_eme/calibration_eval.py": "073d8a794289a9f34607fa4cdb39748bdc88f358e378d6bff4f397653524f51b",
+          "measured_eme/drift.py": "fb314df37359631da5929af9f46fe87cee9de20f96a41d757f498cee6c6c3f4e",
+          "measured_eme/observations.py": "22461b5df1ca4d43f8d55f148c59ce92f5e2e37740f0aaea769774c32c0a5d68",
+          "measured_eme/onset.py": "d1366692d303ee5ea4e45185783013736fd547064584594e5ab9e0b3d0b14bf4",
+          "measured_eme/precursor.py": "c6360933d0dd699c2107eebbb383e80f3955bc572669a14960e9dd712502667a",
+          "measured_eme/predictive.py": "8e37d16cc9003d8d73697ae1c3bca8b553e7ad3ea2d06fbf6020cc33450d2c84",
+          "measured_eme/rate_maps.py": "1b4387ecda4398622a4052bb3bf9f7dcee4c5d5a72a50f2d3046632a6e1be423",
+          "measured_eme/rates.py": "a5f475824c0f6bcc4c235e85efdcab7dcf9904f63a607f703e0843859513a92e",
+          "measured_eme/real_eval.py": "6a4a59667dcadafa7f50cf7bab4726265354ced46e9161dcab00a0229c9e67fe",
+          "measured_eme/receiver.py": "bfc9a5efa47161fbc8794b066317505b50cf0242bef90b91d187113af8a4cf5b",
+          "measured_eme/recording.py": "d5c0e51f972f7e5d672decdea77b381dfa6ea079f76e048a457945d7c26a57cb",
+          "measured_eme/screen.py": "91f0a40c9831a6aa6f2a031d551e739a7559e1a0ccd921e072067df6d62c78cc",
+          "measured_eme/switch.py": "3e928ac820a385c503a35ce7cfad51a2223f794e0269340a7d7ba6d6772d88b9"
+        }
+      },
+      "completion_note": "调用评估入口时重复传入noise，捕获后停止。无评分，不复用种子。"
+    },
+    {
+      "experiment": "eme_drift_dev02",
+      "purpose": "development",
+      "seeds": [
+        653011,
+        653012,
+        653013,
+        653014,
+        653015,
+        653016,
+        653017,
+        653018
+      ],
+      "status": "completed",
+      "details": {
+        "protocol": "eme_drift_dev02.json",
+        "hashes": {
+          "docs/protocols/eme_drift_dev02.json": "c58395209ead89ad90fc8596f24a49dfe53909eb0f1af70277a4dbd2ab98fa8e",
+          "data/eme/camras/maps.npz": "f527f8d31ae2ae8775c43471d0b27cfc133f183b121260f9d561b6f687a2f1e4",
+          "data/eme/camras/fast.npz": "0d1dbb8ff2e711f9270cbf7acd3af74669a2977f93a69408ceb2c8a5102355e7",
+          "measured_eme/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "measured_eme/block_eval.py": "9d65ff543b09da04ec3bedad6f533b1dadf5d3fdee9e7c34c565bb8a13e03c25",
+          "measured_eme/blocks.py": "0e134574989e7230a640744580f1647ce21a1f57925e53edd060d758d652c61e",
+          "measured_eme/calibrate.py": "bcef119dad0b376b2b7b0b96997be5fa7246012a249474204cd09c41d1ac448b",
+          "measured_eme/calibration_eval.py": "073d8a794289a9f34607fa4cdb39748bdc88f358e378d6bff4f397653524f51b",
+          "measured_eme/drift.py": "b6e67ccab6aa0646b276b4c3b87e95133e27eedc98a0c6b05a07174ec945cced",
+          "measured_eme/observations.py": "22461b5df1ca4d43f8d55f148c59ce92f5e2e37740f0aaea769774c32c0a5d68",
+          "measured_eme/onset.py": "d1366692d303ee5ea4e45185783013736fd547064584594e5ab9e0b3d0b14bf4",
+          "measured_eme/precursor.py": "c6360933d0dd699c2107eebbb383e80f3955bc572669a14960e9dd712502667a",
+          "measured_eme/predictive.py": "8e37d16cc9003d8d73697ae1c3bca8b553e7ad3ea2d06fbf6020cc33450d2c84",
+          "measured_eme/rate_maps.py": "1b4387ecda4398622a4052bb3bf9f7dcee4c5d5a72a50f2d3046632a6e1be423",
+          "measured_eme/rates.py": "a5f475824c0f6bcc4c235e85efdcab7dcf9904f63a607f703e0843859513a92e",
+          "measured_eme/real_eval.py": "6a4a59667dcadafa7f50cf7bab4726265354ced46e9161dcab00a0229c9e67fe",
+          "measured_eme/receiver.py": "bfc9a5efa47161fbc8794b066317505b50cf0242bef90b91d187113af8a4cf5b",
+          "measured_eme/recording.py": "d5c0e51f972f7e5d672decdea77b381dfa6ea079f76e048a457945d7c26a57cb",
+          "measured_eme/screen.py": "91f0a40c9831a6aa6f2a031d551e739a7559e1a0ccd921e072067df6d62c78cc",
+          "measured_eme/switch.py": "3e928ac820a385c503a35ce7cfad51a2223f794e0269340a7d7ba6d6772d88b9"
+        }
+      },
+      "completion_note": "开发模拟和实测共7230行。"
     }
   ],
   "historical_reserved_ranges": [

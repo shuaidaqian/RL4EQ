@@ -40,3 +40,4 @@ python -m pytest -q -p no:cacheprovider tests/test_measured_eme.py
 - [前游回波定时与历史门控的实测配对结果](results/eme_onset_dev01/README.md)
 - [四档 SNR 受控突变与恢复开发实验](results/eme_switch_dev01/README.md)
 - [残余频偏与先验联合校准，含实时性和逐帧曲线](results/eme_calibrate_dev01/README.md)
+- [频偏切换下的历史滞后与恢复，以及同晚实测开发回放](results/eme_drift_dev02/README.md)
