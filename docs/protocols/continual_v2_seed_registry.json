@@ -15698,6 +15698,41 @@
         }
       },
       "completion_note": "Result status completed; row_count=6144."
+    },
+    {
+      "experiment": "eme_switch_dev01",
+      "purpose": "development",
+      "seeds": [
+        652001,
+        652002,
+        652003,
+        652004,
+        652005,
+        652006
+      ],
+      "status": "completed",
+      "details": {
+        "protocol": "eme_switch_dev01.json",
+        "hashes": {
+          "docs/protocols/eme_switch_dev01.json": "5bee4b5f12857be29b3baae2c2f53f7155b39e5413ed7478dfd9dfc919db02f5",
+          "data/eme/camras/maps.npz": "f527f8d31ae2ae8775c43471d0b27cfc133f183b121260f9d561b6f687a2f1e4",
+          "measured_eme/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "measured_eme/block_eval.py": "9d65ff543b09da04ec3bedad6f533b1dadf5d3fdee9e7c34c565bb8a13e03c25",
+          "measured_eme/blocks.py": "6ed9734c0ef20d7060e5bbc27278d573994ef97dbcc7ad6e1845aded2ff64d37",
+          "measured_eme/observations.py": "22461b5df1ca4d43f8d55f148c59ce92f5e2e37740f0aaea769774c32c0a5d68",
+          "measured_eme/onset.py": "d1366692d303ee5ea4e45185783013736fd547064584594e5ab9e0b3d0b14bf4",
+          "measured_eme/precursor.py": "c6360933d0dd699c2107eebbb383e80f3955bc572669a14960e9dd712502667a",
+          "measured_eme/predictive.py": "8e37d16cc9003d8d73697ae1c3bca8b553e7ad3ea2d06fbf6020cc33450d2c84",
+          "measured_eme/rate_maps.py": "1b4387ecda4398622a4052bb3bf9f7dcee4c5d5a72a50f2d3046632a6e1be423",
+          "measured_eme/rates.py": "a5f475824c0f6bcc4c235e85efdcab7dcf9904f63a607f703e0843859513a92e",
+          "measured_eme/real_eval.py": "6a4a59667dcadafa7f50cf7bab4726265354ced46e9161dcab00a0229c9e67fe",
+          "measured_eme/receiver.py": "bfc9a5efa47161fbc8794b066317505b50cf0242bef90b91d187113af8a4cf5b",
+          "measured_eme/recording.py": "d5c0e51f972f7e5d672decdea77b381dfa6ea079f76e048a457945d7c26a57cb",
+          "measured_eme/screen.py": "91f0a40c9831a6aa6f2a031d551e739a7559e1a0ccd921e072067df6d62c78cc",
+          "measured_eme/switch.py": "3e928ac820a385c503a35ce7cfad51a2223f794e0269340a7d7ba6d6772d88b9"
+        }
+      },
+      "completion_note": "完成开发筛查，共9216行。"
     }
   ],
   "historical_reserved_ranges": [
