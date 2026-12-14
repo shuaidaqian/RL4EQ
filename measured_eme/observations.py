@@ -36,8 +36,8 @@ def files(kind, download=False):
         yield entry, path
 
 
-def profile(values, header, exponent):
-    """对测量强度取两种权重，按 0.1 ms 和 0.5 Hz 分箱，先积累后扣底。"""
+def profile(values, header, exponent, rate=10):
+    """对测量强度取两种权重，按符号间隔和 0.5 Hz 分箱，先积累后扣底。"""
     if (header["CTYPE2"], header["CUNIT2"], header["CTYPE1"], header["CUNIT1"]) != (
             "DELAY", "ms", "DOPPLER", "Hz"):
         raise ValueError("FITS 坐标异常")
@@ -52,8 +52,9 @@ def profile(values, header, exponent):
     origin = d[mask][values[mask].mean(axis=1).argmax()]
     background = (d > 3) & (d < 9)
     floor = np.mean(values[background].astype(float)**exponent, axis=0)
-    taps = np.rint((d - origin) * 10).astype(int)
-    rows = (taps >= 0) & (taps <= 116)
+    length = round(11.6*rate)+1
+    taps = np.rint((d - origin) * rate).astype(int)
+    rows = (taps >= 0) & (taps < length)
     excess = values[rows].astype(float)**exponent - floor
     # 采用峰附近的中心频率，隔离残余公共频移。
     center = f[np.argmax(excess[taps[rows] == 0].mean(axis=0))]
@@ -61,8 +62,8 @@ def profile(values, header, exponent):
     if freq.min() < 0 or freq.max() > 64:
         raise ValueError("频域支撑不足")
     groups = taps[rows, None] * 65 + freq[None, :]
-    weighted = np.bincount(groups.ravel(), weights=excess.ravel(), minlength=117*65)
-    joint = weighted.reshape(117, 65).clip(min=0)
+    weighted = np.bincount(groups.ravel(), weights=excess.ravel(), minlength=length*65)
+    joint = weighted.reshape(length, 65).clip(min=0)
     if joint.sum() <= 0:
         raise ValueError("没有可用回波")
     return joint / joint.sum(), float(origin), float(center)

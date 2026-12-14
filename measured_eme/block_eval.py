@@ -63,7 +63,7 @@ def finish(plan, rows, protocol, output, **metadata):
                versions=[sys.version.split()[0],np.__version__,scipy.__version__],
                row_count=len(rows),results=summary,**metadata)
     output.mkdir(parents=True)
-    with (output/"frames.jsonl").open("x",encoding="utf8") as f:
+    with (output/"frames.jsonl").open("x",encoding="utf8",newline="\n") as f:
         for row in rows:
             f.write(json.dumps(row, allow_nan=False)+"\n")
     (output/"summary.json").write_text(json.dumps(out,indent=2,ensure_ascii=False,allow_nan=False)+"\n",

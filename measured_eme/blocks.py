@@ -7,7 +7,7 @@ from scipy.sparse import csr_matrix
 from scipy.sparse.linalg import LinearOperator, cg
 
 from .predictive import kernel
-from .receiver import A, B, GRID, L, N, design, interpolate
+from .receiver import A, B, GRID, HZ, L, N, interpolate
 
 
 @dataclass(frozen=True)
@@ -37,28 +37,31 @@ def statistics(prior, mode):
         return prior
     if mode == "product":
         return np.outer(prior.sum(1), prior.sum(0))
-    if mode == "flat":
+    if mode in ("flat", "exp"):
+        length = len(prior)
         # 取与历史 flat 接收机相同的手设功率和频率分布。
-        from .receiver import HZ
         g = np.exp(-.5*(HZ/2)**2)
-        return np.tile(g/g.sum()/L, (L,1))
+        # 手工指数先验的时延常数取 1 ms，和均匀对照共用频谱。
+        p = np.ones(length) if mode == "flat" else np.exp(-np.linspace(0., 11.6, length))
+        return np.outer(p/p.sum(), g/g.sum())
     raise ValueError("未知离线统计")
 
 
-def partial(values, positions):
+def partial(values, positions, length=L):
     """填入已知符号，零表示未知项，未知区连同上一帧尾不会进入设计矩阵。"""
     if values.shape != (A,) or not np.all(abs(values) == 1):
         raise ValueError("仅允许 224 个已知双极性符号")
     x = np.zeros(N)
     x[positions] = values
-    return x, design(np.r_[np.zeros(L-1),x])[positions]
+    ids = positions[:, None]-np.arange(length)
+    return x, np.where(ids < 0, 0., x[ids.clip(min=0)])
 
 
-def predict(blocks, noise, obs_cov, pred_cov):
+def predict(blocks, noise, obs_cov, pred_cov, *, per_tap=False):
     """分段常数近似。输入块含若干行观测，块间可有时间间隔。"""
     x = np.stack([b[0] for b in blocks])
     y = np.concatenate([b[1] for b in blocks])
-    g, n, _ = x.shape
+    g, n, length = x.shape
     power = obs_cov[0,0].real
     # E|Σ未知 h_l x_l|² ，仅在未知符号独立、零均值、抽头不相关时二阶匹配。
     missing = np.maximum(0., power.sum() - (abs(x)**2 @ power))
@@ -77,23 +80,24 @@ def predict(blocks, noise, obs_cov, pred_cov):
     u = np.einsum("gil,gi->gl", x, (inv@y).reshape(g,n))
     mean = np.einsum("tgl,gl->tl", pred_cov, u)
     inv = inv.reshape(g,n,g,n)
-    diag = np.empty((g,g,L),complex)
+    diag = np.empty((g,g,length),complex)
     for i in range(g):
         for j in range(i+1):
             d = (x[i] * (inv[i,:,j,:] @ x[j])).sum(axis=0)
             diag[i,j], diag[j,i] = d, d.conj()
-    reduction = np.einsum("til,ijl,tjl->t",pred_cov,diag,pred_cov.conj()).real
-    error = power.sum()-reduction
+    reduction = np.einsum("til,ijl,tjl->tl",pred_cov,diag,pred_cov.conj()).real
+    error = power-reduction
     if error.min() < -1e-7:
         raise ArithmeticError("负预测误差")
-    return mean, error.clip(min=0)
+    error = error.clip(min=0)
+    return mean, error if per_tap else error.sum(1)
 
 
 def equalize(rx, known, taps, variance):
     """不把估计用的观测再次用于检测，保留未知验收符号，未知帧尾按方差处理。"""
     valid = known == 0
     rows = np.flatnonzero(valid)
-    ids = rows[:,None]-np.arange(L)
+    ids = rows[:,None]-np.arange(taps.shape[1])
     h = taps[rows]
     tail = ids < 0
     ix = ids.clip(min=0)
@@ -116,7 +120,13 @@ def equalize(rx, known, taps, variance):
 
 
 class BlockReceiver:
-    def __init__(self, layout, prior, mode, history, noise):
+    def __init__(self, layout, prior, mode, history, noise, *, rate=10):
+        self.length = round(11.6*rate)+1
+        if (rate not in (10, 20, 40) or prior.shape != (self.length, len(HZ))
+                or not np.isfinite(prior).all() or prior.min() < 0 or not np.isclose(prior.sum(), 1.)):
+            raise ValueError("先验与符号率不符")
+        if history not in (True, False, "power"):
+            raise ValueError("未知跨帧模式")
         self.positions = layout.pilots
         if len(self.positions) != A or not 0 < noise < np.inf:
             raise ValueError("噪声或导频配置无效")
@@ -127,17 +137,30 @@ class BlockReceiver:
         self.groups = max(4, len(layout.starts))
         centers = self.positions.reshape(self.groups,-1).mean(axis=1)
         w = statistics(prior, mode)
+        self.anchor = w.sum(axis=1)
+        self.power = self.anchor.copy()
         for two in (False, True):
             t = np.r_[centers-N, centers] if two else centers
-            self.kernels[two] = (kernel(w,1.,0., t[:,None]-t),
-                                 kernel(w,1.,0., GRID[:,None]-t))
+            self.kernels[two] = (kernel(w,10/rate,0., t[:,None]-t),
+                                 kernel(w,10/rate,0., GRID[:,None]-t))
 
     def step(self, rx, pilot):
         if rx.shape != (N,):
             raise ValueError("仅允许当前一帧波形")
-        known, x = partial(pilot,self.positions)
+        known, x = partial(pilot,self.positions,self.length)
         obs = list(zip(np.split(x,self.groups), np.split(rx[self.positions],self.groups)))
-        mean, err = predict(self.previous+obs, self.noise, *self.kernels[bool(self.previous)])
-        if self.history:
-            self.previous = obs
+        cov, pred = self.kernels[bool(self.previous)]
+        if self.history == "power":
+            # 只跨帧传递慢变的抽头二阶矩。当前导频完成推断后才更新下帧先验。
+            ratio = np.divide(self.power, self.anchor, where=self.anchor>0,
+                              out=np.zeros_like(self.anchor))
+            mean, var = predict(obs, self.noise, cov*ratio, pred*ratio, per_tap=True)
+            err = var.sum(1)
+            # 去掉右端点，避免相邻帧共用时间节点。
+            moment = (abs(mean[:-1])**2+var[:-1]).mean(0)
+            self.power = .05*self.anchor + .95*(.5*self.power + .5*moment)
+        else:
+            mean, err = predict(self.previous+obs, self.noise, cov, pred)
+            if self.history:
+                self.previous = obs
         return equalize(rx, known, interpolate(mean), self.noise+np.interp(np.arange(N),GRID,err))

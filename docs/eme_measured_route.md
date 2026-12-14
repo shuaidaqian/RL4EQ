@@ -36,3 +36,4 @@ python -m pytest -q -p no:cacheprovider tests/test_measured_eme.py
 - [六种接收方法的实测约束仿真](results/eme_measured_dev03/README.md)
 - [真实 BPSK 回波回放与短窗预测](results/eme_zenodo_dev01/README.md)
 - [相同数据位置的分簇导频、先验与历史消融](results/eme_blocks_dev01/README.md)
+- [三档真实回波的离线先验与功率跟踪对照](results/eme_rates_dev01/README.md)

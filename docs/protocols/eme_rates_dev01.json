@@ -1,0 +1,13 @@
+{
+  "experiment": "eme_rates_dev01",
+  "purpose": "development",
+  "source": "10.5281/zenodo.5918529",
+  "rates": [10,20,40],
+  "clusters": [4],
+  "weights": [1,2],
+  "modes": ["flat","exp","product","joint"],
+  "history": [false,"power",true],
+  "skip": "flat和exp与q无关，只计算一次。flat不重复历史对照。",
+  "power": "每帧后验二阶矩的16个时刻平均，与上帧功率等权，再向训练值回缩5%，只用于下帧。",
+  "scope": "已依据10k开发选定四簇，三段录音同站同晚。保持1024个符号和11.6毫秒记忆，捕获估噪对10k用512、20k和40k用1024个已知符号。所有变体同帧配对。"
+}
