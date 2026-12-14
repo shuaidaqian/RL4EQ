@@ -1,4 +1,12 @@
-当前分支 `eme-measured-continual-eq` 的目标、数据来源与复现入口见[实测约束的接收机研究](docs/eme_measured_route.md)。下文保留历史基线说明。
+# 实测先验学习与在线持续均衡
+
+当前分支 `eme-measured-continual-eq` 承接已发表的月面反射信道建模研究。仅研究接收端，新增结果处于开发阶段。
+
+- [研究判断与下一轮验证](docs/eme_stage_review.md)
+- [数据来源、实验索引与复现](docs/eme_measured_route.md)
+- [在线接收机](measured_eme/online.py)及[独立回放和逐帧计时](docs/results/eme_online_dev01/README.md)
+
+下文为历史分支的基线记录。
 
 # RL4EQ：离线学习与在线持续均衡
 

@@ -2,6 +2,12 @@
 
 2026-12-14，分支 eme-measured-continual-eq，从 7cb27c0 分出。研究点一沿用[已发表的月面反射模型](https://jeit.ac.cn/cn/article/doi/10.11999/JEIT251028?viewType=HTML)，本分支只处理接收端。旧实验、判据与确认结论保持原义。
 
+## 当前入口
+
+- [研究判断、原算法局限和下一轮优先顺序](eme_stage_review.md)
+- [独立接收机与三档实测回放](results/eme_online_dev01/README.md)对应 [OnlineReceiver](../measured_eme/online.py)。当前候选采用部分已知卷积、四簇导频、联合统计与 2% 重置概率。全部新增结果处于开发阶段。
+- 录音由 [CAMRAS](https://www.camras.nl/) 的公开数据站链接。其[公共数据使用说明](https://www.camras.nl/en/use/public-camras-data/)另列默认非商业许可。对于未单独标明许可的双站 FITS 衍生数据，保留来源及贡献方署名，按非商业研究用途处理。Zenodo 波形适用其记录中的 CC BY 4.0。
+
 ## 研究目标
 
 第一研究点给出准镜面回波、漫散射拖尾和多普勒扩展。第二点研究在这一类长记忆时变信道中，离线从地月地观测学习时延和多普勒的联合先验，在线利用接收波形与有限已知符号跟踪当前状态，恢复未知数据。先假定已完成粗同步，公共频偏和各时延的差分频移分开处理。
@@ -19,14 +25,15 @@
 
 FITS 缺 BUNIT。分别按原值 q1、平方值 q2 对像素加权，两者均为强度代理。三组训练观测的 90% 累积权重时延为 5.7–6.0 ms 与 2.6–2.7 ms。故两种解释分别报告，不能把其中一个直接称为已标定的功率。实数矩阵不含相位，基于它合成的波形只能给出仿真 BER。[统计表](../data/eme/camras/summary.json)中 rms_hz 相对选定零频计算。
 
-另有 [Telkamp、Van Muijlwijk 与 Dijkema，Zenodo 5918529](https://doi.org/10.5281/zenodo.5918529)，CC BY 4.0。2021-12-16 的 1297 MHz 复数 BPSK 收发合录及发射参考可用于独立波形开发，需先验证配对、频移、时延及回波可检出性。完整发送序列只可用于离线探测或事后评分，禁止将完整互相关得到的真值直接提供给在线算法。
+另有 [Telkamp、Van Muijlwijk 与 Dijkema，Zenodo 5918529](https://doi.org/10.5281/zenodo.5918529)，CC BY 4.0。2021-12-16 的 1297 MHz 复数 BPSK 收发合录及发射参考已用于波形开发，配对、频移、时延及回波可检出性见下方回放记录。完整发送序列只可用于离线探测或事后评分，禁止将完整互相关得到的真值直接提供给在线算法。
 
 ## 复现
 
-Python 3.12，NumPy、SciPy、Astropy。原始文件按清单下载至忽略目录 artifacts，已有文件重复校验。只有从 FITS 重新提取时需要 Astropy。
+Python 3.12，NumPy 2.1.3、SciPy 1.15.3。读取原始 FITS 另需 Astropy，重绘图形需 Matplotlib。原始文件按清单下载至忽略目录 artifacts，已有文件重复校验。只有从 FITS 重新提取时需要 Astropy。
 
 ```powershell
 python -m measured_eme.observations camras --download
+python -m measured_eme.rate_maps
 python -m measured_eme.observations zenodo --download
 python -m pytest -q -p no:cacheprovider tests/test_measured_eme.py
 ```
@@ -41,3 +48,4 @@ python -m pytest -q -p no:cacheprovider tests/test_measured_eme.py
 - [四档 SNR 受控突变与恢复开发实验](results/eme_switch_dev01/README.md)
 - [残余频偏与先验联合校准，含实时性和逐帧曲线](results/eme_calibrate_dev01/README.md)
 - [频偏切换下的历史滞后与恢复，以及同晚实测开发回放](results/eme_drift_dev02/README.md)
+- [独立在线入口、计时和全帧一致性](results/eme_online_dev01/README.md)

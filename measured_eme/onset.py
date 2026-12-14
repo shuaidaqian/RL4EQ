@@ -25,12 +25,17 @@ def advance(header, received, span):
     return shift, threshold, rho.tolist()
 
 
-def aligned(paths, rate):
+def aligned(paths, rate, *, remove_sidelobe=False):
     tx, s, k = read_pair(rate, paths)
     hit = synchronize(s, k, tx[:N])
     origin, freq = hit["echo_sample"], hit["cfo_hz"]
     head = matched(s, k, origin, freq, 3*N//4)
     shift, threshold, rho = advance(tx[:N], head, rate)
+    if remove_sidelobe:
+        from .precursor import projected
+        hit["raw_shift"] = shift
+        shift, scores = projected(tx[:N],head,rate)
+        hit["projected_scores"] = scores
     start = origin-shift*k
     # 保守上界覆盖同步中的粗搜索、细搜索和前游相关检测。
     used = max(round(2.87*BASE)+(N//2+2)*k, origin+(3*N//4+8)*k)
