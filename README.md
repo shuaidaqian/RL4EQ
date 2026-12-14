@@ -1,3 +1,5 @@
+当前分支 `eme-measured-continual-eq` 的目标、数据来源与复现入口见[实测约束的接收机研究](docs/eme_measured_route.md)。下文保留历史基线说明。
+
 # RL4EQ：离线学习与在线持续均衡
 
 当前分支 `continual-equalization-v2` 按[第一性原理研究路线](docs/研究点二_第一性原理审视与研究路线_20261119.md)开展新研究，[执行记录](docs/continual_equalization_v2_progress_20261119.md)维护当前状态。`bayes-cir` 已在提交 `9516241` 保存并推送；以下确认结果属于该历史方法，不属于新方法。历史 PEFT/RL 实验在 `peft-experiments` 与 `route-v4-docs` 分支。
