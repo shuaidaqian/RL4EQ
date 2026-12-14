@@ -15629,6 +15629,75 @@
         }
       },
       "completion_note": "Result status completed; row_count=294912."
+    },
+    {
+      "experiment": "eme_measured_dev01",
+      "purpose": "development",
+      "seeds": [
+        651001,
+        651002,
+        651003,
+        651004
+      ],
+      "status": "failed",
+      "details": {
+        "protocol": "eme_measured_dev01.json",
+        "hashes": {
+          "docs/protocols/eme_measured_dev01.json": "33609c83a0fba4b1ae0a55dae0d239bd8de2c8bfa95573881cb1f7b8405e1e34",
+          "data/eme/camras/maps.npz": "f527f8d31ae2ae8775c43471d0b27cfc133f183b121260f9d561b6f687a2f1e4",
+          "measured_eme/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "measured_eme/observations.py": "1adba707be169c183fcb1497ad22bccddc94178bddeb12c980e34d46f46d3428",
+          "measured_eme/receiver.py": "bfc9a5efa47161fbc8794b066317505b50cf0242bef90b91d187113af8a4cf5b",
+          "measured_eme/screen.py": "df5bcf21aaea4e9937c7684dbddaf06efbce3105c19731063d5d8b7ad4fea035"
+        }
+      },
+      "completion_note": "Windows threadpoolctl 初始化失败，未产生波形，保留登记。"
+    },
+    {
+      "experiment": "eme_measured_dev02",
+      "purpose": "development",
+      "seeds": [
+        651011,
+        651012,
+        651013,
+        651014
+      ],
+      "status": "failed",
+      "details": {
+        "protocol": "eme_measured_dev02.json",
+        "hashes": {
+          "docs/protocols/eme_measured_dev02.json": "c198a37c8f568f4a869eb8d4d4627226a1f7d6cca7c76d9113b8a50140e45647",
+          "data/eme/camras/maps.npz": "f527f8d31ae2ae8775c43471d0b27cfc133f183b121260f9d561b6f687a2f1e4",
+          "measured_eme/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "measured_eme/observations.py": "1adba707be169c183fcb1497ad22bccddc94178bddeb12c980e34d46f46d3428",
+          "measured_eme/receiver.py": "bfc9a5efa47161fbc8794b066317505b50cf0242bef90b91d187113af8a4cf5b",
+          "measured_eme/screen.py": "91f0a40c9831a6aa6f2a031d551e739a7559e1a0ccd921e072067df6d62c78cc"
+        }
+      },
+      "completion_note": "系统 SciPy lstsq 发生 0xc06d007e，零行输出，已改用项目环境。"
+    },
+    {
+      "experiment": "eme_measured_dev03",
+      "purpose": "development",
+      "seeds": [
+        651021,
+        651022,
+        651023,
+        651024
+      ],
+      "status": "completed",
+      "details": {
+        "protocol": "eme_measured_dev03.json",
+        "hashes": {
+          "docs/protocols/eme_measured_dev03.json": "7b7d50e34036e66b824be02a25ccfd7045291f06eb71e29e085c8595350d079c",
+          "data/eme/camras/maps.npz": "f527f8d31ae2ae8775c43471d0b27cfc133f183b121260f9d561b6f687a2f1e4",
+          "measured_eme/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "measured_eme/observations.py": "1adba707be169c183fcb1497ad22bccddc94178bddeb12c980e34d46f46d3428",
+          "measured_eme/receiver.py": "bfc9a5efa47161fbc8794b066317505b50cf0242bef90b91d187113af8a4cf5b",
+          "measured_eme/screen.py": "91f0a40c9831a6aa6f2a031d551e739a7559e1a0ccd921e072067df6d62c78cc"
+        }
+      },
+      "completion_note": "Result status completed; row_count=6144."
     }
   ],
   "historical_reserved_ranges": [
