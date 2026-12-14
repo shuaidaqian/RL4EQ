@@ -1,0 +1,11 @@
+{
+  "experiment": "eme_blocks_dev01",
+  "purpose": "development",
+  "clusters": [1,2,4,8],
+  "modes": ["flat","product","joint"],
+  "history": [false,true],
+  "sources": ["10.5281/zenodo.5918529, 10 ksymbol/s"],
+  "weights": [1,2],
+  "question": "固定224个更新导频、32个隐藏位置。分簇相对前缀、联合相对乘积、上帧信息相对同一预测器当前帧的配对变化。",
+  "scope": "同一开发录音二次分析，按全数据区与四布局公共位置分别评分，报告分帧结果，不选择确认方法。"
+}
