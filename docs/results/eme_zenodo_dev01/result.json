@@ -1,0 +1,5429 @@
+{
+  "status": "completed",
+  "purpose": "development",
+  "protocol": {
+    "experiment": "eme_zenodo_dev01",
+    "purpose": "development",
+    "record": "10.5281/zenodo.5918529",
+    "scored_recording": "camras-txrx-2021_12_16_22_20_13.sigmf-data",
+    "other_rates": "同步诊断，不计入评分",
+    "timing": "同一已知 1024 符号前缀同步并估噪，每帧只向接收机传入 224 个已知符号及当前帧波形。",
+    "scope": "划分虚拟帧，全部完整帧均报告，尾部残段不计入。每帧保留 32 个隐藏符号，768 个未知数据符号。",
+    "arms": [
+      "fixed",
+      "flat_reset",
+      "flat_history",
+      "product_history",
+      "joint_reset",
+      "joint_history",
+      "gp_product",
+      "gp_joint",
+      "bank_product",
+      "bank_joint"
+    ],
+    "weights": [
+      1,
+      2
+    ],
+    "primary_comparisons": [
+      "bank_joint vs bank_product",
+      "bank_joint vs gp_joint",
+      "bank_joint vs joint_history"
+    ],
+    "metrics": "逐帧错误数、全窗 BER、前半和后半 BER，描述性分析。无生成器与随机种子。"
+  },
+  "hashes": {
+    "docs/protocols/eme_zenodo_dev01.json": "c50bf9be3e5daec1d622256ff98c1e6c94790fd3bc2ff680d1a954f2527aa7a7",
+    "data/eme/camras/maps.npz": "f527f8d31ae2ae8775c43471d0b27cfc133f183b121260f9d561b6f687a2f1e4",
+    "data/eme/camras/sources.json": "f91bdb4b92efffe636020e78b45a28fd68c751c9143a0f4f865794c85c8e09fc",
+    "measured_eme/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "measured_eme/observations.py": "1adba707be169c183fcb1497ad22bccddc94178bddeb12c980e34d46f46d3428",
+    "measured_eme/predictive.py": "8e37d16cc9003d8d73697ae1c3bca8b553e7ad3ea2d06fbf6020cc33450d2c84",
+    "measured_eme/real_eval.py": "6a4a59667dcadafa7f50cf7bab4726265354ced46e9161dcab00a0229c9e67fe",
+    "measured_eme/receiver.py": "bfc9a5efa47161fbc8794b066317505b50cf0242bef90b91d187113af8a4cf5b",
+    "measured_eme/recording.py": "d5c0e51f972f7e5d672decdea77b381dfa6ea079f76e048a457945d7c26a57cb",
+    "measured_eme/screen.py": "91f0a40c9831a6aa6f2a031d551e739a7559e1a0ccd921e072067df6d62c78cc"
+  },
+  "sync": {
+    "10": {
+      "direct_sample": 40002,
+      "echo_sample": 572056,
+      "lag_s": 2.66027,
+      "cfo_hz": 169.6413448509485,
+      "normalized_peak": 0.6390938796377038,
+      "rms": 0.006472817822068206,
+      "noise": 0.18921411043131325,
+      "frames": 23
+    },
+    "20": {
+      "direct_sample": 40002,
+      "echo_sample": 572042,
+      "lag_s": 2.6602,
+      "cfo_hz": 162.56912951371146,
+      "normalized_peak": 0.49045750018869716
+    },
+    "40": {
+      "direct_sample": 40002,
+      "echo_sample": 572084,
+      "lag_s": 2.66041,
+      "cfo_hz": 166.28266423981404,
+      "normalized_peak": 0.2328804959449404
+    }
+  },
+  "results": [
+    {
+      "q": 1,
+      "mode": "fixed",
+      "errors": 10677,
+      "bits": 17664,
+      "ber": 0.6044497282608695,
+      "early": 0.5639204545454545,
+      "late": 0.6416015625,
+      "median_ms": 13.474599982146174
+    },
+    {
+      "q": 1,
+      "mode": "flat_reset",
+      "errors": 4691,
+      "bits": 17664,
+      "ber": 0.2655683876811594,
+      "early": 0.27781723484848486,
+      "late": 0.2543402777777778,
+      "median_ms": 15.821399982087314
+    },
+    {
+      "q": 1,
+      "mode": "flat_history",
+      "errors": 4463,
+      "bits": 17664,
+      "ber": 0.25266077898550726,
+      "early": 0.2833806818181818,
+      "late": 0.22450086805555555,
+      "median_ms": 15.818400017451495
+    },
+    {
+      "q": 1,
+      "mode": "product_history",
+      "errors": 3380,
+      "bits": 17664,
+      "ber": 0.19134963768115942,
+      "early": 0.20833333333333334,
+      "late": 0.17578125,
+      "median_ms": 16.26519998535514
+    },
+    {
+      "q": 1,
+      "mode": "joint_reset",
+      "errors": 2983,
+      "bits": 17664,
+      "ber": 0.16887454710144925,
+      "early": 0.18690814393939392,
+      "late": 0.15234375,
+      "median_ms": 16.086399962659925
+    },
+    {
+      "q": 1,
+      "mode": "joint_history",
+      "errors": 3082,
+      "bits": 17664,
+      "ber": 0.17447916666666666,
+      "early": 0.19566761363636365,
+      "late": 0.1550564236111111,
+      "median_ms": 15.869599999859929
+    },
+    {
+      "q": 1,
+      "mode": "gp_product",
+      "errors": 3407,
+      "bits": 17664,
+      "ber": 0.19287817028985507,
+      "early": 0.21330492424242423,
+      "late": 0.17415364583333334,
+      "median_ms": 21.9352999702096
+    },
+    {
+      "q": 1,
+      "mode": "gp_joint",
+      "errors": 2935,
+      "bits": 17664,
+      "ber": 0.16615715579710144,
+      "early": 0.1814630681818182,
+      "late": 0.1521267361111111,
+      "median_ms": 21.088600042276084
+    },
+    {
+      "q": 1,
+      "mode": "bank_product",
+      "errors": 3396,
+      "bits": 17664,
+      "ber": 0.19225543478260868,
+      "early": 0.2109375,
+      "late": 0.17513020833333334,
+      "median_ms": 85.52729996154085
+    },
+    {
+      "q": 1,
+      "mode": "bank_joint",
+      "errors": 2721,
+      "bits": 17664,
+      "ber": 0.15404211956521738,
+      "early": 0.17388731060606058,
+      "late": 0.13585069444444445,
+      "median_ms": 83.72719999169931
+    },
+    {
+      "q": 2,
+      "mode": "fixed",
+      "errors": 10782,
+      "bits": 17664,
+      "ber": 0.6103940217391305,
+      "early": 0.5679450757575758,
+      "late": 0.6493055555555556,
+      "median_ms": 13.06189998285845
+    },
+    {
+      "q": 2,
+      "mode": "flat_reset",
+      "errors": 4691,
+      "bits": 17664,
+      "ber": 0.2655683876811594,
+      "early": 0.27781723484848486,
+      "late": 0.2543402777777778,
+      "median_ms": 15.369799977634102
+    },
+    {
+      "q": 2,
+      "mode": "flat_history",
+      "errors": 4463,
+      "bits": 17664,
+      "ber": 0.25266077898550726,
+      "early": 0.2833806818181818,
+      "late": 0.22450086805555555,
+      "median_ms": 15.042299986816943
+    },
+    {
+      "q": 2,
+      "mode": "product_history",
+      "errors": 3090,
+      "bits": 17664,
+      "ber": 0.17493206521739132,
+      "early": 0.19543087121212122,
+      "late": 0.15614149305555555,
+      "median_ms": 16.031300008762628
+    },
+    {
+      "q": 2,
+      "mode": "joint_reset",
+      "errors": 2770,
+      "bits": 17664,
+      "ber": 0.1568161231884058,
+      "early": 0.177438446969697,
+      "late": 0.1379123263888889,
+      "median_ms": 15.050899994093925
+    },
+    {
+      "q": 2,
+      "mode": "joint_history",
+      "errors": 2858,
+      "bits": 17664,
+      "ber": 0.1617980072463768,
+      "early": 0.18241003787878787,
+      "late": 0.14290364583333334,
+      "median_ms": 15.41139994515106
+    },
+    {
+      "q": 2,
+      "mode": "gp_product",
+      "errors": 3053,
+      "bits": 17664,
+      "ber": 0.17283740942028983,
+      "early": 0.1923532196969697,
+      "late": 0.15494791666666666,
+      "median_ms": 22.001299948897213
+    },
+    {
+      "q": 2,
+      "mode": "gp_joint",
+      "errors": 2578,
+      "bits": 17664,
+      "ber": 0.1459465579710145,
+      "early": 0.1573153409090909,
+      "late": 0.1355251736111111,
+      "median_ms": 21.029199997428805
+    },
+    {
+      "q": 2,
+      "mode": "bank_product",
+      "errors": 3271,
+      "bits": 17664,
+      "ber": 0.18517889492753623,
+      "early": 0.20762310606060608,
+      "late": 0.16460503472222224,
+      "median_ms": 82.34409999568015
+    },
+    {
+      "q": 2,
+      "mode": "bank_joint",
+      "errors": 2746,
+      "bits": 17664,
+      "ber": 0.1554574275362319,
+      "early": 0.17732007575757577,
+      "late": 0.13541666666666666,
+      "median_ms": 79.54120001522824
+    }
+  ],
+  "rows": [
+    {
+      "q": 1,
+      "mode": "fixed",
+      "frame": 0,
+      "ms": 13.63830000627786,
+      "residual": 7.010732457866806e-06,
+      "errors": 234,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "fixed",
+      "frame": 1,
+      "ms": 13.808799965772778,
+      "residual": 9.880936350602882e-06,
+      "errors": 453,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "fixed",
+      "frame": 2,
+      "ms": 13.533200020901859,
+      "residual": 8.894889450430058e-06,
+      "errors": 461,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "fixed",
+      "frame": 3,
+      "ms": 13.138699985574931,
+      "residual": 8.412477461111324e-06,
+      "errors": 430,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "fixed",
+      "frame": 4,
+      "ms": 13.339500001166016,
+      "residual": 7.37221168874956e-06,
+      "errors": 336,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "fixed",
+      "frame": 5,
+      "ms": 13.356500014197081,
+      "residual": 7.449881520217696e-06,
+      "errors": 345,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "fixed",
+      "frame": 6,
+      "ms": 13.840399973560125,
+      "residual": 6.8990163928559925e-06,
+      "errors": 462,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "fixed",
+      "frame": 7,
+      "ms": 13.517400017008185,
+      "residual": 5.7110988788276924e-06,
+      "errors": 515,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "fixed",
+      "frame": 8,
+      "ms": 13.249000010546297,
+      "residual": 7.5999353366672215e-06,
+      "errors": 511,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "fixed",
+      "frame": 9,
+      "ms": 13.089300016872585,
+      "residual": 5.521745578737428e-06,
+      "errors": 464,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "fixed",
+      "frame": 10,
+      "ms": 13.52259999839589,
+      "residual": 7.8897874665428e-06,
+      "errors": 553,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "fixed",
+      "frame": 11,
+      "ms": 13.435600034426898,
+      "residual": 8.604230503413676e-06,
+      "errors": 488,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "fixed",
+      "frame": 12,
+      "ms": 13.4976000408642,
+      "residual": 6.449248873261253e-06,
+      "errors": 427,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "fixed",
+      "frame": 13,
+      "ms": 14.152600022498518,
+      "residual": 7.3474486400644274e-06,
+      "errors": 521,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "fixed",
+      "frame": 14,
+      "ms": 13.1122000166215,
+      "residual": 6.809743398337803e-06,
+      "errors": 558,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "fixed",
+      "frame": 15,
+      "ms": 13.736699998844415,
+      "residual": 6.429122660641323e-06,
+      "errors": 395,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "fixed",
+      "frame": 16,
+      "ms": 13.474599982146174,
+      "residual": 5.803053469919941e-06,
+      "errors": 474,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "fixed",
+      "frame": 17,
+      "ms": 15.763900009915233,
+      "residual": 7.34981100284599e-06,
+      "errors": 564,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "fixed",
+      "frame": 18,
+      "ms": 13.34619999397546,
+      "residual": 9.92626071162365e-06,
+      "errors": 561,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "fixed",
+      "frame": 19,
+      "ms": 13.11659999191761,
+      "residual": 7.793941817719489e-06,
+      "errors": 544,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "fixed",
+      "frame": 20,
+      "ms": 13.201699999626726,
+      "residual": 6.894627144142555e-06,
+      "errors": 481,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "fixed",
+      "frame": 21,
+      "ms": 13.989700004458427,
+      "residual": 5.257270362822142e-06,
+      "errors": 439,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "fixed",
+      "frame": 22,
+      "ms": 13.243100023828447,
+      "residual": 8.255254667424608e-06,
+      "errors": 461,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_reset",
+      "frame": 0,
+      "ms": 17.404999991413206,
+      "residual": 5.081063984967353e-06,
+      "errors": 216,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_reset",
+      "frame": 1,
+      "ms": 15.128300001379102,
+      "residual": 5.465625729452177e-06,
+      "errors": 286,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_reset",
+      "frame": 2,
+      "ms": 15.465800010133535,
+      "residual": 6.765740513463996e-06,
+      "errors": 240,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_reset",
+      "frame": 3,
+      "ms": 15.36870002746582,
+      "residual": 5.700494862188544e-06,
+      "errors": 150,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_reset",
+      "frame": 4,
+      "ms": 14.328900026157498,
+      "residual": 7.825901226127568e-06,
+      "errors": 252,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_reset",
+      "frame": 5,
+      "ms": 15.236400009598583,
+      "residual": 6.784835905439972e-06,
+      "errors": 277,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_reset",
+      "frame": 6,
+      "ms": 14.539199997670949,
+      "residual": 4.537000707541787e-06,
+      "errors": 149,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_reset",
+      "frame": 7,
+      "ms": 14.602000010199845,
+      "residual": 8.725305274123024e-06,
+      "errors": 225,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_reset",
+      "frame": 8,
+      "ms": 16.028599988203496,
+      "residual": 6.110326101562719e-06,
+      "errors": 167,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_reset",
+      "frame": 9,
+      "ms": 14.960100001189858,
+      "residual": 5.704217293762583e-06,
+      "errors": 191,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_reset",
+      "frame": 10,
+      "ms": 15.796300023794174,
+      "residual": 6.410383272150878e-06,
+      "errors": 194,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_reset",
+      "frame": 11,
+      "ms": 16.119199979584664,
+      "residual": 5.439871176756392e-06,
+      "errors": 248,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_reset",
+      "frame": 12,
+      "ms": 16.48559997556731,
+      "residual": 7.359649218960858e-06,
+      "errors": 115,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_reset",
+      "frame": 13,
+      "ms": 16.306200006511062,
+      "residual": 5.75799452738988e-06,
+      "errors": 108,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_reset",
+      "frame": 14,
+      "ms": 15.821399982087314,
+      "residual": 8.50921674438058e-06,
+      "errors": 124,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_reset",
+      "frame": 15,
+      "ms": 14.428900030907243,
+      "residual": 9.482259473522993e-06,
+      "errors": 212,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_reset",
+      "frame": 16,
+      "ms": 15.957800031173974,
+      "residual": 7.535201961974404e-06,
+      "errors": 198,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_reset",
+      "frame": 17,
+      "ms": 14.467100030742586,
+      "residual": 5.167017630907402e-06,
+      "errors": 227,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_reset",
+      "frame": 18,
+      "ms": 16.076300002168864,
+      "residual": 6.598513683186545e-06,
+      "errors": 160,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_reset",
+      "frame": 19,
+      "ms": 16.724699991755188,
+      "residual": 8.154717671156967e-06,
+      "errors": 194,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_reset",
+      "frame": 20,
+      "ms": 18.968700023833662,
+      "residual": 6.875107294285848e-06,
+      "errors": 240,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_reset",
+      "frame": 21,
+      "ms": 15.960699995048344,
+      "residual": 5.239929275872378e-06,
+      "errors": 295,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_reset",
+      "frame": 22,
+      "ms": 15.92740003252402,
+      "residual": 3.961955105262115e-06,
+      "errors": 223,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_history",
+      "frame": 0,
+      "ms": 17.145499994512647,
+      "residual": 5.081063984967353e-06,
+      "errors": 216,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_history",
+      "frame": 1,
+      "ms": 15.700099989771843,
+      "residual": 5.2909879979943085e-06,
+      "errors": 302,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_history",
+      "frame": 2,
+      "ms": 15.854099998250604,
+      "residual": 5.142714866150086e-06,
+      "errors": 248,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_history",
+      "frame": 3,
+      "ms": 15.32120001502335,
+      "residual": 6.840208400402721e-06,
+      "errors": 162,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_history",
+      "frame": 4,
+      "ms": 15.297300007659942,
+      "residual": 6.894983968956862e-06,
+      "errors": 256,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_history",
+      "frame": 5,
+      "ms": 15.793200000189245,
+      "residual": 9.694601880499205e-06,
+      "errors": 278,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_history",
+      "frame": 6,
+      "ms": 14.802199963014573,
+      "residual": 8.295581649296018e-06,
+      "errors": 163,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_history",
+      "frame": 7,
+      "ms": 14.797799987718463,
+      "residual": 8.033155506080119e-06,
+      "errors": 235,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_history",
+      "frame": 8,
+      "ms": 18.726499984040856,
+      "residual": 5.4139076360730355e-06,
+      "errors": 155,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_history",
+      "frame": 9,
+      "ms": 17.997899965848774,
+      "residual": 7.83858197958161e-06,
+      "errors": 195,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_history",
+      "frame": 10,
+      "ms": 19.026299996767193,
+      "residual": 5.881508982535895e-06,
+      "errors": 184,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_history",
+      "frame": 11,
+      "ms": 16.411199991125613,
+      "residual": 5.66323268970133e-06,
+      "errors": 249,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_history",
+      "frame": 12,
+      "ms": 16.68739999877289,
+      "residual": 7.156575246949601e-06,
+      "errors": 113,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_history",
+      "frame": 13,
+      "ms": 15.719300019554794,
+      "residual": 9.290241440628169e-06,
+      "errors": 82,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_history",
+      "frame": 14,
+      "ms": 16.49190002353862,
+      "residual": 9.023534063103357e-06,
+      "errors": 107,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_history",
+      "frame": 15,
+      "ms": 15.254199970513582,
+      "residual": 5.265821886387463e-06,
+      "errors": 195,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_history",
+      "frame": 16,
+      "ms": 15.958599979057908,
+      "residual": 7.456629807247599e-06,
+      "errors": 187,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_history",
+      "frame": 17,
+      "ms": 15.125200035981834,
+      "residual": 8.08223681479633e-06,
+      "errors": 236,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_history",
+      "frame": 18,
+      "ms": 15.818400017451495,
+      "residual": 8.437265307909967e-06,
+      "errors": 134,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_history",
+      "frame": 19,
+      "ms": 16.587100049946457,
+      "residual": 7.652153657493924e-06,
+      "errors": 73,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_history",
+      "frame": 20,
+      "ms": 16.527800005860627,
+      "residual": 4.783151193901485e-06,
+      "errors": 191,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_history",
+      "frame": 21,
+      "ms": 15.057099983096123,
+      "residual": 9.858917367287328e-06,
+      "errors": 282,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "flat_history",
+      "frame": 22,
+      "ms": 14.722399995662272,
+      "residual": 7.552737964146982e-06,
+      "errors": 220,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "product_history",
+      "frame": 0,
+      "ms": 16.08710002619773,
+      "residual": 8.697215583802466e-06,
+      "errors": 189,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "product_history",
+      "frame": 1,
+      "ms": 15.11540001956746,
+      "residual": 4.773277615952429e-06,
+      "errors": 240,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "product_history",
+      "frame": 2,
+      "ms": 15.275100013241172,
+      "residual": 6.257843685349088e-06,
+      "errors": 201,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "product_history",
+      "frame": 3,
+      "ms": 15.881799976341426,
+      "residual": 6.263893595343893e-06,
+      "errors": 110,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "product_history",
+      "frame": 4,
+      "ms": 15.457900008186698,
+      "residual": 8.905733252674406e-06,
+      "errors": 210,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "product_history",
+      "frame": 5,
+      "ms": 16.46820001769811,
+      "residual": 5.190187584706618e-06,
+      "errors": 210,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "product_history",
+      "frame": 6,
+      "ms": 15.026899985969067,
+      "residual": 4.7168151110684044e-06,
+      "errors": 85,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "product_history",
+      "frame": 7,
+      "ms": 15.267999959178269,
+      "residual": 5.736015789107266e-06,
+      "errors": 166,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "product_history",
+      "frame": 8,
+      "ms": 16.909099998883903,
+      "residual": 6.8852834775841165e-06,
+      "errors": 98,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "product_history",
+      "frame": 9,
+      "ms": 15.732700005173683,
+      "residual": 5.564904774944559e-06,
+      "errors": 125,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "product_history",
+      "frame": 10,
+      "ms": 17.74959999602288,
+      "residual": 8.551205957883862e-06,
+      "errors": 126,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "product_history",
+      "frame": 11,
+      "ms": 16.26519998535514,
+      "residual": 5.474985477776009e-06,
+      "errors": 176,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "product_history",
+      "frame": 12,
+      "ms": 17.80599995981902,
+      "residual": 9.17105780687008e-06,
+      "errors": 55,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "product_history",
+      "frame": 13,
+      "ms": 16.970700002275407,
+      "residual": 6.375448092645134e-06,
+      "errors": 54,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "product_history",
+      "frame": 14,
+      "ms": 17.311499977950007,
+      "residual": 7.996410359051075e-06,
+      "errors": 78,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "product_history",
+      "frame": 15,
+      "ms": 15.786899952217937,
+      "residual": 9.450042737771537e-06,
+      "errors": 177,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "product_history",
+      "frame": 16,
+      "ms": 16.88750000903383,
+      "residual": 6.164257340573528e-06,
+      "errors": 177,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "product_history",
+      "frame": 17,
+      "ms": 15.097399998921901,
+      "residual": 5.1462363569645386e-06,
+      "errors": 178,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "product_history",
+      "frame": 18,
+      "ms": 16.547499981243163,
+      "residual": 7.650675689279543e-06,
+      "errors": 71,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "product_history",
+      "frame": 19,
+      "ms": 17.63419999042526,
+      "residual": 9.636477406249426e-06,
+      "errors": 31,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "product_history",
+      "frame": 20,
+      "ms": 16.493499977514148,
+      "residual": 8.85012465858847e-06,
+      "errors": 174,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "product_history",
+      "frame": 21,
+      "ms": 15.356199990492314,
+      "residual": 4.670432285654706e-06,
+      "errors": 268,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "product_history",
+      "frame": 22,
+      "ms": 16.62229996873066,
+      "residual": 4.9886616892763915e-06,
+      "errors": 181,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_reset",
+      "frame": 0,
+      "ms": 16.211199981626123,
+      "residual": 9.48419796416416e-06,
+      "errors": 187,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_reset",
+      "frame": 1,
+      "ms": 15.862300002481788,
+      "residual": 8.594457077877349e-06,
+      "errors": 229,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_reset",
+      "frame": 2,
+      "ms": 15.628700028173625,
+      "residual": 9.181428774218561e-06,
+      "errors": 199,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_reset",
+      "frame": 3,
+      "ms": 15.694500005338341,
+      "residual": 8.240301047309657e-06,
+      "errors": 97,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_reset",
+      "frame": 4,
+      "ms": 16.203799983486533,
+      "residual": 4.599774382506721e-06,
+      "errors": 197,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_reset",
+      "frame": 5,
+      "ms": 16.08869998017326,
+      "residual": 4.9302498800455114e-06,
+      "errors": 183,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_reset",
+      "frame": 6,
+      "ms": 14.746900007594377,
+      "residual": 8.285651275474188e-06,
+      "errors": 62,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_reset",
+      "frame": 7,
+      "ms": 14.276099973358214,
+      "residual": 5.2544644881446675e-06,
+      "errors": 138,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_reset",
+      "frame": 8,
+      "ms": 16.80739998118952,
+      "residual": 7.765945591089875e-06,
+      "errors": 64,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_reset",
+      "frame": 9,
+      "ms": 15.108200022950768,
+      "residual": 7.071621646409062e-06,
+      "errors": 112,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_reset",
+      "frame": 10,
+      "ms": 18.000399984885007,
+      "residual": 8.507018596379512e-06,
+      "errors": 111,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_reset",
+      "frame": 11,
+      "ms": 15.774899977259338,
+      "residual": 9.216508162549249e-06,
+      "errors": 149,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_reset",
+      "frame": 12,
+      "ms": 18.246399995405227,
+      "residual": 7.059285465067023e-06,
+      "errors": 34,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_reset",
+      "frame": 13,
+      "ms": 16.877799993380904,
+      "residual": 7.173141702106965e-06,
+      "errors": 34,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_reset",
+      "frame": 14,
+      "ms": 16.0664000432007,
+      "residual": 7.726757134991513e-06,
+      "errors": 51,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_reset",
+      "frame": 15,
+      "ms": 16.81760000064969,
+      "residual": 6.888146599600455e-06,
+      "errors": 166,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_reset",
+      "frame": 16,
+      "ms": 16.086399962659925,
+      "residual": 7.125505892938655e-06,
+      "errors": 170,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_reset",
+      "frame": 17,
+      "ms": 14.317799999844283,
+      "residual": 9.831674766423517e-06,
+      "errors": 148,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_reset",
+      "frame": 18,
+      "ms": 16.144099994562566,
+      "residual": 5.740594777290771e-06,
+      "errors": 36,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_reset",
+      "frame": 19,
+      "ms": 14.96860000770539,
+      "residual": 7.387818910558666e-06,
+      "errors": 26,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_reset",
+      "frame": 20,
+      "ms": 16.18179999059066,
+      "residual": 8.799750668515814e-06,
+      "errors": 156,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_reset",
+      "frame": 21,
+      "ms": 14.547200000379235,
+      "residual": 9.15294188044408e-06,
+      "errors": 267,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_reset",
+      "frame": 22,
+      "ms": 16.428500006441027,
+      "residual": 6.977406950283381e-06,
+      "errors": 167,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_history",
+      "frame": 0,
+      "ms": 14.86500003375113,
+      "residual": 9.48419796416416e-06,
+      "errors": 187,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_history",
+      "frame": 1,
+      "ms": 19.04609997291118,
+      "residual": 9.61907799608579e-06,
+      "errors": 235,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_history",
+      "frame": 2,
+      "ms": 16.082300047855824,
+      "residual": 7.3144379752103e-06,
+      "errors": 209,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_history",
+      "frame": 3,
+      "ms": 16.200500016566366,
+      "residual": 7.661659763497612e-06,
+      "errors": 105,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_history",
+      "frame": 4,
+      "ms": 14.15379997342825,
+      "residual": 9.530797485991122e-06,
+      "errors": 205,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_history",
+      "frame": 5,
+      "ms": 14.985300018452108,
+      "residual": 7.012640649322167e-06,
+      "errors": 189,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_history",
+      "frame": 6,
+      "ms": 14.443599968217313,
+      "residual": 4.863257603040799e-06,
+      "errors": 74,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_history",
+      "frame": 7,
+      "ms": 14.34940000763163,
+      "residual": 7.98714120514995e-06,
+      "errors": 148,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_history",
+      "frame": 8,
+      "ms": 15.896799974143505,
+      "residual": 9.115367216961935e-06,
+      "errors": 73,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_history",
+      "frame": 9,
+      "ms": 15.153000014834106,
+      "residual": 7.956280311611602e-06,
+      "errors": 117,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_history",
+      "frame": 10,
+      "ms": 16.14980003796518,
+      "residual": 9.239176711716251e-06,
+      "errors": 111,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_history",
+      "frame": 11,
+      "ms": 15.886500012129545,
+      "residual": 5.276749613965011e-06,
+      "errors": 173,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_history",
+      "frame": 12,
+      "ms": 16.601000039372593,
+      "residual": 6.659158207443168e-06,
+      "errors": 38,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_history",
+      "frame": 13,
+      "ms": 15.48579998780042,
+      "residual": 9.120787554523555e-06,
+      "errors": 38,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_history",
+      "frame": 14,
+      "ms": 14.922500005923212,
+      "residual": 6.379577935423606e-06,
+      "errors": 56,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_history",
+      "frame": 15,
+      "ms": 15.98220004234463,
+      "residual": 8.057157067381073e-06,
+      "errors": 167,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_history",
+      "frame": 16,
+      "ms": 16.846799990162253,
+      "residual": 7.11274433202419e-06,
+      "errors": 171,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_history",
+      "frame": 17,
+      "ms": 14.362999994773418,
+      "residual": 9.704223519077532e-06,
+      "errors": 148,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_history",
+      "frame": 18,
+      "ms": 16.401999979279935,
+      "residual": 8.455563172159214e-06,
+      "errors": 41,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_history",
+      "frame": 19,
+      "ms": 15.931100002489984,
+      "residual": 5.838157741905597e-06,
+      "errors": 15,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_history",
+      "frame": 20,
+      "ms": 15.774100029375404,
+      "residual": 7.571524698763668e-06,
+      "errors": 147,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_history",
+      "frame": 21,
+      "ms": 15.869599999859929,
+      "residual": 6.045327481671657e-06,
+      "errors": 267,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "joint_history",
+      "frame": 22,
+      "ms": 15.535800019279122,
+      "residual": 8.135835378472068e-06,
+      "errors": 168,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_product",
+      "frame": 0,
+      "ms": 23.421999998390675,
+      "residual": 6.858980561817466e-06,
+      "errors": 199,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_product",
+      "frame": 1,
+      "ms": 27.094800025224686,
+      "residual": 4.312000409620085e-06,
+      "errors": 261,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_product",
+      "frame": 2,
+      "ms": 28.446200012695044,
+      "residual": 6.417992197279744e-06,
+      "errors": 207,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_product",
+      "frame": 3,
+      "ms": 22.443800000473857,
+      "residual": 6.118386518754216e-06,
+      "errors": 114,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_product",
+      "frame": 4,
+      "ms": 22.185000008903444,
+      "residual": 7.017898154099462e-06,
+      "errors": 215,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_product",
+      "frame": 5,
+      "ms": 21.52020001085475,
+      "residual": 4.943073290903016e-06,
+      "errors": 210,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_product",
+      "frame": 6,
+      "ms": 20.740000007208437,
+      "residual": 4.9173194542585305e-06,
+      "errors": 89,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_product",
+      "frame": 7,
+      "ms": 19.985799968708307,
+      "residual": 5.4234318322978285e-06,
+      "errors": 173,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_product",
+      "frame": 8,
+      "ms": 21.124100021552294,
+      "residual": 6.701814156183044e-06,
+      "errors": 95,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_product",
+      "frame": 9,
+      "ms": 20.84309997735545,
+      "residual": 5.357919549812973e-06,
+      "errors": 116,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_product",
+      "frame": 10,
+      "ms": 22.18669996364042,
+      "residual": 8.483451020700332e-06,
+      "errors": 123,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_product",
+      "frame": 11,
+      "ms": 21.82130003347993,
+      "residual": 4.751257387256457e-06,
+      "errors": 188,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_product",
+      "frame": 12,
+      "ms": 22.700400033500046,
+      "residual": 8.866450810149596e-06,
+      "errors": 57,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_product",
+      "frame": 13,
+      "ms": 21.984299994073808,
+      "residual": 5.757515348580949e-06,
+      "errors": 55,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_product",
+      "frame": 14,
+      "ms": 22.34700002009049,
+      "residual": 7.1595213560176655e-06,
+      "errors": 71,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_product",
+      "frame": 15,
+      "ms": 21.344199951272458,
+      "residual": 8.515464968668132e-06,
+      "errors": 178,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_product",
+      "frame": 16,
+      "ms": 21.562399982940406,
+      "residual": 6.215856999524592e-06,
+      "errors": 175,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_product",
+      "frame": 17,
+      "ms": 20.266200008336455,
+      "residual": 4.911910182047594e-06,
+      "errors": 172,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_product",
+      "frame": 18,
+      "ms": 21.9352999702096,
+      "residual": 7.73873625808476e-06,
+      "errors": 66,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_product",
+      "frame": 19,
+      "ms": 22.33810001052916,
+      "residual": 8.861346139932543e-06,
+      "errors": 26,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_product",
+      "frame": 20,
+      "ms": 22.00019999872893,
+      "residual": 5.487258149097584e-06,
+      "errors": 163,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_product",
+      "frame": 21,
+      "ms": 20.92320000519976,
+      "residual": 4.546110110509662e-06,
+      "errors": 273,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_product",
+      "frame": 22,
+      "ms": 21.671800001058728,
+      "residual": 5.084933281194125e-06,
+      "errors": 181,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_joint",
+      "frame": 0,
+      "ms": 22.38839998608455,
+      "residual": 7.096657367070524e-06,
+      "errors": 183,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_joint",
+      "frame": 1,
+      "ms": 21.408499975223094,
+      "residual": 4.220726626741774e-06,
+      "errors": 213,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_joint",
+      "frame": 2,
+      "ms": 20.944999996572733,
+      "residual": 5.703299922369945e-06,
+      "errors": 188,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_joint",
+      "frame": 3,
+      "ms": 21.7248999979347,
+      "residual": 4.91662997292055e-06,
+      "errors": 98,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_joint",
+      "frame": 4,
+      "ms": 20.26969997677952,
+      "residual": 9.881549785495017e-06,
+      "errors": 159,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_joint",
+      "frame": 5,
+      "ms": 20.746599999256432,
+      "residual": 5.780876276409245e-06,
+      "errors": 185,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_joint",
+      "frame": 6,
+      "ms": 20.915500004775822,
+      "residual": 6.14123283796741e-06,
+      "errors": 85,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_joint",
+      "frame": 7,
+      "ms": 26.193999976385385,
+      "residual": 8.17762467910963e-06,
+      "errors": 124,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_joint",
+      "frame": 8,
+      "ms": 20.479900005739182,
+      "residual": 8.724893213535204e-06,
+      "errors": 70,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_joint",
+      "frame": 9,
+      "ms": 20.990699995309114,
+      "residual": 4.336170464070826e-06,
+      "errors": 115,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_joint",
+      "frame": 10,
+      "ms": 22.088100027758628,
+      "residual": 7.749813733760997e-06,
+      "errors": 113,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_joint",
+      "frame": 11,
+      "ms": 21.3274999987334,
+      "residual": 6.415600544658621e-06,
+      "errors": 134,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_joint",
+      "frame": 12,
+      "ms": 22.63729996047914,
+      "residual": 7.931322357536549e-06,
+      "errors": 54,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_joint",
+      "frame": 13,
+      "ms": 20.479500002693385,
+      "residual": 4.736528629487638e-06,
+      "errors": 26,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_joint",
+      "frame": 14,
+      "ms": 20.899199997074902,
+      "residual": 6.4203344475990415e-06,
+      "errors": 63,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_joint",
+      "frame": 15,
+      "ms": 20.520799967925996,
+      "residual": 8.877797599047296e-06,
+      "errors": 165,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_joint",
+      "frame": 16,
+      "ms": 22.28490001289174,
+      "residual": 6.922576780816582e-06,
+      "errors": 175,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_joint",
+      "frame": 17,
+      "ms": 19.57070000935346,
+      "residual": 7.741575117094482e-06,
+      "errors": 140,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_joint",
+      "frame": 18,
+      "ms": 21.088600042276084,
+      "residual": 5.446006803600186e-06,
+      "errors": 49,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_joint",
+      "frame": 19,
+      "ms": 21.384399966336787,
+      "residual": 7.187847942771656e-06,
+      "errors": 13,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_joint",
+      "frame": 20,
+      "ms": 21.661699982360005,
+      "residual": 8.462122324437093e-06,
+      "errors": 154,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_joint",
+      "frame": 21,
+      "ms": 20.831700006965548,
+      "residual": 4.671203590903781e-06,
+      "errors": 244,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "gp_joint",
+      "frame": 22,
+      "ms": 21.753899985924363,
+      "residual": 5.98890570303875e-06,
+      "errors": 185,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_product",
+      "frame": 0,
+      "ms": 88.27339997515082,
+      "residual": 8.783526998709209e-06,
+      "weights": [
+        0.08060139106102306,
+        0.30200889072784143,
+        0.07038224541198784,
+        0.14814559827125612,
+        0.2232647557308759,
+        0.10239041307789931,
+        0.026076072726223046,
+        0.026468460911785487,
+        0.020662172081107755
+      ],
+      "errors": 194,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_product",
+      "frame": 1,
+      "ms": 86.98560000630096,
+      "residual": 6.936564210647383e-06,
+      "weights": [
+        0.045169001489087104,
+        0.2251347545970826,
+        0.08991542176100394,
+        0.1661091433416543,
+        0.24813617051864437,
+        0.12509098917325803,
+        0.035331322345137084,
+        0.03612340058006948,
+        0.028989796194063028
+      ],
+      "errors": 228,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_product",
+      "frame": 2,
+      "ms": 86.7566000088118,
+      "residual": 9.502661512321142e-06,
+      "weights": [
+        0.01638913378473379,
+        0.16911178008412642,
+        0.11528805282617335,
+        0.16912001277945735,
+        0.26204887872159294,
+        0.14229792435087474,
+        0.04346065035238956,
+        0.0452229936315881,
+        0.037060573469063704
+      ],
+      "errors": 200,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_product",
+      "frame": 3,
+      "ms": 86.50750003289431,
+      "residual": 6.4144300068775665e-06,
+      "weights": [
+        0.00874048177306317,
+        0.10066696920295426,
+        0.08174364709746068,
+        0.18979218385117372,
+        0.287237631251826,
+        0.16728910443207268,
+        0.056452214817016885,
+        0.05882668791271434,
+        0.0492510796617183
+      ],
+      "errors": 109,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_product",
+      "frame": 4,
+      "ms": 84.90859996527433,
+      "residual": 9.129709658046108e-06,
+      "weights": [
+        0.002213536052911378,
+        0.2359249523806177,
+        0.02479067847527179,
+        0.15767691104066225,
+        0.2726069449696341,
+        0.14339891363794005,
+        0.05515054154844176,
+        0.05955819357507704,
+        0.04867932831944388
+      ],
+      "errors": 206,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_product",
+      "frame": 5,
+      "ms": 88.40469998540357,
+      "residual": 9.196658232756058e-06,
+      "weights": [
+        0.002252402752092121,
+        0.14492351848548068,
+        0.017596134494002817,
+        0.17835506013353591,
+        0.29121514750780214,
+        0.16177852344646104,
+        0.06883998142276193,
+        0.07370471198352677,
+        0.061334519774336634
+      ],
+      "errors": 220,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_product",
+      "frame": 6,
+      "ms": 87.3077999567613,
+      "residual": 4.6841293195481065e-06,
+      "weights": [
+        0.005687645136488847,
+        0.04247877673337483,
+        0.0069910145093096225,
+        0.2190958616720679,
+        0.29838981745866067,
+        0.17488727627163342,
+        0.08701408072293024,
+        0.08943737871443005,
+        0.07601814878110433
+      ],
+      "errors": 91,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_product",
+      "frame": 7,
+      "ms": 95.152500027325,
+      "residual": 4.616740583758858e-06,
+      "weights": [
+        0.0035376173151381923,
+        0.036072589730689227,
+        0.0030812139153983072,
+        0.21870311000363268,
+        0.2942956886984852,
+        0.17021228006197764,
+        0.09446720249111572,
+        0.0970965528239308,
+        0.0825337449596323
+      ],
+      "errors": 164,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_product",
+      "frame": 8,
+      "ms": 85.83499997621402,
+      "residual": 9.321243599362027e-06,
+      "weights": [
+        0.0007675189572739262,
+        0.014291716353382054,
+        0.0011743152396706603,
+        0.21413304797428503,
+        0.2910490519888835,
+        0.1769914390464444,
+        0.1030148734798204,
+        0.10664668631740482,
+        0.09193135064283518
+      ],
+      "errors": 104,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_product",
+      "frame": 9,
+      "ms": 85.52729996154085,
+      "residual": 8.095184114780257e-06,
+      "weights": [
+        0.0003003237293779102,
+        0.007777956307729414,
+        0.00027807603298814703,
+        0.21264222068357433,
+        0.2865612743585253,
+        0.17103107705863557,
+        0.10984103530746174,
+        0.11371803004711213,
+        0.09785000647459544
+      ],
+      "errors": 130,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_product",
+      "frame": 10,
+      "ms": 87.3280999949202,
+      "residual": 8.373579456813318e-06,
+      "weights": [
+        4.8748657986251654e-05,
+        0.003183978060120131,
+        6.811031313059855e-05,
+        0.20267444170009394,
+        0.28527844494948096,
+        0.16878613803574485,
+        0.11520594743457399,
+        0.12087905100977718,
+        0.10387513983909205
+      ],
+      "errors": 136,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_product",
+      "frame": 11,
+      "ms": 82.4020000291057,
+      "residual": 5.91487907987793e-06,
+      "weights": [
+        2.208106678028777e-06,
+        0.0033477133856966127,
+        3.352576363471784e-05,
+        0.17493727943713253,
+        0.29982966323398585,
+        0.16953923689846595,
+        0.11591681342806472,
+        0.12800740970285115,
+        0.10838615004349042
+      ],
+      "errors": 180,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_product",
+      "frame": 12,
+      "ms": 82.7051000087522,
+      "residual": 5.2524252004675925e-06,
+      "weights": [
+        2.2848190185737642e-07,
+        0.00229407537488499,
+        1.4436479004150974e-05,
+        0.1575411755654526,
+        0.3050039317297427,
+        0.17052279137476473,
+        0.11751172795094865,
+        0.1341002681655006,
+        0.11301136487779974
+      ],
+      "errors": 63,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_product",
+      "frame": 13,
+      "ms": 84.24769999692217,
+      "residual": 5.375606879567352e-06,
+      "weights": [
+        8.508504342507466e-09,
+        0.005391336098725747,
+        1.9989581409178437e-06,
+        0.13420754181009137,
+        0.33272730068814277,
+        0.16027379504565523,
+        0.11506852408149985,
+        0.13948133837508236,
+        0.1128481564341572
+      ],
+      "errors": 51,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_product",
+      "frame": 14,
+      "ms": 82.23230001749471,
+      "residual": 8.178662036395462e-06,
+      "weights": [
+        2.9066002772861266e-09,
+        0.006920638626472969,
+        5.6958773782146205e-08,
+        0.13440596474051839,
+        0.35109746329965463,
+        0.13551683588088081,
+        0.11771034769126318,
+        0.1438546876126135,
+        0.11049400228322255
+      ],
+      "errors": 76,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_product",
+      "frame": 15,
+      "ms": 80.35190001828596,
+      "residual": 4.2362740875757005e-06,
+      "weights": [
+        2.5680887772308536e-09,
+        0.007878576287045332,
+        4.228755150622942e-09,
+        0.13507854979928782,
+        0.36523916133792134,
+        0.11670850794186544,
+        0.11983189850671741,
+        0.14712755382107734,
+        0.10813574550924128
+      ],
+      "errors": 175,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_product",
+      "frame": 16,
+      "ms": 79.85289994394407,
+      "residual": 4.713319945368066e-06,
+      "weights": [
+        2.433386289463907e-09,
+        0.001581204222132297,
+        4.787231985308822e-09,
+        0.13751027316733486,
+        0.34007310725272666,
+        0.1258091399870232,
+        0.1262468395726328,
+        0.152412091468435,
+        0.11636733710909702
+      ],
+      "errors": 172,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_product",
+      "frame": 17,
+      "ms": 81.3777000294067,
+      "residual": 7.32729521973472e-06,
+      "weights": [
+        6.980032410079845e-09,
+        0.0010930567400639164,
+        2.537280532047908e-09,
+        0.14663454872841242,
+        0.32722022727325495,
+        0.1197003007088591,
+        0.13173392402585757,
+        0.15505668212659834,
+        0.11856125087964081
+      ],
+      "errors": 173,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_product",
+      "frame": 18,
+      "ms": 82.27850002003834,
+      "residual": 7.374769762539206e-06,
+      "weights": [
+        2.5650143287268707e-08,
+        0.0007603258361342036,
+        1.0731845927654838e-09,
+        0.1588834343852416,
+        0.31655977458161055,
+        0.11069286528095644,
+        0.13716175327076033,
+        0.156800150962163,
+        0.119141668959806
+      ],
+      "errors": 69,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_product",
+      "frame": 19,
+      "ms": 86.7117999587208,
+      "residual": 6.476702084439439e-06,
+      "weights": [
+        3.4935861189532114e-09,
+        0.001952132445804107,
+        6.036263393077427e-11,
+        0.14275964710923486,
+        0.35223572498411937,
+        0.09669681888862652,
+        0.13296136754454613,
+        0.15951030879066802,
+        0.11388399668305221
+      ],
+      "errors": 38,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_product",
+      "frame": 20,
+      "ms": 86.28380001755431,
+      "residual": 7.404705496470005e-06,
+      "weights": [
+        1.8336222850434562e-09,
+        0.0025563251505808333,
+        3.469185494226942e-12,
+        0.14372137189006282,
+        0.3689442880981085,
+        0.08202669734070847,
+        0.13319765144899098,
+        0.1605181003036547,
+        0.10903556393080224
+      ],
+      "errors": 160,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_product",
+      "frame": 21,
+      "ms": 78.59669998288155,
+      "residual": 5.125245378991835e-06,
+      "weights": [
+        4.9098922387592625e-09,
+        0.0019056157902755655,
+        8.804552595243163e-12,
+        0.1498189831304433,
+        0.35043308613194224,
+        0.08466097232990842,
+        0.13766423914929427,
+        0.16254791547526506,
+        0.11296918307417425
+      ],
+      "errors": 274,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_product",
+      "frame": 22,
+      "ms": 85.02139995107427,
+      "residual": 8.050807672173515e-06,
+      "weights": [
+        8.709912765332235e-09,
+        0.0009652312392584133,
+        1.2324406552384324e-10,
+        0.14982977245440618,
+        0.32268716484146887,
+        0.09794003845750163,
+        0.14182962368672933,
+        0.16524242603177958,
+        0.12150573445569918
+      ],
+      "errors": 183,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_joint",
+      "frame": 0,
+      "ms": 85.53099998971447,
+      "residual": 7.172503062760635e-06,
+      "weights": [
+        0.0573752524567451,
+        0.3173099109603814,
+        0.06496995591737416,
+        0.08973088233343604,
+        0.27838773799454564,
+        0.08648536239955917,
+        0.029564140626800448,
+        0.048437639719785625,
+        0.027739117591372393
+      ],
+      "errors": 183,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_joint",
+      "frame": 1,
+      "ms": 82.15520001249388,
+      "residual": 9.341963598691424e-06,
+      "weights": [
+        0.00023689638389759826,
+        0.01657737073525206,
+        0.02390744460579699,
+        0.027451671836815798,
+        0.3449589268933817,
+        0.2560184861908547,
+        0.06778749792589919,
+        0.16366079338990694,
+        0.09940091203819496
+      ],
+      "errors": 170,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_joint",
+      "frame": 2,
+      "ms": 83.72719999169931,
+      "residual": 5.066068407116045e-06,
+      "weights": [
+        6.52011359666871e-07,
+        0.00044052330532357855,
+        0.004963900795012,
+        0.008204873712536196,
+        0.21558229121551653,
+        0.32003320544387936,
+        0.0753774134059385,
+        0.23473075516327105,
+        0.1406663849471631
+      ],
+      "errors": 188,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_joint",
+      "frame": 3,
+      "ms": 84.45909997681156,
+      "residual": 4.9209637273539516e-06,
+      "weights": [
+        2.5342249672137103e-09,
+        5.626314725909883e-06,
+        7.899045448108341e-05,
+        0.0026033680643873904,
+        0.11793068034489487,
+        0.20126169382862338,
+        0.08919267740195246,
+        0.35980398585902923,
+        0.22912297519768088
+      ],
+      "errors": 119,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_joint",
+      "frame": 4,
+      "ms": 83.83419999154285,
+      "residual": 7.43483069565009e-06,
+      "weights": [
+        1.9970453384402232e-12,
+        8.898519801253994e-06,
+        2.8432574490524896e-07,
+        0.000625239346195771,
+        0.1587364660320835,
+        0.0757083512389965,
+        0.08831026839305921,
+        0.4087565983838369,
+        0.26785389375828494
+      ],
+      "errors": 158,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_joint",
+      "frame": 5,
+      "ms": 83.41770002152771,
+      "residual": 4.095842379553191e-06,
+      "weights": [
+        8.949879608665292e-14,
+        3.293706592490025e-07,
+        2.032923531111328e-08,
+        0.000266315663268436,
+        0.1033162833738935,
+        0.05119081687688178,
+        0.08799042859030251,
+        0.51798871997387,
+        0.23924708582179957
+      ],
+      "errors": 209,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_joint",
+      "frame": 6,
+      "ms": 83.85479997377843,
+      "residual": 5.3297172768031486e-06,
+      "weights": [
+        1.565845223105947e-13,
+        1.954056949866881e-09,
+        2.589311635437731e-10,
+        0.0004520797806285044,
+        0.036029762637318774,
+        0.024562988860840587,
+        0.1067602756332708,
+        0.5516680356720796,
+        0.28052685520271725
+      ],
+      "errors": 58,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_joint",
+      "frame": 7,
+      "ms": 86.45920001436025,
+      "residual": 4.351461464745978e-06,
+      "weights": [
+        3.9374351135869565e-15,
+        1.1141277893069602e-09,
+        1.8920523378957132e-11,
+        0.00014163732474786357,
+        0.04391091333121991,
+        0.013231590831290344,
+        0.10696291608652615,
+        0.5920759606880128,
+        0.24367698060515067
+      ],
+      "errors": 109,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_joint",
+      "frame": 8,
+      "ms": 88.20369996828958,
+      "residual": 5.544836678040871e-06,
+      "weights": [
+        5.019651348915979e-18,
+        1.1724246620158455e-10,
+        1.9292332910956762e-14,
+        1.8599073345616953e-05,
+        0.05301950714367701,
+        0.0007757645512229281,
+        0.08100429378915527,
+        0.7498905898916842,
+        0.11529124543365325
+      ],
+      "errors": 41,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_joint",
+      "frame": 9,
+      "ms": 81.80769998580217,
+      "residual": 6.998625046919219e-06,
+      "weights": [
+        1.3205009880920087e-20,
+        1.3249143424826796e-11,
+        3.611479323565985e-18,
+        1.8903865808556781e-06,
+        0.04036785202278842,
+        1.6327506269078344e-05,
+        0.042246476396512515,
+        0.8853566654491133,
+        0.03201078822548684
+      ],
+      "errors": 114,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_joint",
+      "frame": 10,
+      "ms": 82.33599999221042,
+      "residual": 5.141529455813968e-06,
+      "weights": [
+        6.638914646738429e-25,
+        6.711128369140045e-13,
+        1.786640411686745e-20,
+        3.421893118964151e-08,
+        0.027613853709990335,
+        3.2756784076485443e-06,
+        0.01466711803026944,
+        0.9364201942173341,
+        0.021295524144396262
+      ],
+      "errors": 120,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_joint",
+      "frame": 11,
+      "ms": 81.45970001351088,
+      "residual": 9.750699270132333e-06,
+      "weights": [
+        2.316681261812861e-30,
+        1.1063498694092624e-13,
+        1.5635611794144724e-20,
+        4.803691323116948e-10,
+        0.018329666617707432,
+        7.229057417321829e-06,
+        0.008244008237760692,
+        0.9475797836090498,
+        0.02583931199758512
+      ],
+      "errors": 85,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_joint",
+      "frame": 12,
+      "ms": 85.61060001375154,
+      "residual": 6.158745280582325e-06,
+      "weights": [
+        6.640604516238086e-35,
+        6.97938197011234e-15,
+        3.1607967764115576e-22,
+        7.114732313067638e-12,
+        0.006901323393882765,
+        2.1953844874545737e-06,
+        0.0021850332670400093,
+        0.973046709891451,
+        0.01786473805601704
+      ],
+      "errors": 23,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_joint",
+      "frame": 13,
+      "ms": 81.13990002311766,
+      "residual": 4.917153143396099e-06,
+      "weights": [
+        1.5583684914845814e-42,
+        3.573025683497378e-14,
+        4.320186873286305e-28,
+        8.984470041185044e-15,
+        0.01659895252951272,
+        6.089070577379604e-09,
+        0.0003371251196737199,
+        0.979941269965136,
+        0.003122646296562549
+      ],
+      "errors": 24,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_joint",
+      "frame": 14,
+      "ms": 83.22149998275563,
+      "residual": 6.6835724097145325e-06,
+      "weights": [
+        3.4143886780393387e-47,
+        6.8305374703313015e-15,
+        8.391848524459635e-37,
+        1.6002225450081054e-16,
+        0.015234276073169743,
+        2.4543736310589488e-12,
+        0.00012199793864533266,
+        0.9842809292921103,
+        0.00036279669361303905
+      ],
+      "errors": 48,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_joint",
+      "frame": 15,
+      "ms": 82.30930002173409,
+      "residual": 6.814107533811559e-06,
+      "weights": [
+        4.066561451446942e-48,
+        1.0690896250270949e-15,
+        1.956296893697664e-42,
+        9.129962991809642e-17,
+        0.009669158831962744,
+        3.4240785717439085e-14,
+        0.00010113248872150972,
+        0.9900315152840568,
+        0.00019819339522350607
+      ],
+      "errors": 131,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_joint",
+      "frame": 16,
+      "ms": 85.2731000049971,
+      "residual": 6.0724146305127815e-06,
+      "weights": [
+        5.843251870254615e-47,
+        3.374119787346954e-17,
+        2.650183647509505e-42,
+        5.388349938310606e-16,
+        0.00822112602994728,
+        5.38702446441752e-14,
+        0.00019566451329446524,
+        0.991336097116511,
+        0.0002471123401928697
+      ],
+      "errors": 170,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_joint",
+      "frame": 17,
+      "ms": 84.29100003559142,
+      "residual": 3.333570864284265e-06,
+      "weights": [
+        2.348816292991908e-44,
+        3.21951565341668e-17,
+        2.283889948379288e-42,
+        9.877482627612647e-15,
+        0.010719058673048957,
+        1.611285430106298e-13,
+        0.00044428242651183605,
+        0.9883574439676207,
+        0.0004792149326475094
+      ],
+      "errors": 113,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_joint",
+      "frame": 18,
+      "ms": 83.19710002979264,
+      "residual": 6.21838154217035e-06,
+      "weights": [
+        1.8941504485987778e-42,
+        4.476708292091155e-18,
+        2.7458869372085728e-43,
+        5.3803991679723093e-14,
+        0.004633242663660632,
+        9.625444674568257e-14,
+        0.0008039821074418685,
+        0.9941001705480312,
+        0.0004626046807161511
+      ],
+      "errors": 25,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_joint",
+      "frame": 19,
+      "ms": 85.12070000870153,
+      "residual": 9.131317355562563e-06,
+      "weights": [
+        2.1213756732896223e-46,
+        1.1886896123189711e-17,
+        1.7827670369481413e-50,
+        2.6991814848461445e-15,
+        0.006824025750266192,
+        4.534940996966577e-17,
+        0.000298631975896231,
+        0.9928267142064442,
+        5.0628067390533716e-05
+      ],
+      "errors": 20,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_joint",
+      "frame": 20,
+      "ms": 91.22699999716133,
+      "residual": 8.806633342883877e-06,
+      "weights": [
+        3.24262588425151e-50,
+        4.4856328242959724e-18,
+        5.094546258005913e-56,
+        6.376295325263428e-17,
+        0.006241424119321639,
+        3.7261940483193273e-19,
+        8.190384075468323e-05,
+        0.9936644978177743,
+        1.217422214927962e-05
+      ],
+      "errors": 129,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_joint",
+      "frame": 21,
+      "ms": 82.68210000824183,
+      "residual": 6.734844043765866e-06,
+      "weights": [
+        9.184333079453395e-49,
+        3.0966286314192707e-18,
+        1.8063653342951377e-54,
+        2.077203848403025e-16,
+        0.006795870794275889,
+        1.8292275440925047e-18,
+        0.00010718141630605841,
+        0.9930790324455364,
+        1.7915343881387084e-05
+      ],
+      "errors": 290,
+      "bits": 768
+    },
+    {
+      "q": 1,
+      "mode": "bank_joint",
+      "frame": 22,
+      "ms": 82.78100000461563,
+      "residual": 5.941334487155219e-06,
+      "weights": [
+        1.2774606854499864e-46,
+        9.441913750668012e-19,
+        8.069217781175924e-50,
+        2.9693471081167927e-15,
+        0.006594492947494499,
+        1.3070694859166326e-16,
+        0.000277011537665691,
+        0.9930884186917863,
+        4.007682305071545e-05
+      ],
+      "errors": 194,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "fixed",
+      "frame": 0,
+      "ms": 14.59979999344796,
+      "residual": 6.088997688298957e-06,
+      "errors": 233,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "fixed",
+      "frame": 1,
+      "ms": 12.572600040584803,
+      "residual": 8.410890313788243e-06,
+      "errors": 455,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "fixed",
+      "frame": 2,
+      "ms": 12.59820000268519,
+      "residual": 7.624690871822068e-06,
+      "errors": 472,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "fixed",
+      "frame": 3,
+      "ms": 13.334100018255413,
+      "residual": 6.492766241903184e-06,
+      "errors": 435,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "fixed",
+      "frame": 4,
+      "ms": 13.22339999023825,
+      "residual": 6.393356697138512e-06,
+      "errors": 331,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "fixed",
+      "frame": 5,
+      "ms": 13.35680001648143,
+      "residual": 7.162565341417047e-06,
+      "errors": 347,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "fixed",
+      "frame": 6,
+      "ms": 13.030100031755865,
+      "residual": 6.000829114320569e-06,
+      "errors": 472,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "fixed",
+      "frame": 7,
+      "ms": 14.050600002519786,
+      "residual": 8.640352768943785e-06,
+      "errors": 512,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "fixed",
+      "frame": 8,
+      "ms": 13.488100026734173,
+      "residual": 6.601183897969669e-06,
+      "errors": 513,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "fixed",
+      "frame": 9,
+      "ms": 13.101299991831183,
+      "residual": 8.874358723783115e-06,
+      "errors": 473,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "fixed",
+      "frame": 10,
+      "ms": 13.06189998285845,
+      "residual": 5.611930392894516e-06,
+      "errors": 555,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "fixed",
+      "frame": 11,
+      "ms": 12.602900038473308,
+      "residual": 6.490346118856184e-06,
+      "errors": 500,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "fixed",
+      "frame": 12,
+      "ms": 12.639799970202148,
+      "residual": 9.404819737430403e-06,
+      "errors": 429,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "fixed",
+      "frame": 13,
+      "ms": 12.904600007459521,
+      "residual": 7.247059471817344e-06,
+      "errors": 531,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "fixed",
+      "frame": 14,
+      "ms": 12.929700023960322,
+      "residual": 5.810201170361344e-06,
+      "errors": 559,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "fixed",
+      "frame": 15,
+      "ms": 13.592500006780028,
+      "residual": 5.751302772686077e-06,
+      "errors": 404,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "fixed",
+      "frame": 16,
+      "ms": 12.663499976042658,
+      "residual": 5.818704464000241e-06,
+      "errors": 476,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "fixed",
+      "frame": 17,
+      "ms": 13.10490001924336,
+      "residual": 6.174656823377695e-06,
+      "errors": 570,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "fixed",
+      "frame": 18,
+      "ms": 13.041400001384318,
+      "residual": 8.536900869717912e-06,
+      "errors": 560,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "fixed",
+      "frame": 19,
+      "ms": 14.234300004318357,
+      "residual": 7.556616045441562e-06,
+      "errors": 564,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "fixed",
+      "frame": 20,
+      "ms": 12.363399961031973,
+      "residual": 9.920731929530627e-06,
+      "errors": 487,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "fixed",
+      "frame": 21,
+      "ms": 12.735099997371435,
+      "residual": 8.321110073744487e-06,
+      "errors": 438,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "fixed",
+      "frame": 22,
+      "ms": 13.447800010908395,
+      "residual": 7.85901742999732e-06,
+      "errors": 466,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_reset",
+      "frame": 0,
+      "ms": 15.693399996962398,
+      "residual": 5.081063984967353e-06,
+      "errors": 216,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_reset",
+      "frame": 1,
+      "ms": 14.129300019703805,
+      "residual": 5.465625729452177e-06,
+      "errors": 286,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_reset",
+      "frame": 2,
+      "ms": 14.746000000741333,
+      "residual": 6.765740513463996e-06,
+      "errors": 240,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_reset",
+      "frame": 3,
+      "ms": 14.921499998308718,
+      "residual": 5.700494862188544e-06,
+      "errors": 150,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_reset",
+      "frame": 4,
+      "ms": 14.030600024852902,
+      "residual": 7.825901226127568e-06,
+      "errors": 252,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_reset",
+      "frame": 5,
+      "ms": 15.125399979297072,
+      "residual": 6.784835905439972e-06,
+      "errors": 277,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_reset",
+      "frame": 6,
+      "ms": 13.606299995444715,
+      "residual": 4.537000707541787e-06,
+      "errors": 149,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_reset",
+      "frame": 7,
+      "ms": 14.772600028663874,
+      "residual": 8.725305274123024e-06,
+      "errors": 225,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_reset",
+      "frame": 8,
+      "ms": 16.538300027605146,
+      "residual": 6.110326101562719e-06,
+      "errors": 167,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_reset",
+      "frame": 9,
+      "ms": 14.978000021073967,
+      "residual": 5.704217293762583e-06,
+      "errors": 191,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_reset",
+      "frame": 10,
+      "ms": 16.37929998105392,
+      "residual": 6.410383272150878e-06,
+      "errors": 194,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_reset",
+      "frame": 11,
+      "ms": 15.868899994529784,
+      "residual": 5.439871176756392e-06,
+      "errors": 248,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_reset",
+      "frame": 12,
+      "ms": 15.926000021863729,
+      "residual": 7.359649218960858e-06,
+      "errors": 115,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_reset",
+      "frame": 13,
+      "ms": 19.043700012844056,
+      "residual": 5.75799452738988e-06,
+      "errors": 108,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_reset",
+      "frame": 14,
+      "ms": 18.51550000719726,
+      "residual": 8.50921674438058e-06,
+      "errors": 124,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_reset",
+      "frame": 15,
+      "ms": 15.354199975263327,
+      "residual": 9.482259473522993e-06,
+      "errors": 212,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_reset",
+      "frame": 16,
+      "ms": 16.560299962293357,
+      "residual": 7.535201961974404e-06,
+      "errors": 198,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_reset",
+      "frame": 17,
+      "ms": 14.856799971312284,
+      "residual": 5.167017630907402e-06,
+      "errors": 227,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_reset",
+      "frame": 18,
+      "ms": 15.701800002716482,
+      "residual": 6.598513683186545e-06,
+      "errors": 160,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_reset",
+      "frame": 19,
+      "ms": 18.089400022290647,
+      "residual": 8.154717671156967e-06,
+      "errors": 194,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_reset",
+      "frame": 20,
+      "ms": 16.563899989705533,
+      "residual": 6.875107294285848e-06,
+      "errors": 240,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_reset",
+      "frame": 21,
+      "ms": 14.469499990809709,
+      "residual": 5.239929275872378e-06,
+      "errors": 295,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_reset",
+      "frame": 22,
+      "ms": 15.369799977634102,
+      "residual": 3.961955105262115e-06,
+      "errors": 223,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_history",
+      "frame": 0,
+      "ms": 15.476599975954741,
+      "residual": 5.081063984967353e-06,
+      "errors": 216,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_history",
+      "frame": 1,
+      "ms": 14.400499989278615,
+      "residual": 5.2909879979943085e-06,
+      "errors": 302,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_history",
+      "frame": 2,
+      "ms": 14.831599954050034,
+      "residual": 5.142714866150086e-06,
+      "errors": 248,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_history",
+      "frame": 3,
+      "ms": 15.440999995917082,
+      "residual": 6.840208400402721e-06,
+      "errors": 162,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_history",
+      "frame": 4,
+      "ms": 14.329400029964745,
+      "residual": 6.894983968956862e-06,
+      "errors": 256,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_history",
+      "frame": 5,
+      "ms": 18.08579999487847,
+      "residual": 9.694601880499205e-06,
+      "errors": 278,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_history",
+      "frame": 6,
+      "ms": 14.499999990221113,
+      "residual": 8.295581649296018e-06,
+      "errors": 163,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_history",
+      "frame": 7,
+      "ms": 13.943700003437698,
+      "residual": 8.033155506080119e-06,
+      "errors": 235,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_history",
+      "frame": 8,
+      "ms": 14.687999966554344,
+      "residual": 5.4139076360730355e-06,
+      "errors": 155,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_history",
+      "frame": 9,
+      "ms": 14.309799997135997,
+      "residual": 7.83858197958161e-06,
+      "errors": 195,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_history",
+      "frame": 10,
+      "ms": 17.837400024291128,
+      "residual": 5.881508982535895e-06,
+      "errors": 184,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_history",
+      "frame": 11,
+      "ms": 15.432099986355752,
+      "residual": 5.66323268970133e-06,
+      "errors": 249,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_history",
+      "frame": 12,
+      "ms": 15.281600004527718,
+      "residual": 7.156575246949601e-06,
+      "errors": 113,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_history",
+      "frame": 13,
+      "ms": 15.20409999648109,
+      "residual": 9.290241440628169e-06,
+      "errors": 82,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_history",
+      "frame": 14,
+      "ms": 15.853899996727705,
+      "residual": 9.023534063103357e-06,
+      "errors": 107,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_history",
+      "frame": 15,
+      "ms": 14.185199979692698,
+      "residual": 5.265821886387463e-06,
+      "errors": 195,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_history",
+      "frame": 16,
+      "ms": 15.173000050708652,
+      "residual": 7.456629807247599e-06,
+      "errors": 187,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_history",
+      "frame": 17,
+      "ms": 12.926099996548146,
+      "residual": 8.08223681479633e-06,
+      "errors": 236,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_history",
+      "frame": 18,
+      "ms": 15.042299986816943,
+      "residual": 8.437265307909967e-06,
+      "errors": 134,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_history",
+      "frame": 19,
+      "ms": 15.620799968019128,
+      "residual": 7.652153657493924e-06,
+      "errors": 73,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_history",
+      "frame": 20,
+      "ms": 16.259600000921637,
+      "residual": 4.783151193901485e-06,
+      "errors": 191,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_history",
+      "frame": 21,
+      "ms": 14.659299980849028,
+      "residual": 9.858917367287328e-06,
+      "errors": 282,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "flat_history",
+      "frame": 22,
+      "ms": 14.614200044889003,
+      "residual": 7.552737964146982e-06,
+      "errors": 220,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "product_history",
+      "frame": 0,
+      "ms": 15.78210003208369,
+      "residual": 7.576754825954742e-06,
+      "errors": 196,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "product_history",
+      "frame": 1,
+      "ms": 15.962100005708635,
+      "residual": 7.317213853387189e-06,
+      "errors": 241,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "product_history",
+      "frame": 2,
+      "ms": 15.46050002798438,
+      "residual": 9.046065575977121e-06,
+      "errors": 191,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "product_history",
+      "frame": 3,
+      "ms": 16.031300008762628,
+      "residual": 7.89131999606263e-06,
+      "errors": 105,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "product_history",
+      "frame": 4,
+      "ms": 14.971400029025972,
+      "residual": 6.671649148304916e-06,
+      "errors": 198,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "product_history",
+      "frame": 5,
+      "ms": 16.73019997542724,
+      "residual": 9.97353622912789e-06,
+      "errors": 201,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "product_history",
+      "frame": 6,
+      "ms": 14.256499998737127,
+      "residual": 6.920269371367107e-06,
+      "errors": 68,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "product_history",
+      "frame": 7,
+      "ms": 14.474799972958863,
+      "residual": 7.201804186180895e-06,
+      "errors": 135,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "product_history",
+      "frame": 8,
+      "ms": 16.458600002806634,
+      "residual": 5.237978661801655e-06,
+      "errors": 73,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "product_history",
+      "frame": 9,
+      "ms": 15.459300018846989,
+      "residual": 5.580115177718509e-06,
+      "errors": 126,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "product_history",
+      "frame": 10,
+      "ms": 17.233600025065243,
+      "residual": 5.97416092453398e-06,
+      "errors": 117,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "product_history",
+      "frame": 11,
+      "ms": 16.39259996591136,
+      "residual": 6.606842591955045e-06,
+      "errors": 156,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "product_history",
+      "frame": 12,
+      "ms": 18.15700001316145,
+      "residual": 6.196634912379781e-06,
+      "errors": 42,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "product_history",
+      "frame": 13,
+      "ms": 16.362000023946166,
+      "residual": 5.0737272789321575e-06,
+      "errors": 40,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "product_history",
+      "frame": 14,
+      "ms": 16.414100013207644,
+      "residual": 7.997627522115088e-06,
+      "errors": 61,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "product_history",
+      "frame": 15,
+      "ms": 14.977200014982373,
+      "residual": 8.811228259335167e-06,
+      "errors": 178,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "product_history",
+      "frame": 16,
+      "ms": 16.634400002658367,
+      "residual": 7.855371493369034e-06,
+      "errors": 170,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "product_history",
+      "frame": 17,
+      "ms": 14.596600027289242,
+      "residual": 5.958014930417846e-06,
+      "errors": 147,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "product_history",
+      "frame": 18,
+      "ms": 16.717699996661395,
+      "residual": 9.145683575413477e-06,
+      "errors": 46,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "product_history",
+      "frame": 19,
+      "ms": 17.292399948928505,
+      "residual": 6.042429435902464e-06,
+      "errors": 17,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "product_history",
+      "frame": 20,
+      "ms": 16.51540002785623,
+      "residual": 8.057202479951677e-06,
+      "errors": 159,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "product_history",
+      "frame": 21,
+      "ms": 14.978300023358315,
+      "residual": 5.613368318635688e-06,
+      "errors": 269,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "product_history",
+      "frame": 22,
+      "ms": 15.569199982564896,
+      "residual": 4.981357052359698e-06,
+      "errors": 154,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_reset",
+      "frame": 0,
+      "ms": 14.590100036002696,
+      "residual": 9.471985418806189e-06,
+      "errors": 183,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_reset",
+      "frame": 1,
+      "ms": 14.687799965031445,
+      "residual": 8.531439212255089e-06,
+      "errors": 211,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_reset",
+      "frame": 2,
+      "ms": 14.90489998832345,
+      "residual": 8.304073831657587e-06,
+      "errors": 192,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_reset",
+      "frame": 3,
+      "ms": 16.4814000017941,
+      "residual": 5.164881486619309e-06,
+      "errors": 88,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_reset",
+      "frame": 4,
+      "ms": 15.402999997604638,
+      "residual": 6.3100447787817396e-06,
+      "errors": 191,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_reset",
+      "frame": 5,
+      "ms": 16.426999995019287,
+      "residual": 9.864362300068248e-06,
+      "errors": 185,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_reset",
+      "frame": 6,
+      "ms": 14.802600024268031,
+      "residual": 9.676058130919093e-06,
+      "errors": 49,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_reset",
+      "frame": 7,
+      "ms": 13.587099965661764,
+      "residual": 7.157944767843953e-06,
+      "errors": 123,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_reset",
+      "frame": 8,
+      "ms": 15.412800014019012,
+      "residual": 9.223623187874248e-06,
+      "errors": 59,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_reset",
+      "frame": 9,
+      "ms": 14.616399945225567,
+      "residual": 7.452377470790739e-06,
+      "errors": 116,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_reset",
+      "frame": 10,
+      "ms": 17.845600028522313,
+      "residual": 7.3840791956359915e-06,
+      "errors": 102,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_reset",
+      "frame": 11,
+      "ms": 16.113599995151162,
+      "residual": 6.991972722722787e-06,
+      "errors": 127,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_reset",
+      "frame": 12,
+      "ms": 16.5804999996908,
+      "residual": 8.808331663297601e-06,
+      "errors": 30,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_reset",
+      "frame": 13,
+      "ms": 14.172000053804368,
+      "residual": 8.123506550542223e-06,
+      "errors": 33,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_reset",
+      "frame": 14,
+      "ms": 15.287800051737577,
+      "residual": 5.44480243490641e-06,
+      "errors": 46,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_reset",
+      "frame": 15,
+      "ms": 14.841600030194968,
+      "residual": 6.467978193939085e-06,
+      "errors": 165,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_reset",
+      "frame": 16,
+      "ms": 16.191800008527935,
+      "residual": 6.490755031509644e-06,
+      "errors": 169,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_reset",
+      "frame": 17,
+      "ms": 13.964599987957627,
+      "residual": 9.930808288420499e-06,
+      "errors": 116,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_reset",
+      "frame": 18,
+      "ms": 15.252300014253706,
+      "residual": 8.731041157082811e-06,
+      "errors": 27,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_reset",
+      "frame": 19,
+      "ms": 13.404900033492595,
+      "residual": 4.521662538637733e-06,
+      "errors": 11,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_reset",
+      "frame": 20,
+      "ms": 14.660299988463521,
+      "residual": 7.0178495489827705e-06,
+      "errors": 141,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_reset",
+      "frame": 21,
+      "ms": 15.050899994093925,
+      "residual": 6.146291945565207e-06,
+      "errors": 251,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_reset",
+      "frame": 22,
+      "ms": 15.666900028008968,
+      "residual": 6.187251631554511e-06,
+      "errors": 155,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_history",
+      "frame": 0,
+      "ms": 15.943299978971481,
+      "residual": 9.471985418806189e-06,
+      "errors": 183,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_history",
+      "frame": 1,
+      "ms": 16.722600033972412,
+      "residual": 8.92193934986696e-06,
+      "errors": 219,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_history",
+      "frame": 2,
+      "ms": 15.308500034734607,
+      "residual": 7.418292074748201e-06,
+      "errors": 196,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_history",
+      "frame": 3,
+      "ms": 14.870199956931174,
+      "residual": 9.669293710258992e-06,
+      "errors": 91,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_history",
+      "frame": 4,
+      "ms": 14.231999986805022,
+      "residual": 4.8189083682120695e-06,
+      "errors": 197,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_history",
+      "frame": 5,
+      "ms": 16.63099997676909,
+      "residual": 7.255364890842434e-06,
+      "errors": 186,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_history",
+      "frame": 6,
+      "ms": 17.095500021241605,
+      "residual": 7.22272793474095e-06,
+      "errors": 59,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_history",
+      "frame": 7,
+      "ms": 14.64270002907142,
+      "residual": 6.726646458860409e-06,
+      "errors": 127,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_history",
+      "frame": 8,
+      "ms": 15.901800012215972,
+      "residual": 4.626991943653165e-06,
+      "errors": 60,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_history",
+      "frame": 9,
+      "ms": 14.67390003381297,
+      "residual": 5.710652226598064e-06,
+      "errors": 118,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_history",
+      "frame": 10,
+      "ms": 16.827400017064065,
+      "residual": 9.520698392063948e-06,
+      "errors": 105,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_history",
+      "frame": 11,
+      "ms": 15.622299979440868,
+      "residual": 8.03949486557919e-06,
+      "errors": 149,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_history",
+      "frame": 12,
+      "ms": 16.025599965360016,
+      "residual": 8.299209515259542e-06,
+      "errors": 33,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_history",
+      "frame": 13,
+      "ms": 13.964399986434728,
+      "residual": 4.8454377286316645e-06,
+      "errors": 34,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_history",
+      "frame": 14,
+      "ms": 15.060800011269748,
+      "residual": 5.788530582659972e-06,
+      "errors": 51,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_history",
+      "frame": 15,
+      "ms": 15.021600003819913,
+      "residual": 8.987526125450134e-06,
+      "errors": 166,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_history",
+      "frame": 16,
+      "ms": 15.800900000613183,
+      "residual": 9.624179908426794e-06,
+      "errors": 168,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_history",
+      "frame": 17,
+      "ms": 15.282200009096414,
+      "residual": 4.524162025321592e-06,
+      "errors": 119,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_history",
+      "frame": 18,
+      "ms": 15.983000048436224,
+      "residual": 5.148372570713851e-06,
+      "errors": 28,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_history",
+      "frame": 19,
+      "ms": 15.494999999646097,
+      "residual": 7.5329318266693444e-06,
+      "errors": 12,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_history",
+      "frame": 20,
+      "ms": 15.34049998736009,
+      "residual": 7.878571777917095e-06,
+      "errors": 144,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_history",
+      "frame": 21,
+      "ms": 14.528099971357733,
+      "residual": 9.996580837408499e-06,
+      "errors": 259,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "joint_history",
+      "frame": 22,
+      "ms": 15.41139994515106,
+      "residual": 8.397653850879662e-06,
+      "errors": 154,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_product",
+      "frame": 0,
+      "ms": 21.45080000627786,
+      "residual": 6.595413338585758e-06,
+      "errors": 196,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_product",
+      "frame": 1,
+      "ms": 21.841000008862466,
+      "residual": 5.684916540723049e-06,
+      "errors": 239,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_product",
+      "frame": 2,
+      "ms": 22.014299989677966,
+      "residual": 5.8152041819361515e-06,
+      "errors": 191,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_product",
+      "frame": 3,
+      "ms": 21.974799979943782,
+      "residual": 8.696111042294054e-06,
+      "errors": 100,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_product",
+      "frame": 4,
+      "ms": 20.56179998908192,
+      "residual": 6.006555050972804e-06,
+      "errors": 197,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_product",
+      "frame": 5,
+      "ms": 22.598000010475516,
+      "residual": 6.594829268095789e-06,
+      "errors": 200,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_product",
+      "frame": 6,
+      "ms": 20.59999998891726,
+      "residual": 5.211971229553904e-06,
+      "errors": 69,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_product",
+      "frame": 7,
+      "ms": 20.27729997644201,
+      "residual": 7.462993544219932e-06,
+      "errors": 130,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_product",
+      "frame": 8,
+      "ms": 21.773400017991662,
+      "residual": 9.895953314383835e-06,
+      "errors": 67,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_product",
+      "frame": 9,
+      "ms": 22.001299948897213,
+      "residual": 9.667653709362377e-06,
+      "errors": 122,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_product",
+      "frame": 10,
+      "ms": 22.986299998592585,
+      "residual": 6.626618577404126e-06,
+      "errors": 114,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_product",
+      "frame": 11,
+      "ms": 22.090100042987615,
+      "residual": 8.81444089380679e-06,
+      "errors": 147,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_product",
+      "frame": 12,
+      "ms": 23.197899980004877,
+      "residual": 6.669943858376949e-06,
+      "errors": 44,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_product",
+      "frame": 13,
+      "ms": 21.70230000047013,
+      "residual": 9.497463239257652e-06,
+      "errors": 39,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_product",
+      "frame": 14,
+      "ms": 21.399399964138865,
+      "residual": 7.337343343969824e-06,
+      "errors": 64,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_product",
+      "frame": 15,
+      "ms": 21.52459998615086,
+      "residual": 7.916840883588185e-06,
+      "errors": 181,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_product",
+      "frame": 16,
+      "ms": 22.97370001906529,
+      "residual": 6.052114425053163e-06,
+      "errors": 171,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_product",
+      "frame": 17,
+      "ms": 20.860200049355626,
+      "residual": 6.58278192923896e-06,
+      "errors": 139,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_product",
+      "frame": 18,
+      "ms": 22.42120000300929,
+      "residual": 5.899708862927972e-06,
+      "errors": 48,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_product",
+      "frame": 19,
+      "ms": 23.02100002998486,
+      "residual": 7.972745710004676e-06,
+      "errors": 16,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_product",
+      "frame": 20,
+      "ms": 22.636600013356656,
+      "residual": 6.522440269155617e-06,
+      "errors": 158,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_product",
+      "frame": 21,
+      "ms": 23.12490000622347,
+      "residual": 6.228411716570739e-06,
+      "errors": 259,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_product",
+      "frame": 22,
+      "ms": 22.3264999804087,
+      "residual": 6.287095419598341e-06,
+      "errors": 162,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_joint",
+      "frame": 0,
+      "ms": 21.042899985332042,
+      "residual": 6.706651537104868e-06,
+      "errors": 172,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_joint",
+      "frame": 1,
+      "ms": 21.94870001403615,
+      "residual": 5.369033248597391e-06,
+      "errors": 165,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_joint",
+      "frame": 2,
+      "ms": 21.319999999832362,
+      "residual": 6.418688824676458e-06,
+      "errors": 165,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_joint",
+      "frame": 3,
+      "ms": 21.245300013106316,
+      "residual": 7.934666157353494e-06,
+      "errors": 74,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_joint",
+      "frame": 4,
+      "ms": 19.502700015436858,
+      "residual": 9.579087874768574e-06,
+      "errors": 139,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_joint",
+      "frame": 5,
+      "ms": 20.731299999170005,
+      "residual": 8.380072667493065e-06,
+      "errors": 181,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_joint",
+      "frame": 6,
+      "ms": 22.156399965751916,
+      "residual": 6.040858687352289e-06,
+      "errors": 72,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_joint",
+      "frame": 7,
+      "ms": 23.36659998400137,
+      "residual": 5.525214245995405e-06,
+      "errors": 90,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_joint",
+      "frame": 8,
+      "ms": 21.029199997428805,
+      "residual": 5.675602018102503e-06,
+      "errors": 54,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_joint",
+      "frame": 9,
+      "ms": 19.23890004400164,
+      "residual": 5.404455463009328e-06,
+      "errors": 107,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_joint",
+      "frame": 10,
+      "ms": 22.014499991200864,
+      "residual": 9.75897633582643e-06,
+      "errors": 110,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_joint",
+      "frame": 11,
+      "ms": 20.931200007908046,
+      "residual": 9.221297383161562e-06,
+      "errors": 89,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_joint",
+      "frame": 12,
+      "ms": 22.13810000102967,
+      "residual": 7.197665701774899e-06,
+      "errors": 45,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_joint",
+      "frame": 13,
+      "ms": 18.033500004094094,
+      "residual": 4.840404231713774e-06,
+      "errors": 18,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_joint",
+      "frame": 14,
+      "ms": 20.122400019317865,
+      "residual": 6.815401365246158e-06,
+      "errors": 55,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_joint",
+      "frame": 15,
+      "ms": 19.904899992980063,
+      "residual": 8.396236279739898e-06,
+      "errors": 179,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_joint",
+      "frame": 16,
+      "ms": 22.139199951197952,
+      "residual": 7.95920869873985e-06,
+      "errors": 170,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_joint",
+      "frame": 17,
+      "ms": 18.391599995084107,
+      "residual": 6.19696140693507e-06,
+      "errors": 109,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_joint",
+      "frame": 18,
+      "ms": 19.45800002431497,
+      "residual": 6.5852159447781585e-06,
+      "errors": 28,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_joint",
+      "frame": 19,
+      "ms": 19.415899994783103,
+      "residual": 6.909351905116682e-06,
+      "errors": 12,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_joint",
+      "frame": 20,
+      "ms": 21.68299996992573,
+      "residual": 5.837731814370652e-06,
+      "errors": 134,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_joint",
+      "frame": 21,
+      "ms": 19.215600041206926,
+      "residual": 8.630683730517254e-06,
+      "errors": 228,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "gp_joint",
+      "frame": 22,
+      "ms": 21.228700003121048,
+      "residual": 7.766364431402153e-06,
+      "errors": 182,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_product",
+      "frame": 0,
+      "ms": 84.02080001542345,
+      "residual": 5.534549482975224e-06,
+      "weights": [
+        0.03988983914709512,
+        0.19760019142530807,
+        0.051107470565907066,
+        0.09962192225740604,
+        0.212830155543552,
+        0.10778720955446072,
+        0.09198026641842592,
+        0.11613328176927379,
+        0.08304966331857122
+      ],
+      "errors": 182,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_product",
+      "frame": 1,
+      "ms": 81.86400000704452,
+      "residual": 9.276699545302743e-06,
+      "weights": [
+        0.009261125297238881,
+        0.01977152130042723,
+        0.012204249103706105,
+        0.1437377431600335,
+        0.23058296926814742,
+        0.1282986790313909,
+        0.1508692576906122,
+        0.17591501564207404,
+        0.1293594395063696
+      ],
+      "errors": 225,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_product",
+      "frame": 2,
+      "ms": 82.89570000488311,
+      "residual": 9.309918612706178e-06,
+      "weights": [
+        0.0005592070820652478,
+        0.0007719295006003767,
+        0.0024131678769493655,
+        0.11945739169758339,
+        0.19949772131947893,
+        0.13255966856990592,
+        0.17456796752389328,
+        0.21002712074765112,
+        0.1601458256818724
+      ],
+      "errors": 200,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_product",
+      "frame": 3,
+      "ms": 82.34409999568015,
+      "residual": 5.4677676744937285e-06,
+      "weights": [
+        3.75219715430862e-05,
+        5.596360687989141e-05,
+        0.0001869860438026717,
+        0.10099229817033087,
+        0.16747987076308912,
+        0.1179875810298827,
+        0.19549505610142448,
+        0.23370861929237463,
+        0.18405610302067268
+      ],
+      "errors": 119,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_product",
+      "frame": 4,
+      "ms": 81.09910000348464,
+      "residual": 4.02261841856136e-06,
+      "weights": [
+        1.077761156418156e-06,
+        5.329690527772211e-05,
+        9.574290485075142e-06,
+        0.05898520503530228,
+        0.22659766537020917,
+        0.08046043988988745,
+        0.18057793571303032,
+        0.2746531139676982,
+        0.17866169106695334
+      ],
+      "errors": 196,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_product",
+      "frame": 5,
+      "ms": 82.46289996895939,
+      "residual": 6.1095575619423195e-06,
+      "weights": [
+        4.412825633227399e-07,
+        5.737952989573912e-06,
+        1.291915469309577e-06,
+        0.07314843024181199,
+        0.18790144926909344,
+        0.055317385411026265,
+        0.21536443800515792,
+        0.2906810120778606,
+        0.17757981384402746
+      ],
+      "errors": 191,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_product",
+      "frame": 6,
+      "ms": 80.64500003820285,
+      "residual": 9.181248698073668e-06,
+      "weights": [
+        3.601308538710087e-07,
+        2.2212041427221394e-07,
+        1.0756557427517818e-07,
+        0.10267855157707831,
+        0.11841111142479643,
+        0.041301657053233284,
+        0.2679306542201562,
+        0.2855458874896141,
+        0.1841314484182791
+      ],
+      "errors": 83,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_product",
+      "frame": 7,
+      "ms": 80.25569998426363,
+      "residual": 8.799408247637019e-06,
+      "weights": [
+        1.025015443524035e-07,
+        6.427500934974081e-08,
+        1.3322152246447123e-08,
+        0.11558053593958478,
+        0.09337307211405868,
+        0.0272865010881227,
+        0.3025030270282394,
+        0.28494633117995544,
+        0.17631035255133298
+      ],
+      "errors": 148,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_product",
+      "frame": 8,
+      "ms": 83.76969996606931,
+      "residual": 5.712411474380128e-06,
+      "weights": [
+        7.678018886981145e-09,
+        3.1452124802608717e-09,
+        2.8299642796812117e-09,
+        0.09377229229776057,
+        0.05726231229124917,
+        0.027565904568384293,
+        0.3301850767424715,
+        0.2846673408941041,
+        0.2065470595528346
+      ],
+      "errors": 101,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_product",
+      "frame": 9,
+      "ms": 83.51279998896644,
+      "residual": 8.608609641931782e-06,
+      "weights": [
+        9.728284976252962e-10,
+        3.533759283010762e-10,
+        7.010840219663916e-10,
+        0.07954778383101413,
+        0.04151747341251609,
+        0.025728042672546768,
+        0.3475519658839776,
+        0.28308269036259126,
+        0.22257204181006576
+      ],
+      "errors": 147,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_product",
+      "frame": 10,
+      "ms": 87.35110005363822,
+      "residual": 6.954048686771547e-06,
+      "weights": [
+        1.1431103799682577e-10,
+        2.4926046921589072e-11,
+        4.5414199058808614e-11,
+        0.07171546822316825,
+        0.027824020087083196,
+        0.01782773592358363,
+        0.3781314126558507,
+        0.2803642728476932,
+        0.2241370900779698
+      ],
+      "errors": 162,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_product",
+      "frame": 11,
+      "ms": 79.77190002566203,
+      "residual": 6.226629120397448e-06,
+      "weights": [
+        1.7921179518654357e-12,
+        1.5239030647609944e-11,
+        3.41139019548803e-12,
+        0.047520940485677045,
+        0.033132315804713736,
+        0.009604698668368824,
+        0.3801377286930824,
+        0.32533274693506525,
+        0.20427156939265023
+      ],
+      "errors": 188,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_product",
+      "frame": 12,
+      "ms": 81.2576999887824,
+      "residual": 5.735554264047206e-06,
+      "weights": [
+        3.60446111380563e-13,
+        5.9020023559173975e-12,
+        8.182325817875065e-13,
+        0.036210803938940224,
+        0.032289748156466125,
+        0.008028714023412178,
+        0.37089758210306234,
+        0.3453953514507851,
+        0.20717780032025335
+      ],
+      "errors": 76,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_product",
+      "frame": 13,
+      "ms": 77.71729998057708,
+      "residual": 8.633372736461662e-06,
+      "weights": [
+        1.1750392269376946e-14,
+        5.893028110656747e-12,
+        4.0926853397520347e-13,
+        0.018769883341938378,
+        0.03024555690200456,
+        0.011219176883942354,
+        0.33068413146633086,
+        0.35838213071418445,
+        0.25069912068528555
+      ],
+      "errors": 36,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_product",
+      "frame": 14,
+      "ms": 81.49849995970726,
+      "residual": 5.674848727372423e-06,
+      "weights": [
+        3.630431035036935e-15,
+        2.6126413305433998e-12,
+        4.201587621225499e-14,
+        0.018604513096326238,
+        0.025900251702537198,
+        0.00912162379249791,
+        0.34593793245473403,
+        0.3526212684495678,
+        0.24781441050167843
+      ],
+      "errors": 49,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_product",
+      "frame": 15,
+      "ms": 84.14349996019155,
+      "residual": 8.217768149051331e-06,
+      "weights": [
+        2.3145629939521053e-15,
+        1.947484766340669e-12,
+        3.790066611703835e-15,
+        0.016468389964402554,
+        0.02972114497596268,
+        0.006537315311139316,
+        0.3379646336841456,
+        0.3784451674050104,
+        0.23086334865738603
+      ],
+      "errors": 176,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_product",
+      "frame": 16,
+      "ms": 83.10839999467134,
+      "residual": 7.050129081103479e-06,
+      "weights": [
+        3.6771094991109897e-16,
+        3.0425738212906907e-14,
+        2.485141195699117e-15,
+        0.012430952938397848,
+        0.012624335231843921,
+        0.008725887369693857,
+        0.3470244634875919,
+        0.3330315940450574,
+        0.2861627669273819
+      ],
+      "errors": 162,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_product",
+      "frame": 17,
+      "ms": 81.69789996463805,
+      "residual": 6.35484308702485e-06,
+      "weights": [
+        2.4216806238025097e-16,
+        1.000040251425686e-14,
+        2.715528737408074e-16,
+        0.013735584441569613,
+        0.011375851533942832,
+        0.005583879117404074,
+        0.3733930636554101,
+        0.33552978701871683,
+        0.260381834232946
+      ],
+      "errors": 152,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_product",
+      "frame": 18,
+      "ms": 88.00669998163357,
+      "residual": 9.518405263555478e-06,
+      "weights": [
+        9.620953348602804e-16,
+        4.538095471496067e-15,
+        8.574135679672417e-17,
+        0.018175692080286413,
+        0.010480348154346284,
+        0.004346260079051865,
+        0.3983355581215753,
+        0.3280146370418539,
+        0.24064750452288067
+      ],
+      "errors": 46,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_product",
+      "frame": 19,
+      "ms": 87.71259995410219,
+      "residual": 7.543817136823229e-06,
+      "weights": [
+        5.735658847636903e-17,
+        6.5201579061579044e-15,
+        1.223438845932091e-17,
+        0.00876213247650703,
+        0.013493099132429872,
+        0.004823655326340524,
+        0.33459183647969026,
+        0.3699382060109279,
+        0.2683910705740978
+      ],
+      "errors": 37,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_product",
+      "frame": 20,
+      "ms": 86.62629994796589,
+      "residual": 5.958047807502517e-06,
+      "weights": [
+        7.803918961831738e-17,
+        2.7136341840137794e-15,
+        4.0202325301884576e-19,
+        0.012378373588575192,
+        0.012408678691495827,
+        0.0025225398302410845,
+        0.37789611464657774,
+        0.3670473427518115,
+        0.22774695049129587
+      ],
+      "errors": 144,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_product",
+      "frame": 21,
+      "ms": 79.25799995427951,
+      "residual": 8.153894044477228e-06,
+      "weights": [
+        1.5982801442836229e-16,
+        4.980145670380382e-16,
+        8.68253870320425e-19,
+        0.016575886149180104,
+        0.008371321742911265,
+        0.0028998148104777376,
+        0.41043663773147104,
+        0.326689630735959,
+        0.2350267088300001
+      ],
+      "errors": 294,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_product",
+      "frame": 22,
+      "ms": 80.67830000072718,
+      "residual": 7.712422523058655e-06,
+      "weights": [
+        5.032349735233942e-17,
+        1.1140013801242466e-16,
+        7.030150409671337e-18,
+        0.014172167664277167,
+        0.006070577893819407,
+        0.004492522958441347,
+        0.402446503990326,
+        0.30363772330179367,
+        0.26918050419134215
+      ],
+      "errors": 157,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_joint",
+      "frame": 0,
+      "ms": 75.08679997408763,
+      "residual": 7.963195355376632e-06,
+      "weights": [
+        0.028597884630372283,
+        0.24100972478808874,
+        0.04255409495174336,
+        0.07407427912268374,
+        0.30110292175354797,
+        0.08221861401443524,
+        0.06465016682348719,
+        0.1033193374633837,
+        0.0624729764522576
+      ],
+      "errors": 173,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_joint",
+      "frame": 1,
+      "ms": 78.81679997080937,
+      "residual": 5.201731899353002e-06,
+      "weights": [
+        3.430928672095739e-05,
+        0.00344933057371997,
+        0.006318766993220793,
+        0.035581874900258506,
+        0.29156876420226224,
+        0.20392485623148848,
+        0.13822187912864922,
+        0.19568620036408121,
+        0.12521401831959855
+      ],
+      "errors": 169,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_joint",
+      "frame": 2,
+      "ms": 77.35740003408864,
+      "residual": 6.320945586604499e-06,
+      "weights": [
+        4.644606428819347e-08,
+        2.7251858627996642e-05,
+        0.0006521452063797253,
+        0.018368686490178487,
+        0.16977341447624142,
+        0.2864102074415147,
+        0.1643092605278783,
+        0.22056034547261913,
+        0.13989864208049596
+      ],
+      "errors": 202,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_joint",
+      "frame": 3,
+      "ms": 77.12210004683584,
+      "residual": 6.41813118358956e-06,
+      "weights": [
+        9.024557483078693e-11,
+        1.7432569434127195e-07,
+        6.320481731750958e-06,
+        0.010680387952392898,
+        0.11009413841408786,
+        0.23387064621417974,
+        0.17410935407852043,
+        0.28242296972622183,
+        0.18881600871692555
+      ],
+      "errors": 116,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_joint",
+      "frame": 4,
+      "ms": 79.70400003250688,
+      "residual": 7.830811538754435e-06,
+      "weights": [
+        1.069582469056783e-13,
+        1.9388591067193942e-07,
+        2.7321626443145236e-08,
+        0.006301424780053257,
+        0.12184546180082464,
+        0.14197397260473704,
+        0.18106636328983847,
+        0.31064952086669934,
+        0.23816303545020318
+      ],
+      "errors": 164,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_joint",
+      "frame": 5,
+      "ms": 79.33079998474568,
+      "residual": 6.826173475443112e-06,
+      "weights": [
+        3.528333152996307e-15,
+        5.693412383478517e-09,
+        9.95144393309943e-10,
+        0.003359686635515753,
+        0.08258906410565388,
+        0.15511013117598027,
+        0.1885534916106881,
+        0.350767582978022,
+        0.21962003680557968
+      ],
+      "errors": 222,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_joint",
+      "frame": 6,
+      "ms": 76.4688000199385,
+      "residual": 5.135987911020804e-06,
+      "weights": [
+        3.55703150338509e-15,
+        1.7058477291157504e-11,
+        1.1240044293840346e-11,
+        0.005073588924896849,
+        0.04651274473354511,
+        0.10566114942072732,
+        0.2069664595026349,
+        0.402635008875844,
+        0.2331510485140496
+      ],
+      "errors": 73,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_joint",
+      "frame": 7,
+      "ms": 81.96360000874847,
+      "residual": 4.442358413798777e-06,
+      "weights": [
+        7.204508797348911e-17,
+        5.7534469085425435e-12,
+        2.8068257107979286e-13,
+        0.002552317948949272,
+        0.05952849480369002,
+        0.07283696384137794,
+        0.2174149165974223,
+        0.4423782265871659,
+        0.20528908021536021
+      ],
+      "errors": 101,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_joint",
+      "frame": 8,
+      "ms": 80.43739997083321,
+      "residual": 8.523259803967673e-06,
+      "weights": [
+        2.6236499530939253e-20,
+        4.887310276388734e-13,
+        8.694096215304056e-17,
+        0.0007283710005591028,
+        0.07243005434752249,
+        0.015433467160983429,
+        0.2241137421663033,
+        0.5104420722175406,
+        0.17685229310660228
+      ],
+      "errors": 47,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_joint",
+      "frame": 9,
+      "ms": 84.52010003384203,
+      "residual": 4.687636044359412e-06,
+      "weights": [
+        1.46201518664632e-23,
+        4.0053535021573324e-14,
+        4.710759601509611e-21,
+        0.00020529920555586949,
+        0.05990151322976025,
+        0.001572175909732557,
+        0.19630338810028639,
+        0.6260044576789512,
+        0.11601316587567369
+      ],
+      "errors": 113,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_joint",
+      "frame": 10,
+      "ms": 86.50409994879737,
+      "residual": 7.617947035743285e-06,
+      "weights": [
+        1.6672436522369129e-28,
+        1.0483871418469364e-15,
+        1.0829895591240667e-23,
+        1.7097150658248835e-05,
+        0.048284607506819954,
+        0.0006646644969113652,
+        0.13911766805175105,
+        0.7044445767059275,
+        0.10747138608793075
+      ],
+      "errors": 118,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_joint",
+      "frame": 11,
+      "ms": 80.97820001421496,
+      "residual": 9.681929208572048e-06,
+      "weights": [
+        2.775711252732156e-34,
+        1.0638533705205087e-16,
+        4.923868580962439e-24,
+        1.0575398004974622e-06,
+        0.03818769484391353,
+        0.001454092369846867,
+        0.14834649402677894,
+        0.6925748679898229,
+        0.11943579322983722
+      ],
+      "errors": 92,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_joint",
+      "frame": 12,
+      "ms": 79.18329996755347,
+      "residual": 8.665446946200269e-06,
+      "weights": [
+        1.984408703457799e-39,
+        5.482548002659696e-18,
+        4.960088431360522e-26,
+        7.97160512701289e-08,
+        0.017545619406596942,
+        0.0006895390148060699,
+        0.09350786316404998,
+        0.7830225509034325,
+        0.10523434779506306
+      ],
+      "errors": 21,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_joint",
+      "frame": 13,
+      "ms": 80.66189999226481,
+      "residual": 4.898436742459586e-06,
+      "weights": [
+        1.1226034402649214e-47,
+        3.2662300203529844e-17,
+        3.373938097919872e-32,
+        1.6533815778501224e-09,
+        0.040474868270024146,
+        1.673669277788965e-05,
+        0.0471150569556746,
+        0.8293871050586172,
+        0.08300623136952456
+      ],
+      "errors": 27,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_joint",
+      "frame": 14,
+      "ms": 79.70559998648241,
+      "residual": 6.051648214842078e-06,
+      "weights": [
+        1.7444705097234335e-52,
+        6.598911206739701e-18,
+        8.125758108121587e-41,
+        1.519932023851373e-10,
+        0.04350969251202119,
+        2.3582546987077413e-07,
+        0.031152167386015228,
+        0.8757872968078568,
+        0.04955060731664369
+      ],
+      "errors": 46,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_joint",
+      "frame": 15,
+      "ms": 77.35100004356354,
+      "residual": 6.442063702795517e-06,
+      "weights": [
+        2.8652286638919033e-53,
+        1.5081128313526192e-18,
+        9.401858227890772e-46,
+        1.2778256606858707e-10,
+        0.03307439425908584,
+        2.7744700392645562e-08,
+        0.026405653345710857,
+        0.897516465385558,
+        0.043003459137162255
+      ],
+      "errors": 131,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_joint",
+      "frame": 16,
+      "ms": 79.49510001344606,
+      "residual": 8.335480039950396e-06,
+      "weights": [
+        6.050786065513771e-52,
+        4.131238380849446e-20,
+        2.4583960761189122e-45,
+        3.9696722702043773e-10,
+        0.03778529093790135,
+        3.91184906296575e-08,
+        0.036212489527832216,
+        0.8790339149523048,
+        0.04696826506650386
+      ],
+      "errors": 172,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_joint",
+      "frame": 17,
+      "ms": 77.97300000675023,
+      "residual": 6.513971669174531e-06,
+      "weights": [
+        3.005269252718404e-49,
+        3.1430088389958155e-20,
+        3.438700166024205e-45,
+        2.134868480018345e-09,
+        0.05209850649478805,
+        7.500056427054831e-08,
+        0.04373422520690204,
+        0.8413785493314342,
+        0.06278864183144306
+      ],
+      "errors": 101,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_joint",
+      "frame": 18,
+      "ms": 75.68349997745827,
+      "residual": 8.885737626251819e-06,
+      "weights": [
+        2.8025375945286268e-47,
+        2.027792137058059e-21,
+        1.0712334619620486e-46,
+        6.101529358626744e-09,
+        0.02881447663009027,
+        4.5747279771300584e-08,
+        0.05503092701979992,
+        0.8449121889550558,
+        0.07124235554624497
+      ],
+      "errors": 23,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_joint",
+      "frame": 19,
+      "ms": 80.96270001260564,
+      "residual": 5.597449787290763e-06,
+      "weights": [
+        9.07866176380613e-52,
+        3.68766970296707e-21,
+        5.130030710308104e-55,
+        1.2055778523668314e-09,
+        0.0369766268864599,
+        2.8685864676239225e-10,
+        0.030378172343006604,
+        0.8952357199229597,
+        0.03740947935513735
+      ],
+      "errors": 25,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_joint",
+      "frame": 20,
+      "ms": 80.2603000192903,
+      "residual": 6.037301108536824e-06,
+      "weights": [
+        6.458132811294072e-56,
+        9.718127374221266e-22,
+        3.9979142641980935e-61,
+        1.4372160673064404e-10,
+        0.035906591695876636,
+        1.776237580619157e-11,
+        0.018322265016710047,
+        0.9164958405189,
+        0.02927530260702935
+      ],
+      "errors": 128,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_joint",
+      "frame": 21,
+      "ms": 79.54120001522824,
+      "residual": 8.899873190442785e-06,
+      "weights": [
+        2.3818808364901843e-54,
+        3.0815057659507204e-22,
+        1.873848809505526e-59,
+        2.559009499550697e-10,
+        0.03968942932677682,
+        4.769580598979416e-11,
+        0.01780785067083458,
+        0.9108432419884863,
+        0.03165947771030552
+      ],
+      "errors": 290,
+      "bits": 768
+    },
+    {
+      "q": 2,
+      "mode": "bank_joint",
+      "frame": 22,
+      "ms": 82.49320002505556,
+      "residual": 5.883305563432077e-06,
+      "weights": [
+        6.272219720324699e-52,
+        1.1025233502893373e-22,
+        1.5650672948129306e-54,
+        1.1624460174683659e-09,
+        0.03962067169914864,
+        6.977468612899435e-10,
+        0.029737855004994138,
+        0.9003226159814578,
+        0.030318855454206355
+      ],
+      "errors": 192,
+      "bits": 768
+    }
+  ]
+}

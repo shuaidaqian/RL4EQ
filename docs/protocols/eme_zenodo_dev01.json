@@ -1,0 +1,13 @@
+{
+  "experiment": "eme_zenodo_dev01",
+  "purpose": "development",
+  "record": "10.5281/zenodo.5918529",
+  "scored_recording": "camras-txrx-2021_12_16_22_20_13.sigmf-data",
+  "other_rates": "同步诊断，不计入评分",
+  "timing": "同一已知 1024 符号前缀同步并估噪，每帧只向接收机传入 224 个已知符号及当前帧波形。",
+  "scope": "划分虚拟帧，全部完整帧均报告，尾部残段不计入。每帧保留 32 个隐藏符号，768 个未知数据符号。",
+  "arms": ["fixed","flat_reset","flat_history","product_history","joint_reset","joint_history","gp_product","gp_joint","bank_product","bank_joint"],
+  "weights": [1,2],
+  "primary_comparisons": ["bank_joint vs bank_product", "bank_joint vs gp_joint", "bank_joint vs joint_history"],
+  "metrics": "逐帧错误数、全窗 BER、前半和后半 BER，描述性分析。无生成器与随机种子。"
+}
