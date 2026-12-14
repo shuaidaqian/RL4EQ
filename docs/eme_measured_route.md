@@ -39,3 +39,4 @@ python -m pytest -q -p no:cacheprovider tests/test_measured_eme.py
 - [三档真实回波的离线先验与功率跟踪对照](results/eme_rates_dev01/README.md)
 - [前游回波定时与历史门控的实测配对结果](results/eme_onset_dev01/README.md)
 - [四档 SNR 受控突变与恢复开发实验](results/eme_switch_dev01/README.md)
+- [残余频偏与先验联合校准，含实时性和逐帧曲线](results/eme_calibrate_dev01/README.md)

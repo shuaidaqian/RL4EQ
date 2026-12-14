@@ -58,7 +58,7 @@ def partial(values, positions, length=L):
     return x, np.where(ids < 0, 0., x[ids.clip(min=0)])
 
 
-def predict(blocks, noise, obs_cov, pred_cov, *, per_tap=False, score_rows=0):
+def predict(blocks, noise, obs_cov, pred_cov, *, per_tap=False, score_rows=0, rotations=None):
     """分段常数近似。输入块含若干行观测，块间可有时间间隔。"""
     x = np.stack([b[0] for b in blocks])
     y = np.concatenate([b[1] for b in blocks])
@@ -78,8 +78,16 @@ def predict(blocks, noise, obs_cov, pred_cov, *, per_tap=False, score_rows=0):
     # 仅对预测需要的同抽头项形成二阶统计。
     lower = cholesky(c, lower=True)
     inv = cho_solve((lower, True), np.eye(g*n))
-    u = np.einsum("gil,gi->gl", x, (inv@y).reshape(g,n))
-    mean = np.einsum("tgl,gl->tl", pred_cov, u)
+    if rotations is None:
+        u = np.einsum("gil,gi->gl", x, (inv@y).reshape(g,n))
+        mean = np.einsum("tgl,gl->tl", pred_cov, u)
+    else:
+        # 公共频移只改变观测相位。同一协方差分解可供整列候选复用。
+        if rotations.ndim != 2 or rotations.shape[0] != len(y) or not score_rows:
+            raise ValueError("频移假设与观测不匹配")
+        y = y[:,None]*rotations
+        u = np.einsum("gil,gif->glf", x, (inv@y).reshape(g,n,-1))
+        mean = np.einsum("tgl,glf->tlf", pred_cov, u)
     inv = inv.reshape(g,n,g,n)
     diag = np.empty((g,g,length),complex)
     for i in range(g):
@@ -98,6 +106,8 @@ def predict(blocks, noise, obs_cov, pred_cov, *, per_tap=False, score_rows=0):
         # 下三角白化后的末若干行给出以较早观测为条件的对数似然，略去常数项。
         white = solve_triangular(lower, y, lower=True)[-score_rows:]
         logdet = 2*np.log(lower.diagonal().real[-score_rows:]).sum()
+        if rotations is not None:
+            return mean, var, -np.sum(abs(white)**2, axis=0)-logdet
         return mean, var, float(-np.vdot(white, white).real-logdet)
     return mean, var
 
