@@ -31,13 +31,13 @@ def score(detectors, stream, q, session):
             t = time.perf_counter()
             z, residual = model.step(rx,known)
             ms = 1000*(time.perf_counter()-t)
-            calls.append((key,layout,z>0,residual,ms))
-        for (count, mode, hist), layout, dec, residual, ms in calls:
+            calls.append((key,layout,z>0,residual,ms,model.weight))
+        for (count, mode, hist), layout, dec, residual, ms, weight in calls:
             errors = dec != (tx>0)
             rows.append(dict(session=session,q=q,frame=index,clusters=count,mode=mode,history=hist,
                              errors=int(errors[layout.data].sum()),bits=int(layout.data.sum()),
                              matched_errors=int(errors[common].sum()),matched_bits=int(common.sum()),
-                             residual=residual,ms=ms))
+                             residual=residual,ms=ms,weight=weight))
     return rows
 
 

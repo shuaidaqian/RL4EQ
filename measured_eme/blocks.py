@@ -2,7 +2,8 @@
 from dataclasses import dataclass
 
 import numpy as np
-from scipy.linalg import cholesky, cho_solve
+from scipy.linalg import cholesky, cho_solve, solve_triangular
+from scipy.special import expit
 from scipy.sparse import csr_matrix
 from scipy.sparse.linalg import LinearOperator, cg
 
@@ -57,7 +58,7 @@ def partial(values, positions, length=L):
     return x, np.where(ids < 0, 0., x[ids.clip(min=0)])
 
 
-def predict(blocks, noise, obs_cov, pred_cov, *, per_tap=False):
+def predict(blocks, noise, obs_cov, pred_cov, *, per_tap=False, score_rows=0):
     """分段常数近似。输入块含若干行观测，块间可有时间间隔。"""
     x = np.stack([b[0] for b in blocks])
     y = np.concatenate([b[1] for b in blocks])
@@ -90,7 +91,24 @@ def predict(blocks, noise, obs_cov, pred_cov, *, per_tap=False):
     if error.min() < -1e-7:
         raise ArithmeticError("负预测误差")
     error = error.clip(min=0)
-    return mean, error if per_tap else error.sum(1)
+    var = error if per_tap else error.sum(1)
+    if score_rows:
+        if score_rows > len(y) or score_rows < 1:
+            raise ValueError("用于创新评分的行数无效")
+        # 下三角白化后的末若干行给出以较早观测为条件的对数似然，略去常数项。
+        white = solve_triangular(lower, y, lower=True)[-score_rows:]
+        logdet = 2*np.log(lower.diagonal().real[-score_rows:]).sum()
+        return mean, var, float(-np.vdot(white, white).real-logdet)
+    return mean, var
+
+
+def mixture(current, history):
+    m0, e0, s0 = current
+    m1, e1, s1 = history
+    weight = float(expit(np.log(9.)+s1-s0))
+    mean = (1-weight)*m0 + weight*m1
+    var = (1-weight)*e0 + weight*e1 + weight*(1-weight)*np.sum(abs(m0-m1)**2, axis=1)
+    return mean, var, weight
 
 
 def equalize(rx, known, taps, variance):
@@ -125,13 +143,14 @@ class BlockReceiver:
         if (rate not in (10, 20, 40) or prior.shape != (self.length, len(HZ))
                 or not np.isfinite(prior).all() or prior.min() < 0 or not np.isclose(prior.sum(), 1.)):
             raise ValueError("先验与符号率不符")
-        if history not in (True, False, "power"):
+        if history not in (True, False, "power", "gate"):
             raise ValueError("未知跨帧模式")
         self.positions = layout.pilots
         if len(self.positions) != A or not 0 < noise < np.inf:
             raise ValueError("噪声或导频配置无效")
         self.history, self.noise = history, noise
         self.previous = []
+        self.weight = None
         self.kernels = {}
         # 同一簇最长 56 符号，前缀也切为 4 段。
         self.groups = max(4, len(layout.starts))
@@ -159,6 +178,11 @@ class BlockReceiver:
             # 去掉右端点，避免相邻帧共用时间节点。
             moment = (abs(mean[:-1])**2+var[:-1]).mean(0)
             self.power = .05*self.anchor + .95*(.5*self.power + .5*moment)
+        elif self.history == "gate" and self.previous:
+            current = predict(obs, self.noise, *self.kernels[False], score_rows=A)
+            history = predict(self.previous+obs, self.noise, cov, pred, score_rows=A)
+            mean, err, self.weight = mixture(current, history)
+            self.previous = obs
         else:
             mean, err = predict(self.previous+obs, self.noise, cov, pred)
             if self.history:

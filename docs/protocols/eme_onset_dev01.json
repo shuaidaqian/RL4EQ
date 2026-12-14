@@ -1,0 +1,12 @@
+{
+  "experiment": "eme_onset_dev01",
+  "purpose": "development",
+  "rates": [10,20,40],
+  "source": "10.5281/zenodo.5918529",
+  "weights": [1,2],
+  "clusters": [4],
+  "arms": [["exp",false],["product",false],["joint",false],["joint","power"],["joint",true],["joint","gate"]],
+  "controls": [["exp",false],["product",false],["joint",false]],
+  "scope": "依据同晚开发录音的初步捕获诊断设置1毫秒前游搜索区间。用768个接收符号与已知捕获序列的提前候选对齐，选择归一化相关模平方高于log(候选数/0.01)/768的最早候选。若无则保持主峰。对照使用相同的修正窗估噪和归一化，只改变定时。无移动时不重复计算。exp与q无关只运行一次。",
+  "gate": "连续与独立假设的先验赔率9比1，利用导频条件似然和全方差公式做模型平均。首帧无历史。"
+}
