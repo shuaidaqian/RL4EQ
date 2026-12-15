@@ -1,0 +1,112 @@
+{
+  "commit": "f10a8cead57a5363e2c497bc5ae91e23a88723b6",
+  "protocol": {
+    "experiment": "eme_guard_dev01",
+    "purpose": "development",
+    "rates": [
+      10,
+      20,
+      40,
+      50
+    ],
+    "sessions": [
+      "11_32_25",
+      "11_32_40",
+      "11_32_56"
+    ],
+    "arms": {
+      "online": {},
+      "half": {
+        "strength": 0.5
+      },
+      "guard": {
+        "guard": true,
+        "strength": 1.0
+      },
+      "guard_half": {
+        "guard": true,
+        "strength": 0.5
+      },
+      "fixed_rho": {
+        "guard": true,
+        "strength": 1.0,
+        "grid": [
+          0.95
+        ]
+      },
+      "binary": {
+        "guard": true,
+        "strength": 1.0,
+        "grid": [
+          0.0,
+          1.0
+        ]
+      },
+      "product": {
+        "strength": 0.5,
+        "prior": "product"
+      },
+      "fitted": {
+        "strength": 0.5,
+        "prior": "single_gauss"
+      },
+      "exp": {
+        "strength": 0.5,
+        "prior": "hand"
+      }
+    },
+    "scope": "在原有六条开发录音上用首簇 56 个已知符号的预测似然估计上一帧边界信息的可靠度。候选相关功率系数取 0、0.5、0.8、0.95、0.99、1 并等权初始化。与固定传递一半信息、全强度固定相关及二选一方法比较。同时在相同半强度下比较各先验。"
+  },
+  "hashes": {
+    "docs/protocols/eme_guard_dev01.json": "4ab4b7f93d3daa9072e89be7f573ea2d9a8e3311d3816aeee5a88e3a3a90c384",
+    "data/eme/camras/sources.json": "12ca5a7e200528d7508236f9a30b1849dd7e17fadd6ced39f1e74b61d77c79bc",
+    "data/eme/camras/stockert.json": "3726023459e17c9cc292b2c7f417a3f87874a49be86d925ae27dd33446fa0883",
+    "docs/protocols/eme_fair_dev01.json": "7a7a11d0ba2100b0e8ff9ba261c7607b606462c2c313d07c4bfa1ee7195594bd",
+    "docs/protocols/eme_stockert_split01.json": "c15f5e04070b491b1b9cfde5837ab695549f14b904b5b1e32d2d0377b9cba18d",
+    "eme_tail/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eme_tail/detect.py": "a4cf9e7560d37bcd718f1e86ee131b25ab6299b32a8d87f360fd0a47f09630d1",
+    "eme_tail/model.py": "e3fd6b05b59da094301482056279fc3cab464e17c288be4689d818bd8fd592dd",
+    "eme_tail/replay.py": "977713229b801085ae80904c39726299941d75a10ace24caef0278b2297a6e51",
+    "eme_fair/__init__.py": "c1c5bcf39bf6ba8d9045fe9ae00c1d1edce49723cc20a04cc5cbe34a557681ab",
+    "eme_fair/evaluate.py": "3b776e1ec3da33cb1b2c5a0abfd568dfa16f2ba5df691e7eaf9f69ff611b2a8d",
+    "eme_fair/priors.py": "5c330c805b9446cdc4e6e0859617dce5f95c945403c4812ae1999729dad783b4",
+    "measured_eme/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "measured_eme/block_eval.py": "d8a070b19b53353b1a0ac58cece6e3c05e36c9d243e9d680c01a1fe2876e8f63",
+    "measured_eme/blocks.py": "497c3dd4d4029718637b36484696a0543f50cd03e81337853644f80b83d9a993",
+    "measured_eme/calibrate.py": "7096e60b039279f811ad73645065e97e350b14b5b169cb07feb3f9e6bd9a8ffc",
+    "measured_eme/calibration_eval.py": "b794b9979dbcc76c2b2232495ca52572db0ac154128ece6b452b0668c2abf691",
+    "measured_eme/drift.py": "a202927c96d5712cd602a436bba6b70c1cc8e35890e4685063c39ae0d99ff9c1",
+    "measured_eme/observations.py": "15a6de724df20f425d5ef558245c0c4a0cf0d6500f1c02f12cff72fbfc5de412",
+    "measured_eme/online.py": "e0deef0dd197232d224967ba5f7ced6517dd954c1df90739e97c864905ebcd0e",
+    "measured_eme/onset.py": "3901a23d1d6780a7c857ffac66ab002fbdd3893668ce3d4a36cc9839054e4964",
+    "measured_eme/precursor.py": "d81c165f564b18c591e07ddec35c2df2319f37a7eacd7cf980a7275f1e964f60",
+    "measured_eme/predictive.py": "2eac27fdbcc71d44c907645ccec67c44919f7fea9a5e8aeea6f738e048438188",
+    "measured_eme/rate_maps.py": "48d16c03404778686c9f4b8581b614231402aa8d28646fcd943f388aa591d0f2",
+    "measured_eme/rates.py": "efe31e3c978d93d1680a6dacbeeff195721ba9ca8eaec95d5f2573b1d5834e31",
+    "measured_eme/real_eval.py": "2efee96608595da7fd32ef165f244e06ed92dbaadba0d15836e575e327d81ab5",
+    "measured_eme/receiver.py": "a03f12297a5d082aae14350ac07fa908ea5e510d719229030357f3bafde6d602",
+    "measured_eme/recording.py": "7d898cf1375762cab47cd49078a4b279492dac2934355d04a01ff96df1bb9d2b",
+    "measured_eme/screen.py": "3f2f0f9055791a995e024486313c064d3f9445d3591e3e16e3428bbf2939f84c",
+    "measured_eme/switch.py": "4754e2ce1b6b2e76f09b01af87400a340cd36dfda6f641f08effe9fe23b9a32c",
+    "eme_stockert/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eme_stockert/acquire.py": "e29a9ab09ad530094b8a6cb7c7ecb200f469e8e723c525f8823285e8bb78439f",
+    "eme_stockert/archive.py": "5f0e0244d5b6eec846a0f22fa53da0610e804f9987d4e24a3f1280049feaaed6",
+    "eme_stockert/front.py": "85c54c843ad1b1424f9990bdb84abedecae0762a61de8092103536b56bedec71",
+    "eme_stockert/train.py": "01e7543c688c76b719caa575934d3c79a05b9bbf630f16593397966a50a2bb5b",
+    "eme_stockert/transfer.py": "2dd41fbd0549c83bbf7132474aa39f57fcdbb050d180885a36b6250144502af4",
+    "data/eme/camras/maps.npz": "f527f8d31ae2ae8775c43471d0b27cfc133f183b121260f9d561b6f687a2f1e4",
+    "data/eme/camras/fast.npz": "0d1dbb8ff2e711f9270cbf7acd3af74669a2977f93a69408ceb2c8a5102355e7",
+    "data/eme/camras/september50.npz": "1a26b7538bb16b6cade9efdaa3554953c3a9e2978df2cb90c8bf0ad5f80ed1fd",
+    "eme_soft/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eme_soft/compare.py": "306e5bf50e4dbc3f3fe4913cf538a8716d24ac1c9df4acba91808ec6801b7bda",
+    "eme_soft/online.py": "5e2cbae0b6795d264c9a20cd715274ff2d473f394a251d26309edf6b71847263",
+    "eme_soft/replay.py": "42ac697585fa4d5452104a244b8aa730b800d71ca603100be75cb5c054e2ed7e",
+    "eme_soft/state.py": "ab7fd2e8879a7630eef4ce3892960b0fe19fa4419fd1b4ecf1c34de97f5db7da",
+    "eme_bridge/__init__.py": "c82954ef065b526cb0f53b1c7aa1448ae25dcb3f861ae7302e63b507c28126cc",
+    "eme_bridge/receiver.py": "0834442f39229c3df949218c7b6aa47ad0f94528a21f474b932b9b433855a552",
+    "eme_bridge/replay.py": "ec7b51fc2f2770bfa93604b67a23c8f483e68c862846566bd89efd5c1be93624",
+    "eme_guard/__init__.py": "31dd8bdf038c7bcf9d3f2b543f271fbbd1f27b8c3afd4afed6abd430a532dd21",
+    "eme_guard/receiver.py": "1463e0d63e7527d4e11763493407e8a204095e4ab5aef41afb0fa4847ce1e997",
+    "eme_guard/replay.py": "cc035e18e458a0d5c27491c10c85c23a61dd8a5ee32d036be7144910911de47b"
+  }
+}
