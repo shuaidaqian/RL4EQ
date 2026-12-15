@@ -1,0 +1,19 @@
+{
+  "experiment": "eme_memory_dev01",
+  "purpose": "development",
+  "rates": [10,20,40,50],
+  "sessions": ["11_32_25","11_32_40","11_32_56"],
+  "arms": {
+    "local": {"hazard":1.0,"tail":false},
+    "frequency": {"tail":false},
+    "tail": {"hazard":1.0},
+    "online": {},
+    "hard": {"method":"hard"},
+    "fitted": {"prior":"single_gauss"},
+    "product": {"prior":"product"},
+    "exp": {"prior":"hand"}
+  },
+  "default": {"prior":"joint","steps":3,"hazard":0.02,"tail":true,"rank":4,"method":"soft"},
+  "scope": "同一开发数据和导频，全因子关闭频率/强度记忆或前帧符号尾部。前帧尾部从已知导频和当时接收机最后一轮估计构建，验收位置保持未知。首帧前没有使用已知捕获段尾部。",
+  "metrics": "各录音的逐位配对统计和当前帧前四分之一误码，首帧和后续分开。与三轮硬判决及同样在线更新的单指数拟合、手工、边缘乘积比较。预留数据不纳入。"
+}
