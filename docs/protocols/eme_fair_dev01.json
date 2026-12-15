@@ -1,0 +1,32 @@
+{
+  "experiment": "eme_fair_dev01",
+  "purpose": "development",
+  "train": ["obs0", "obs1", "obs2"],
+  "source": "10.5281/zenodo.5918529",
+  "rates": [10, 20, 40],
+  "weights": [1, 2],
+  "clusters": 4,
+  "hazard": 0.02,
+  "models": [
+    "hand",
+    "single_fixed", "double_fixed", "marginal_fixed",
+    "single_gauss", "double_gauss", "marginal_gauss",
+    "single_empirical", "double_empirical", "product", "joint"
+  ],
+  "fit": {
+    "objective": "对三张实测训练图的等权平均，在各自离散支撑上最小化 KL(经验边缘 || 参数边缘)。不读取 Zenodo 波形、导频或误码率。",
+    "tau_ms": [0.02, 116.0],
+    "sigma_hz": [0.5, 160.0],
+    "starts_short_ms": [0.05, 0.25, 1.0],
+    "starts_long_ms": [1.5, 4.0, 10.0],
+    "logit_bounds": [-9.0, 9.0],
+    "solver": "单指数和零中心高斯匹配离散矩，边界外截取端点。双指数在对数尺度和混合对数几率上做九起点 L-BFGS-B，等权初始化，保留成功解及单指数退化解中训练 KL 最小的一项。"
+  },
+  "scope": "三条同一观测夜的实测探测波形已有开发使用。按上一轮 OnlineReceiver 的投影定时、相同归一化和估噪、四簇共 224 个已知符号及 32 个隐藏位，保留两个 q 及同一频移网格。手工对照直接复制两份相同先验。接收机只读本帧波形及已知符号。每臂独立保留模型权重。所有方法完成当前帧解码后方可读取 768 位数据标签。",
+  "comparisons": [
+    "固定频谱，比较实测时延边缘、单指数与双指数的拟合和配对错误。",
+    "固定时延分布，比较手设高斯、拟合高斯、实测频率边缘。",
+    "joint 对 product 检查在相同边缘下的联合结构增量。",
+    "按训练图、速率和 q 报告拟合误差、参数、导频差分可见的时延及不可见先验质量。按录音分别报告 BER 和逐帧误码，不能把同段帧当作独立确认样本。"
+  ]
+}
