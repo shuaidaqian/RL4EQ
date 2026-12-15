@@ -4,8 +4,9 @@
 
 ## 当前入口
 
-- [研究判断、原算法局限和下一轮优先顺序](eme_stage_review.md)
-- [独立接收机与三档实测回放](results/eme_online_dev01/README.md)对应 [OnlineReceiver](../measured_eme/online.py)。当前候选采用部分已知卷积、四簇导频、联合统计与 2% 重置概率。全部新增结果处于开发阶段。
+- [最新研究判断与论文边界](eme_phase2_review.md)和[当前接收机与最小调用](eme_receiver.md)
+- [原在线接收机的冻结后留出实测](results/eme_stockert_transfer01/README.md)与[帧边界复抽头传递的开发回放](results/eme_bridge_dev01/README.md)分开报告。
+- [第一阶段评审](eme_stage_review.md)中的部分已知卷积、四簇导频和慢变量重置保留为起点。
 - 录音由 [CAMRAS](https://www.camras.nl/) 的公开数据站链接。其[公共数据使用说明](https://www.camras.nl/en/use/public-camras-data/)另列默认非商业许可。对于未单独标明许可的双站 FITS 衍生数据，保留来源及贡献方署名，按非商业研究用途处理。Zenodo 波形适用其记录中的 CC BY 4.0。
 
 ## 研究目标
@@ -49,3 +50,13 @@ python -m pytest -q -p no:cacheprovider tests/test_measured_eme.py
 - [残余频偏与先验联合校准，含实时性和逐帧曲线](results/eme_calibrate_dev01/README.md)
 - [频偏切换下的历史滞后与恢复，以及同晚实测开发回放](results/eme_drift_dev02/README.md)
 - [独立在线入口、计时和全帧一致性](results/eme_online_dev01/README.md)
+
+## 第二阶段实测、接收机与外部统计
+
+- [同源拟合与非参数先验强对照](results/eme_fair_dev01/README.md)
+- [50 ksymbol/s 双站原始 IQ 的索引与获取](../data/eme/camras/stockert.md)及[双路合并、同步和估噪](results/eme_stockert_capture01/README.md)
+- [仅按导频时刻估计时的迟径可见性](results/eme_tail_dev01/README.md)、[帧内软迭代](results/eme_soft_dev01/README.md)、[慢变量和符号尾的增量](results/eme_memory_dev01/README.md)
+- [冻结后留出的一长两短三次发射](results/eme_stockert_transfer01/README.md)
+- [帧边界复抽头传递](results/eme_bridge_dev01/README.md)、[预测创新与等折扣先验](results/eme_guard_dev01/README.md)
+- [逐符号散射、连续频移和随机频率切换](results/eme_stress_dev01/README.md)
+- [另一日双站散射观测](../data/eme/sep16/README.md)与[已冻结的独立随机场协议](protocols/eme_sep16_confirm01.json)

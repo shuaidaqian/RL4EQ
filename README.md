@@ -1,10 +1,11 @@
-# 实测先验学习与在线持续均衡
+# 实测统计约束下的宽带地月地持续均衡
 
-当前分支 `eme-measured-continual-eq` 承接已发表的月面反射信道建模研究。仅研究接收端，新增结果处于开发阶段。
+当前分支 `eme-measured-continual-eq` 承接已发表的月面反射信道建模研究。接收机离线学习时延和多普勒统计，在线以有限导频、当前波形和历史状态恢复数据。按帧处理，实时性另测。
 
-- [研究判断与下一轮验证](docs/eme_stage_review.md)
-- [数据来源、实验索引与复现](docs/eme_measured_route.md)
-- [在线接收机](measured_eme/online.py)及[独立回放和逐帧计时](docs/results/eme_online_dev01/README.md)
+- [研究判断、论文定位与证据边界](docs/eme_phase2_review.md)
+- [接收机原理和最小调用](docs/eme_receiver.md)与[数据来源、实验索引和复现](docs/eme_measured_route.md)
+- [30 秒和两次短发射的冻结后实测回放](docs/results/eme_stockert_transfer01/README.md)对应[原在线接收机](eme_soft/online.py)
+- [复抽头端点传递](eme_bridge/receiver.py)及[真实开发录音](docs/results/eme_bridge_dev01/README.md)、[等强度先验对照](docs/results/eme_guard_dev01/README.md)、[频率变化开发实验](docs/results/eme_stress_dev01/README.md)
 
 下文为历史分支的基线记录。
 
