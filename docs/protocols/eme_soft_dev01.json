@@ -1,0 +1,12 @@
+{
+  "experiment": "eme_soft_dev01",
+  "purpose": "development",
+  "rates": [10,20,40,50],
+  "sessions": ["11_32_25","11_32_40","11_32_56"],
+  "modes": ["joint","single_gauss","product"],
+  "arms": ["base","known","hard1","soft1_no_pilot_rows","soft1","soft2","soft3"],
+  "rank": 4,
+  "hazard": 0.02,
+  "scope": "沿用同一实测短记录、波形、四簇时刻与当前导频后验。base 为原逐行方差接收机，known 把全波形与已知符号做回归，其余从 base 的实值估计出发。软值为 tanh(z / clip(1-mean(z²),0.12,1))。每轮仅将数据位置的估计作为不确定输入，验收位置仍未知。新一轮从相同的先验重新求解。只保留导频对慢变量的跨帧更新。",
+  "endpoints": "各段与合计错误数、相对 base 帧胜负数、与 base 互有的错误、额外计算时间、最大求解残差。soft1_no_pilot_rows 只在检测时去掉导频观测行。预留两短一长不可读评分。"
+}
