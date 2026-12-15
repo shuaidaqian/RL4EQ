@@ -1,0 +1,644 @@
+{
+  "status": "completed",
+  "frames_sha256": "1c1f5774393393ee21ebbfbbf96466f3528ba65aff449ae1d74f34a89a5bf75f",
+  "axes": [
+    "seed",
+    "snr",
+    "arm",
+    "frame"
+  ],
+  "runs": [
+    {
+      "seed": 654001,
+      "scene": [
+        3,
+        1,
+        "fixed"
+      ],
+      "path": {
+        "kind": "fixed",
+        "first": -3.5271799716312855,
+        "last": 4.079779257686043,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.1848404627318956,
+          "rx_hash": "25b269964b1d655575bb8e81c33576269eb4b8d9ecf27989906e79d18c12df24"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.4311093117697828,
+          "rx_hash": "5f8e99a7ac03140bc0440c2332e437c973fb8e421b467f4109b33ea7742eb5fe"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.18710877185867117,
+          "rx_hash": "c2bb1c7004c43ca7abe72d8f8fe254b7a3ba56570a652c97cc770ffe0c1fa54c"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.1067718979009893,
+          "rx_hash": "7ac3c52c2b054f9318b5c97c247c713f2841f125f99ab94fc95e3b052bdacfdf"
+        }
+      ],
+      "signal_power": 1.0134754069648022,
+      "noise_power": 0.9991836999750331
+    },
+    {
+      "seed": 654002,
+      "scene": [
+        3,
+        1,
+        "ramp"
+      ],
+      "path": {
+        "kind": "ramp",
+        "first": -3.882205156190266,
+        "last": 3.4134527766538616,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.201131931216447,
+          "rx_hash": "f04f6ab88359ec7f197d65eea660ded8b35bad593e8b683bc184390f6be5adf0"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.4422682448900597,
+          "rx_hash": "3159c670008010a39da1256ac733aa5ee45d846469d5742f72fc576941d264e4"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.19965155923548875,
+          "rx_hash": "05994d2e58958098abe1e61b6b7900f42249be89e83f7a24f34551d44bc373d7"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.12144320505029761,
+          "rx_hash": "e7087639caa2f20f0ded037a76d157a057aeccf648c51c44e888974399b0c927"
+        }
+      ],
+      "signal_power": 0.9996539523453805,
+      "noise_power": 1.0016850588577721
+    },
+    {
+      "seed": 654003,
+      "scene": [
+        3,
+        1,
+        "step"
+      ],
+      "path": {
+        "kind": "step",
+        "first": 2.9322744760361896,
+        "last": -3.99762190420162,
+        "events": [
+          60253
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.1360548495449196,
+          "rx_hash": "5effcc4bf7a61f0de3da03cf1174d5656ff5a074763ed97c086aeb9f793c39c2"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.4292513098588931,
+          "rx_hash": "76d9382959f413e0e4f16a90009d2c896924122c389c6d501b2a3bff65506d8c"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.20331714178362528,
+          "rx_hash": "80566b7d5b498205dc974951da26d81ba256bc43e8077ee3e5e194e5232c6528"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.13050778322171433,
+          "rx_hash": "3eee944484437057999e8eafdbdceeb06c38cf65088afc0fcf7d5b16c61773a9"
+        }
+      ],
+      "signal_power": 1.1305804929860108,
+      "noise_power": 1.0045285326900555
+    },
+    {
+      "seed": 654004,
+      "scene": [
+        3,
+        1,
+        "repeat"
+      ],
+      "path": {
+        "kind": "repeat",
+        "first": -3.3476955472046583,
+        "last": 3.009697864345458,
+        "events": [
+          28434,
+          64908,
+          93533
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0712047233693538,
+          "rx_hash": "c11f902970b41b146d74dc19f2f20ba53ba3acd2e7cb5ef73fe9f4bfe171434b"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.3841359149914742,
+          "rx_hash": "95fd4394685e4e65ff55e143591c7d3926fdb61045c55eb923daa47c88892ee9"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.1672456069223437,
+          "rx_hash": "ca56e543ada1fe34e4cb7874c426659d6b4813df841ba6ce5645265edc9a4f38"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.09887251759223702,
+          "rx_hash": "c6531e5dbd1f981ae6705a6772f26bf4fc66f890a38736e8f10ecfc4ee62c641"
+        }
+      ],
+      "signal_power": 1.1043624199348299,
+      "noise_power": 0.9956055858581331
+    },
+    {
+      "seed": 654005,
+      "scene": [
+        3,
+        2,
+        "fixed"
+      ],
+      "path": {
+        "kind": "fixed",
+        "first": -3.725930705900975,
+        "last": 3.0987601504093294,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.051273001975447,
+          "rx_hash": "7a0801f118ed18b83aace7c3ab8d07966ef0beb983ac664cf6b8b930062ddc4b"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.40430427746113745,
+          "rx_hash": "3ec12bd786377c3d418b4fdbe8a8020666f9db3e9ff3da09747e2ed64fb61ff7"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.2034800581511658,
+          "rx_hash": "66c19cf9c3e5c20ebfb450d4cf1ed2702d5ef9bba15af6cb7e9015b1b1ff93e7"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.14209122247390532,
+          "rx_hash": "5c4c495f9b8006b844196b69117a555926d1f160f6660db225ec47d0d55f9980"
+        }
+      ],
+      "signal_power": 1.1773732033227644,
+      "noise_power": 0.9997186959125338
+    },
+    {
+      "seed": 654006,
+      "scene": [
+        3,
+        2,
+        "ramp"
+      ],
+      "path": {
+        "kind": "ramp",
+        "first": 3.973324552184268,
+        "last": -3.8282393876021334,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0732503701445804,
+          "rx_hash": "cf724eabfa7bb12d9a7ef28a5789e178a2c577aedf2a85427c2185226c7592cc"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.379278496983951,
+          "rx_hash": "48e301508064f8d410c76d415f2b5704217c6ebf7c0bb35d4215b7871a4a9fa6"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.16428092969693697,
+          "rx_hash": "08d2d08a5cb1965559c3e433f095433ba7356ed0ad808583c8fc6e103c2dd5a6"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.09879830171259796,
+          "rx_hash": "74e694508667e232507cdcab13f5dce194e4c132ffe7d2ffbc1e6889a45cb21a"
+        }
+      ],
+      "signal_power": 1.0502340015380742,
+      "noise_power": 0.9974367625366127
+    },
+    {
+      "seed": 654007,
+      "scene": [
+        3,
+        2,
+        "step"
+      ],
+      "path": {
+        "kind": "step",
+        "first": 4.116725502844025,
+        "last": -4.173729396072739,
+        "events": [
+          68230
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0297446446944931,
+          "rx_hash": "4ced044e5b0517051f34995aec2ce32bfc85dcb2e3bcad3e65d458465622e765"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.3784847365080878,
+          "rx_hash": "3c3584a5d69964c2be65bf9f36c767a68f875426690a4559dcee1425c3d10b47"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.1718057732548522,
+          "rx_hash": "a8e747dbf2c67f160eee959dd61dc143cb70d66e79981905f81065092d844765"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.10603623286898581,
+          "rx_hash": "b617a58f87ebbfb285cc19e088fccfdd2d7c749d818f7f601ed9ebdee4768c4c"
+        }
+      ],
+      "signal_power": 1.011479755476674,
+      "noise_power": 0.9993544947449615
+    },
+    {
+      "seed": 654008,
+      "scene": [
+        3,
+        2,
+        "repeat"
+      ],
+      "path": {
+        "kind": "repeat",
+        "first": 3.881854221341003,
+        "last": -2.932206742934147,
+        "events": [
+          27419,
+          66944,
+          95158
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0590070759161991,
+          "rx_hash": "dcd2e4c3bf11d3bd9bd9b11e0bc89ee534a640316fbcaee253a5ad41d3f49068"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.37145588758546066,
+          "rx_hash": "eb4f8963aa9d0ab6e8097e974d51675abe65d09819711f4eb82ccf8cc7390a04"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.154846213544741,
+          "rx_hash": "edb8b741f899a303868fa512a6e226efa3dc68a4773f2cebdfa628f6f81b8e5e"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.08680546123173537,
+          "rx_hash": "157c48c18780eaacbac23f3cd2cdda5e962003eb8d4ca2e5f44d98eeeb514fe3"
+        }
+      ],
+      "signal_power": 0.9174160314586453,
+      "noise_power": 1.005039953854684
+    },
+    {
+      "seed": 654009,
+      "scene": [
+        4,
+        1,
+        "fixed"
+      ],
+      "path": {
+        "kind": "fixed",
+        "first": -3.1820101404944676,
+        "last": 3.494302047518196,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0263715635467954,
+          "rx_hash": "69892af90f182303e1fcfb3ab84ce3a110c8c62538ac16e8180e3306e98c6b10"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.37030967216280974,
+          "rx_hash": "2309ae30b5b48207c4caa89f412612b2e0f190068741a65dec3792450beed7db"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.15840890947844485,
+          "rx_hash": "d5c4069c5954eecabf1bef73bd9845ef3d6870013d082d97b9bd0ece2415e198"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.08890558429666595,
+          "rx_hash": "135fbc063bebe852c73baf9a6478f588d022ca5ba41b5745e4916cad0f889445"
+        }
+      ],
+      "signal_power": 0.9293468663576857,
+      "noise_power": 1.001799355503052
+    },
+    {
+      "seed": 654010,
+      "scene": [
+        4,
+        1,
+        "ramp"
+      ],
+      "path": {
+        "kind": "ramp",
+        "first": 3.3921649664588704,
+        "last": -3.884193942424363,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0014514606698564,
+          "rx_hash": "a978ffe1158c6e065ac7017113cec3c0f4727ce3517b6c050b1740bfc5cb808c"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.3549391201488883,
+          "rx_hash": "372b19069907d36f5c3b987f904df37ac158aeaf498d34316eb96025cf78fb52"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.152291234987149,
+          "rx_hash": "b21806e4126616b47d7febdc33687146b4198d8d6c4f412cd23e5025fc3f8b29"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.08921902503399232,
+          "rx_hash": "f70e72c4504ef889e5d5a4e30a32d6ba53c41d136b575689aac1fbe50a08dac9"
+        }
+      ],
+      "signal_power": 0.8696884605487505,
+      "noise_power": 0.9976872698257055
+    },
+    {
+      "seed": 654011,
+      "scene": [
+        4,
+        1,
+        "step"
+      ],
+      "path": {
+        "kind": "step",
+        "first": 3.2984277025983735,
+        "last": -3.3657728396612416,
+        "events": [
+          64491
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.049320177666304,
+          "rx_hash": "1965aec706ff4a5e5de9a5ed5f5db1125be26a8a43eb8b8f7e78129660f6de17"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.37543091828566166,
+          "rx_hash": "152195cd6b4734c06be2302b1d5ed20496a04f3caa006902cabd50a6d5f3132d"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.1644667143965831,
+          "rx_hash": "b0f97929b4c99e784671b366b70509bb127d6dbe132528eca7e83d0b91d697d3"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.09895642496880512,
+          "rx_hash": "ec8bdea0483150bc943bcbc71ade145a564df6ffc2ecefa22464ce1b53c8572c"
+        }
+      ],
+      "signal_power": 0.9635852726492178,
+      "noise_power": 1.0013342131020404
+    },
+    {
+      "seed": 654012,
+      "scene": [
+        4,
+        1,
+        "repeat"
+      ],
+      "path": {
+        "kind": "repeat",
+        "first": 4.132553063131959,
+        "last": -4.1583091761897055,
+        "events": [
+          27175,
+          65185,
+          101006
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.280000983703338,
+          "rx_hash": "ddd3cf7e265e9024af49d88694a6f415ab5f1622ec4508892371d7ede9ad53d1"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.5256824400835238,
+          "rx_hash": "f4e28509fd029ca3b4614b166f914989e4ab0ba05a4044d54219b6da681a07e7"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.28610721348819557,
+          "rx_hash": "122e07e969d06db9593d63ca56f74fa7e349dc15538879cbbcdd1e664b0fd498"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.20976273785554828,
+          "rx_hash": "54ce996413cab736a949dd2fa5e7417019afc5002e92dd795e47b163ccf542da"
+        }
+      ],
+      "signal_power": 0.9683097423856698,
+      "noise_power": 0.9989216459320613
+    },
+    {
+      "seed": 654013,
+      "scene": [
+        4,
+        2,
+        "fixed"
+      ],
+      "path": {
+        "kind": "fixed",
+        "first": -3.9058638317839662,
+        "last": 3.130428211059813,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0741712817966655,
+          "rx_hash": "b2a49a18dcd6ab1226e6c17868d3c7fa4a78201681a489a75a5c0ea4019af503"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.37213213539086554,
+          "rx_hash": "e4554ad158d92bbb267e333432c9f6d3b81a66df2f75ccdcfe86cf5c4c2a2cb1"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.14961821521418048,
+          "rx_hash": "aa9c0cdc11449d3f46bb967551401529e26ad85d48d146e45b1de623bc8801ac"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.0789665384930752,
+          "rx_hash": "cac3c8533d5d36b8be71b7f6fe57195ca261976b7ed90e400e66412d7b71b3e5"
+        }
+      ],
+      "signal_power": 0.9729142064679946,
+      "noise_power": 1.0005075186849988
+    },
+    {
+      "seed": 654014,
+      "scene": [
+        4,
+        2,
+        "ramp"
+      ],
+      "path": {
+        "kind": "ramp",
+        "first": 3.613274861832877,
+        "last": -3.1431101276903837,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.1560225503557462,
+          "rx_hash": "d887109ac64fb24d0f2af6007a3cf171f7f61b4a8852ef3f75eb2230539f3637"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.4133567876268289,
+          "rx_hash": "66e1ab91251310f96c18622967d31fdcbf284aa8df3c920e0e430aca7414cf20"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.1799868281423973,
+          "rx_hash": "0315ed5c1f3491700ff459811ee37baf102a65609571767eb193b0e55c9abc9f"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.10702191836327064,
+          "rx_hash": "2da78b9994aa30505ba41052b3a03add60beb924509752001ba8432d0bfab097"
+        }
+      ],
+      "signal_power": 0.8332291284369119,
+      "noise_power": 0.9988839157490794
+    },
+    {
+      "seed": 654015,
+      "scene": [
+        4,
+        2,
+        "step"
+      ],
+      "path": {
+        "kind": "step",
+        "first": 4.138996096927421,
+        "last": -3.1243470625579874,
+        "events": [
+          69334
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.1467263149578752,
+          "rx_hash": "bd19e0150c8feea2de55719d7458a73b2f91558305ca18dc8898f2f033d90c0b"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.4154202429217155,
+          "rx_hash": "7cac14c11c23bb768ab2db423f0005bf72cb9cb7e044d65ab252859295d2f749"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.18718506816881866,
+          "rx_hash": "2c7b441bcdd9b9df0c3819452030c72a09329dfe8548ecade13fdcfe6dfa5f94"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.11671135113848706,
+          "rx_hash": "3fa0d56a6f358969344e0e54ac7acb43ced8eb1bafa19dd155fc1e6cd7f69fc8"
+        }
+      ],
+      "signal_power": 0.7171312834058845,
+      "noise_power": 0.9981411472874772
+    },
+    {
+      "seed": 654016,
+      "scene": [
+        4,
+        2,
+        "repeat"
+      ],
+      "path": {
+        "kind": "repeat",
+        "first": 3.2001653850232836,
+        "last": -3.7620095505953826,
+        "events": [
+          31445,
+          68065,
+          97969
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0535635883751606,
+          "rx_hash": "da10f72e8d7101767edfb39cf54150ac0c71d3d2672507501641f2dec42d2f89"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.3549585915391631,
+          "rx_hash": "cf370cbba17f6adf29a6de77509f3ecf56a20d78d5874206e12c472f7cc4447a"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.13851876595318943,
+          "rx_hash": "c549819852f049f08f799eeb4854db3fd33e733ade6f26994cc8e6cf4905fa08"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.0725929132494545,
+          "rx_hash": "3d7a98167d2c98d237bce74d51014dd378ec7afc6e839a88b93aad488fb72544"
+        }
+      ],
+      "signal_power": 0.793086259570905,
+      "noise_power": 1.0046414092315097
+    }
+  ]
+}
