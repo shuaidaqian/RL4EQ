@@ -1,0 +1,17 @@
+{
+  "experiment": "eme_bridge_dev01",
+  "purpose": "development",
+  "rates": [10, 20, 40, 50],
+  "sessions": ["11_32_25", "11_32_40", "11_32_56"],
+  "arms": {
+    "online": {},
+    "bridge": {"strength": 1.0},
+    "half": {"strength": 0.5},
+    "local_phase": {"strength": 1.0, "hazard": 1.0},
+    "no_tail": {"strength": 1.0, "tail": false},
+    "product": {"strength": 1.0, "prior": "product"},
+    "fitted": {"strength": 1.0, "prior": "single_gauss"},
+    "exp": {"strength": 1.0, "prior": "hand"}
+  },
+  "scope": "复用开发记录。先看相同联合先验下传递完整帧边界复抽头信息与完全不传的配对差，再考察折扣、独立慢变量、去掉符号尾和三种强先验。先验与时间基参数沿用上一轮。"
+}
