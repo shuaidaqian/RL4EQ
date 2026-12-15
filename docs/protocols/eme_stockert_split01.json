@@ -1,0 +1,17 @@
+{
+  "purpose": "retrospective_transfer",
+  "source": "https://data.camras.nl/lunar-radar/",
+  "station": "Dwingeloo → Stockert",
+  "capture_date": "2025-06-21",
+  "train_only": ["obs2"],
+  "development": ["11_32_25","11_32_40","11_32_56"],
+  "reserved_short": ["11_33_09","11_33_25"],
+  "reserved_long": ["11_30_02"],
+  "prior_exclusions": ["obs0","obs1","obs3","obs4"],
+  "acquisition_symbols": 5120,
+  "frame_symbols": 1024,
+  "adapt_symbols": 224,
+  "withheld_symbols": 32,
+  "preflight": "已核对所有文件大小、摘要、元数据、发射参考前5120个符号的取样特点。依据首条短记录的粗能量和长短记录的发射监听前两秒确定捕获时窗。没有用保留组隐藏符号进行评分。",
+  "boundary": "短记录复用同一发射参考。测量日期仅一个，双通道同源。用于回放迁移验证，不与多日独立确认等同。对保留组在确定方法和对照后再评分。2025年9月10日训练统计晚于回放，属于离线回溯。"
+}
