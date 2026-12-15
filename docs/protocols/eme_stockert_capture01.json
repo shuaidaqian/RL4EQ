@@ -1,0 +1,14 @@
+{
+  "experiment": "eme_stockert_capture01",
+  "purpose": "development",
+  "sessions": ["11_32_25","11_32_40","11_32_56"],
+  "source": "Stockert 0.25 MS/s, 1299.5 MHz",
+  "role": "开发记录的已知头部与静默区。收发监听只作离线核对，接收机不用其时钟、波形或估计。",
+  "quiet_samples": [19999,60962],
+  "known_symbols": 5120,
+  "correlation_symbols": 3072,
+  "estimation_rows": [580,3072],
+  "check_rows": [3072,5119],
+  "timing": "两路按原始采样点对齐，取较早的起点和共同频移均值。由载频比预测时间伸缩。以接收静默区协方差白化，取已知段最大广义特征值向量合并，两路单独处理作为对照。",
+  "noise": "用静默区估噪，按捕获总功率减噪声功率归一化。检验段只评估静态卷积外推，不传给定时选择和合并权重。"
+}
