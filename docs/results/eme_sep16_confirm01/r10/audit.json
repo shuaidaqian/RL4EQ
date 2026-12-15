@@ -1,0 +1,2666 @@
+{
+  "rate": 10,
+  "axes": [
+    "snr",
+    "arm",
+    "frame"
+  ],
+  "runs": [
+    {
+      "seed": 655001,
+      "scene": [
+        10,
+        "stockert",
+        1,
+        "fixed"
+      ],
+      "path": {
+        "kind": "fixed",
+        "first": 3.4269849772794188,
+        "last": -4.147814928359624,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.1088131591847663,
+          "rx_hash": "5893b9c8ddadd5d6df55ec0945b0cbf47e0078f71053df5029bcf99f277242d5"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.43593944913406746,
+          "rx_hash": "c4690e6ab3d7454a080caa0fb6cb1063e8358bf0b82a02c3c507fd3f71b79187"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.21689922506647452,
+          "rx_hash": "cb8906070cdc99d1cab6644a7a962854fc9bc4c8f3abab7e6db8c9182297feee"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.14411300088355652,
+          "rx_hash": "9ad73eeaf49faff062bf140911d62ce856289fc4dfc4ed453e96e71bc172b6f8"
+        }
+      ],
+      "signal_power": 0.9429575260019492,
+      "unit_power": 0.9998473613986879,
+      "sha256": "d4fc5f73a82d3871a453c061cbf9b7b12d53914b8200e3b263d42d7a09065c54"
+    },
+    {
+      "seed": 655002,
+      "scene": [
+        10,
+        "stockert",
+        1,
+        "ramp"
+      ],
+      "path": {
+        "kind": "ramp",
+        "first": 4.214710359037738,
+        "last": -2.9141188516616507,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.1930772655935937,
+          "rx_hash": "c5907ff969af3edcdd5e416fd7c3c4861ed9c78f427d978245bf3b4642dfc872"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.4712293097772125,
+          "rx_hash": "eb6f4e5e84948a1cdef5fe37e1be8511a6adfe0e30eab1b0850cc2660104a79b"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.24549253135898944,
+          "rx_hash": "eb6405cc1751124d5660415375cd85dc6e5b4049a5084c71b624e6087ca7a3e7"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.17553191079274866,
+          "rx_hash": "470f950ed470917709c493f6185cc673fbb5b4335767dae7569529233c927e84"
+        }
+      ],
+      "signal_power": 1.1025681963387726,
+      "unit_power": 1.0019557652489537,
+      "sha256": "d27b25fd00e18cd8df1b4692d01df2175d459d96877392ccf648777c90de4325"
+    },
+    {
+      "seed": 655003,
+      "scene": [
+        10,
+        "stockert",
+        1,
+        "step"
+      ],
+      "path": {
+        "kind": "step",
+        "first": -3.1267263969585066,
+        "last": 3.2686841425894064,
+        "events": [
+          54084
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 0.9648251026798949,
+          "rx_hash": "2cdbd66751b7452c334a61852f1b8af64cb26b07d9d426a5b26b40d9e760ad88"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.360670041788481,
+          "rx_hash": "5cac010c94883b446ab23d9a19670f12a41d8699d77e25b276bc9e7c27ca5877"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.17228638690352896,
+          "rx_hash": "dc904a138c343ae6dbe01ff5d45627b481d650f279e1b282ef2ae08e1c951cb0"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.11421398095836946,
+          "rx_hash": "eefa58577597ef3f88f8a6bc9461bd9f2aab67776bd2c73721e89f266b29d062"
+        }
+      ],
+      "signal_power": 0.9954353532953693,
+      "unit_power": 1.0023238751552421,
+      "sha256": "ed904ae1f84c48aa94104ad6bf6032f20b4f3ba68085a6698062851f7a5da3b8"
+    },
+    {
+      "seed": 655004,
+      "scene": [
+        10,
+        "stockert",
+        1,
+        "repeat"
+      ],
+      "path": {
+        "kind": "repeat",
+        "first": 3.847802267689352,
+        "last": -3.5166789151886535,
+        "events": [
+          26575,
+          66174,
+          97161
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.1492047845656002,
+          "rx_hash": "3c577ae44fa591d8840ea770c82e54cf4e5967ab833d95e369b4fb977c65bfe2"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.44820001056435876,
+          "rx_hash": "296df9041b3c3956c14ff34828050e7af32f65b23c037ee986bd1cf95c29b429"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.23055677034627597,
+          "rx_hash": "edbc4a90a68d3541566badece46061863450faec0ba0e508e5f72c0862e85d15"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.16400038217502705,
+          "rx_hash": "40f4e5252686e5f060dc9586c247d025a0af24f653f25904c84316a80fc42ff5"
+        }
+      ],
+      "signal_power": 1.069026703424884,
+      "unit_power": 1.0018628990350544,
+      "sha256": "e97bfa31d83301af8bbd04486410f5edaab87dc8a529a86c462212917b1a5c69"
+    },
+    {
+      "seed": 655005,
+      "scene": [
+        10,
+        "stockert",
+        2,
+        "fixed"
+      ],
+      "path": {
+        "kind": "fixed",
+        "first": 4.111235961675886,
+        "last": -3.9960180426635357,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.064712215526006,
+          "rx_hash": "cb03e8502bd356e35f5d62551b5d3457ff6ba74ac8f8c5b3dfdd3533b207f101"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.4091254617850717,
+          "rx_hash": "5e9f82a98f19a9f033c378187c5ba21b61ff835882824f2da2c8aed6603f312d"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.20051961400154567,
+          "rx_hash": "323dba589f662f32b9d6f3161280e8ae69e30e67414e325b971c1150266c319d"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.13382660646104458,
+          "rx_hash": "e885763ed3442a3d7580ee2147735a136445b3a2cb5734de24415aaf817cdab9"
+        }
+      ],
+      "signal_power": 0.979918954721503,
+      "unit_power": 1.0008793535858,
+      "sha256": "2ea7a903d73fd69c685adfcc8053b9665a68525d73af22fce2fe310fee39f2de"
+    },
+    {
+      "seed": 655006,
+      "scene": [
+        10,
+        "stockert",
+        2,
+        "ramp"
+      ],
+      "path": {
+        "kind": "ramp",
+        "first": 3.2532096529721652,
+        "last": -3.4885519266105094,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0027299919524453,
+          "rx_hash": "104cb7af7b2ce6267b1eb1a3caca1f9cafb0e5d4aa1503975cffa47bf3c4fa2f"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.35770497469694357,
+          "rx_hash": "dbc2675ac7361a29a876e89aef62964bff8e3cafb1fffb08b429e361e00f802b"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.1587894439765229,
+          "rx_hash": "3416b2a2a4186d444e8b50d3bc599b2185cdcac945c9c83019393da55f7a2c88"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.0987318776390335,
+          "rx_hash": "e2aa0c7bd6027d527f90c6e5b1320824de85d9203489818f1b85703d481c889e"
+        }
+      ],
+      "signal_power": 1.0999230184756075,
+      "unit_power": 0.9994554829215996,
+      "sha256": "8748830d3411659cd082afa18c7f05e70bf09eee1858261c6e8a3e7faf7472c0"
+    },
+    {
+      "seed": 655007,
+      "scene": [
+        10,
+        "stockert",
+        2,
+        "step"
+      ],
+      "path": {
+        "kind": "step",
+        "first": 2.765307840289368,
+        "last": -3.672717531656225,
+        "events": [
+          64329
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 0.9921081749654892,
+          "rx_hash": "0b83e248001b608441ee3d284403a6299638dbd764251a88ec461ec276e291c9"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.38436566664644745,
+          "rx_hash": "1a02edfdde339a61e73ff6966c40a60e31111df4b88b3e2ab45a026c18de1eed"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.19503398260066543,
+          "rx_hash": "d3dfc1cad4d24640008a6abdde8962662ee8c564afbb3036f7dfa628d3a80c28"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.13676661592675254,
+          "rx_hash": "732006faa907eced5869bf46ded52070b6b94ecd7d15ef84f532121c8526c9de"
+        }
+      ],
+      "signal_power": 1.2461661188410633,
+      "unit_power": 1.000685004183879,
+      "sha256": "d4c117621c4ca111b4d3bc610015ed62cef25206abd75663847d4c625802d93b"
+    },
+    {
+      "seed": 655008,
+      "scene": [
+        10,
+        "stockert",
+        2,
+        "repeat"
+      ],
+      "path": {
+        "kind": "repeat",
+        "first": 3.6757789904417195,
+        "last": -3.79221705100837,
+        "events": [
+          26325,
+          64651,
+          99426
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0907147921613871,
+          "rx_hash": "b224f2899232f1fe50992a37cd1f446d78f1fbb0545902a07bd33616f5da8d2d"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.4167218769368637,
+          "rx_hash": "975cb7310530b67551156fb8b53c0a824de294b405a59818b226c6e3218b4d11"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.20290966794365245,
+          "rx_hash": "e80d5c3ca77ea130a0f633fa9a73a040d2d4dffb3886150a528a6f3b88694994"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.1349156421650736,
+          "rx_hash": "ba1b3cdd009d4072d216098ed25ef0f8b17ba0cedc71c415e69457efa9702772"
+        }
+      ],
+      "signal_power": 1.0549357725864312,
+      "unit_power": 0.9994747467573755,
+      "sha256": "3999d482773877af555875a0da9c7515ff5387cbea74c1fe762b5309d3eb38a2"
+    },
+    {
+      "seed": 655009,
+      "scene": [
+        10,
+        "stockert",
+        1,
+        "fixed"
+      ],
+      "path": {
+        "kind": "fixed",
+        "first": -4.071629262080945,
+        "last": 3.463472704184276,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0845393924404667,
+          "rx_hash": "ebf265cdc8cec6753ed6df8c6bddc994b4086a8d4a22c20ed74b4132a7d24e35"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.44687918689732786,
+          "rx_hash": "f02431688192bd79479b7c02cabf177f5c492f5cf5298a785b710fc15305f5b4"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.247334726177692,
+          "rx_hash": "37d7c88271700c349bfc13f5c38113eb6d41a31486b2be1c55ca5489c7739f71"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.1854149320796684,
+          "rx_hash": "9046098b90631f8c3fc6224705d8a97c908f034fd67a2679e25467b84954342b"
+        }
+      ],
+      "signal_power": 1.0661636606257248,
+      "unit_power": 0.9998741418741335,
+      "sha256": "47556bc7728bcdb540a6ac324f7bf90978514e6fc05a7da387a9f73d342b2e5c"
+    },
+    {
+      "seed": 655010,
+      "scene": [
+        10,
+        "stockert",
+        1,
+        "ramp"
+      ],
+      "path": {
+        "kind": "ramp",
+        "first": -3.6219406071653806,
+        "last": 4.2213720034024105,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.213452375272547,
+          "rx_hash": "d2fb5885c0cdc2c7d7645b8749e539a65271003d98dd0f59b20612f1b2156c4a"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.4844762959904061,
+          "rx_hash": "875ca1afdea2b3d4611625d30e19c9e89f33537dcff108fdb27109bd17240a72"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.2481947442490139,
+          "rx_hash": "df43e9125966f9ac8bb1ab3ede3b2e80a8acf415a329b054c84918980f388cfa"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.1702373912863882,
+          "rx_hash": "97df14fa2e2890e383214a809e382a6cc64935071c7dcdabfe0bad4761a3e841"
+        }
+      ],
+      "signal_power": 0.9957010090964449,
+      "unit_power": 1.0002150396643144,
+      "sha256": "fb0e9e2aaa5c37138daecef9b32be29a1b61a2e51fa84c160afe569774bf1af0"
+    },
+    {
+      "seed": 655011,
+      "scene": [
+        10,
+        "stockert",
+        1,
+        "step"
+      ],
+      "path": {
+        "kind": "step",
+        "first": 3.7932240339045493,
+        "last": -3.190694867878123,
+        "events": [
+          66843
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0613226122037034,
+          "rx_hash": "385fb4f60bc7dad258b4fe7873b5f8ec17b5a63b1e556bf34d00a235b31386ab"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.41410057037431836,
+          "rx_hash": "0d241c201e02743da9f3d2bddf1eac6d50f014fe3376b026717ce91270cd293f"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.20375443413295433,
+          "rx_hash": "2f35f73422872f84e2365332a2f86bc6441e2258823b8baef1e7f2468494f3ae"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.1340449834472905,
+          "rx_hash": "f941274716be78d998571616c461f39f7063cb03863682279f4569b528a1eaa1"
+        }
+      ],
+      "signal_power": 1.020418029707176,
+      "unit_power": 1.0039957159164503,
+      "sha256": "b09be0ce3330d81db4662c8b20a43835d63905241eeaa688b4b2095d4eaae0df"
+    },
+    {
+      "seed": 655012,
+      "scene": [
+        10,
+        "stockert",
+        1,
+        "repeat"
+      ],
+      "path": {
+        "kind": "repeat",
+        "first": 3.4876729302431597,
+        "last": -3.420685108323838,
+        "events": [
+          25033,
+          64664,
+          94429
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.1382632653706326,
+          "rx_hash": "54fcb85d56c4425d1196189fafa38f28aafda757aecf59ae96aba433e0f839d0"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.4396045418092346,
+          "rx_hash": "579ae1bfb79f33dd6ab97e9934c5b146a06a20832cf1c95ee8628ea08053236e"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.2162866181577949,
+          "rx_hash": "e03372b7dcdd218a6f5f7227b0cd5b6786fe346d6f31f98d6c5823e1ad45444e"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.14432743520040456,
+          "rx_hash": "ec4993c9d5bb01b80c2b4b29d99af0cac444b70c50c6b282f4c7f8a5cd1b1900"
+        }
+      ],
+      "signal_power": 0.9690676826889284,
+      "unit_power": 1.0011592088013122,
+      "sha256": "acfcd68096b12cc9ecb49972cde4fa9256cace35977e499ef7f780ce549194de"
+    },
+    {
+      "seed": 655013,
+      "scene": [
+        10,
+        "stockert",
+        2,
+        "fixed"
+      ],
+      "path": {
+        "kind": "fixed",
+        "first": 3.62394736883551,
+        "last": -2.8755563134745405,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.1079621154482213,
+          "rx_hash": "b48c77798eb81e1fc548d9627792a1aff6044e4bfd2334b8fd749f923d550d27"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.4037456968282021,
+          "rx_hash": "011e8e43c1f264cfaa50c36373ebd74826b592fb49db5c83b191fe27a18531ae"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.18188637150176507,
+          "rx_hash": "0edd3f6dfd67f7014ba0513afd6ad65835b9bdba60c11a8900de4d65cd181b6a"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.1121969814182107,
+          "rx_hash": "3ebe350729292e2fdf27db53ded07e2b3fbb805f402fe9a1adf3b10b49e10158"
+        }
+      ],
+      "signal_power": 0.8588918055656728,
+      "unit_power": 0.999184658237988,
+      "sha256": "b5c00d902c9c5739350f3fbd4519fb560e0b49234d8170761a9a2e6c7f012ff0"
+    },
+    {
+      "seed": 655014,
+      "scene": [
+        10,
+        "stockert",
+        2,
+        "ramp"
+      ],
+      "path": {
+        "kind": "ramp",
+        "first": -4.212541664733661,
+        "last": 3.668105302114271,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.042752871335514,
+          "rx_hash": "13277ea5642897968be38e0982619b9ec063b5ddacd346296eab4d9588867b86"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.395118743367101,
+          "rx_hash": "314d27d300f0526bd058847f763a0a4aa1733348316a0232e216a9da03a8b6d4"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.19284986627246917,
+          "rx_hash": "d8a4f912b0ac5a43be1623ddbff444b588c9c880125aa9afce82bfafe5f09f13"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.13031012624441451,
+          "rx_hash": "c638571bc64ab6fa8c6dd597b8979ff588fd06753dd95b864f0a4311df8ee0ec"
+        }
+      ],
+      "signal_power": 0.927486365844235,
+      "unit_power": 0.9986490748065013,
+      "sha256": "7388ce6e7d7e4932f7d8fc644c94e5fb99381020cabc5971fe4bb220f4e58f88"
+    },
+    {
+      "seed": 655015,
+      "scene": [
+        10,
+        "stockert",
+        2,
+        "step"
+      ],
+      "path": {
+        "kind": "step",
+        "first": -3.114855158149031,
+        "last": 2.9265990852172363,
+        "events": [
+          57875
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0914766657824726,
+          "rx_hash": "ac83f20b180ef6ca1a558b63f77cac8580ae58b98cfd6399a883fdd0e3758737"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.4011353959542788,
+          "rx_hash": "a80fb263d65e29033fa67ec43306dbb4bd7f683cad605e1142fd6ecc929e4c45"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.18436109593841088,
+          "rx_hash": "685889c5830ba35c88d24ca6c94a44c8a8f2b27549fe782c8114821a7c084e4c"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.1166718627799558,
+          "rx_hash": "8cf0da65f413332e6c81ff454fb4d4dcc7f0524dd0698a8b0bc29b299a8f229f"
+        }
+      ],
+      "signal_power": 1.0245675727577257,
+      "unit_power": 0.9946128576497102,
+      "sha256": "b77658d5ad707369659704186bc6916d9c79d480a8d2a45ee26e0a5ed9a4acaa"
+    },
+    {
+      "seed": 655016,
+      "scene": [
+        10,
+        "stockert",
+        2,
+        "repeat"
+      ],
+      "path": {
+        "kind": "repeat",
+        "first": 3.768183659712753,
+        "last": -3.5656333386124786,
+        "events": [
+          28367,
+          59589,
+          94688
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.146092464446965,
+          "rx_hash": "439ad60d42657ba9bcbd9cbe07d24f797437539c4fc7f62095824400c4c4ebc1"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.4169998432948408,
+          "rx_hash": "ca26fc97e625090a4c6fc7cd1bf673c4e49559d2ef819ebe6540a97d00d11e71"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.18702821384918494,
+          "rx_hash": "fb13ea7e834be2f9e860d5cb74b26705e353b0ffd2a8de17f0766ab24f159a1c"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.11463528798429228,
+          "rx_hash": "39393f07ec755ccfc364761877f3734606605ed9451041ae4e51b92cf0b878f5"
+        }
+      ],
+      "signal_power": 0.8996165202912318,
+      "unit_power": 1.0015707958667641,
+      "sha256": "9011ffc6a2ed6a36c25c21139889d8396214269c1d0696bc80d3f108c894aa1a"
+    },
+    {
+      "seed": 655017,
+      "scene": [
+        10,
+        "ata0",
+        1,
+        "fixed"
+      ],
+      "path": {
+        "kind": "fixed",
+        "first": -3.049444882459063,
+        "last": 3.5286592251990716,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0380638440141388,
+          "rx_hash": "60b7117991670a036eca73879f8c1ac9844444b788b66a15a535989df8f5ca13"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.38553720889685933,
+          "rx_hash": "de3114aaaf3cc64372c8b5eb43061f79efb2cc5d7a53300a4f05b1cb73fbc658"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.1785553230628248,
+          "rx_hash": "b099f28e367a47af4794ffc37eb7474b885f71557ccc9e5b7963cac960fb249b"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.11274490370237114,
+          "rx_hash": "6a6152b4238e6137db4225504691d2717c1b804becedefc129ae79ca8e1f011e"
+        }
+      ],
+      "signal_power": 1.0965231618707747,
+      "unit_power": 0.9999778846456351,
+      "sha256": "0f4a05584153f354d897860a7b96b406b34347bf5337296aea54c753bcd335b7"
+    },
+    {
+      "seed": 655018,
+      "scene": [
+        10,
+        "ata0",
+        1,
+        "ramp"
+      ],
+      "path": {
+        "kind": "ramp",
+        "first": -2.807647848742975,
+        "last": 3.737611705977403,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 0.9999326721303021,
+          "rx_hash": "7014199321e623739a3469e5e268972041bdf8cc4f6afa56315adb0897c04041"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.35179515825372004,
+          "rx_hash": "b8214af436c3022177a0b888b7baa8cfed2718834c2f6a9c18387b5db92d579a"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.14761726179424528,
+          "rx_hash": "72de1eb90fee01a9fa40d48511ea822917078b9626b575c2690f02e8fb83c01b"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.08348983243730365,
+          "rx_hash": "96203647a570aa7cb6cc935513e388f310f844ec8462ec2ad4070122896c129f"
+        }
+      ],
+      "signal_power": 0.9358158481882505,
+      "unit_power": 1.0017528788775698,
+      "sha256": "8d3af3365f42a7e9e9df6ebe33e13b4c02cd09213222b07e2c989a00ad5c5c9d"
+    },
+    {
+      "seed": 655019,
+      "scene": [
+        10,
+        "ata0",
+        1,
+        "step"
+      ],
+      "path": {
+        "kind": "step",
+        "first": -3.6876719867610968,
+        "last": 3.2268932605963117,
+        "events": [
+          76441
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0147310553544564,
+          "rx_hash": "19a46f270f43a862b6e1bb4f3c531db123e71220e3b84e8f811a6df0c235bb46"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.37554487142630705,
+          "rx_hash": "6885bdfe1c680b9633898aae8b988b900ee45356fe1c38f7e0276ec2e2d412c1"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.17524053711670126,
+          "rx_hash": "e414841199fc4e1b967eb4fd4c2743db0b9c91e145208c232f095238cd9a08e9"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.11292450316352838,
+          "rx_hash": "09c0ccd782215f4eae96ac317007eb2507cce2856664b38d6aed2766ee2a3716"
+        }
+      ],
+      "signal_power": 0.9033196628645457,
+      "unit_power": 0.9928758130612259,
+      "sha256": "8a554d5cd736e7dd4fe2acef8ca609cafd33f9d7a0d1e73cbc6161afb947182e"
+    },
+    {
+      "seed": 655020,
+      "scene": [
+        10,
+        "ata0",
+        1,
+        "repeat"
+      ],
+      "path": {
+        "kind": "repeat",
+        "first": -3.892833754127678,
+        "last": 2.8932868743105304,
+        "events": [
+          26183,
+          60260,
+          96918
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0161153334849469,
+          "rx_hash": "ac10d8105a7dafa7edb8db57e0b10a1db5e3bd6bf7f17d67cd8926cc7687efc6"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.37855522752422516,
+          "rx_hash": "b1f6e938ece1908c434e4cb72f8850b0822c74c182090aaf3baae09b5731b8c8"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.17625238067020055,
+          "rx_hash": "c1b6d9dd0f408e74f78640d99909de893040c8f0ed340873f4537e23beb4f1da"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.11189135327025194,
+          "rx_hash": "d85dc12df37eb5cec7a924cd0f22b87c57a2e424adffab02f1bf323b8acaa35c"
+        }
+      ],
+      "signal_power": 1.124120021637316,
+      "unit_power": 0.9995392063775672,
+      "sha256": "e4ec99d68360d0218c3e03963c85afe6bdb24e902a9f73303100e7c21e438e04"
+    },
+    {
+      "seed": 655021,
+      "scene": [
+        10,
+        "ata0",
+        2,
+        "fixed"
+      ],
+      "path": {
+        "kind": "fixed",
+        "first": 3.6727284137861624,
+        "last": -2.972508908803467,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0937035238009243,
+          "rx_hash": "a9265c90236be7439176ca4d2e1920763999acc66ab6a52eadc985983f173cf2"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.3941179322952202,
+          "rx_hash": "cfc25a06ab45d1ea0f6c41ff901ff0a1d680aeba57386f969bdb820ab65e83ed"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.17109843360353144,
+          "rx_hash": "d078a4a27f19fb98ee212cde5cae9436e3b26f3dae2b022e9079a9ece15f419c"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.09956626060994146,
+          "rx_hash": "4274f9cbcd2dedb775351d5f28af1c2aa254732f1e793e9fe03fdbb29ecf32e1"
+        }
+      ],
+      "signal_power": 1.0447062185023024,
+      "unit_power": 0.999057662940644,
+      "sha256": "6fc83e963b67f48e814aaf46b152bf9c5851bcd633d0c71bb6910748a4e39f64"
+    },
+    {
+      "seed": 655022,
+      "scene": [
+        10,
+        "ata0",
+        2,
+        "ramp"
+      ],
+      "path": {
+        "kind": "ramp",
+        "first": -3.409982568603505,
+        "last": 4.021785787964056,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0178167987648508,
+          "rx_hash": "799f4296a9ab4ca6c52a2c3fbe7692322c7ce047cfbbd2671a10faa0693d6241"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.3628494297987715,
+          "rx_hash": "bad558686e0718d7c675a876e3c9b929a4dac9502e7cbb2b7bb920e09d881087"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.15723623371346462,
+          "rx_hash": "d418fbe2519f37ef573a25741167a9aaa8e28c3e87a3d354c6385dc6e8fbc886"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.09306233353656582,
+          "rx_hash": "76fd2de9def76d128e7c4bc2733d3c0602c1d54fa035daf0950404109641c5e6"
+        }
+      ],
+      "signal_power": 1.0798874833948944,
+      "unit_power": 1.0026260650106948,
+      "sha256": "21cc9ec0b7a408de49902cf2a15e09255746e3d79850e1c9228c0d5bba1f818b"
+    },
+    {
+      "seed": 655023,
+      "scene": [
+        10,
+        "ata0",
+        2,
+        "step"
+      ],
+      "path": {
+        "kind": "step",
+        "first": 4.121327200560664,
+        "last": -3.4308166195627314,
+        "events": [
+          66207
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0692583921557792,
+          "rx_hash": "93590669dba0ffba23ef01379fb5148716621acdf5bad2e3ccdc28c7dc838acd"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.3932860981651041,
+          "rx_hash": "20b7c2895721d1f6ce22e07f25e7ad74c7eae51eba71b1d5856307f2025043fe"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.18164570103959318,
+          "rx_hash": "febf5da510f4deaa7c1c14d4a977da7cf20a39d1535df8c20fc0684d1341a22a"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.11591175089034439,
+          "rx_hash": "a7c890770d163d06d10117f5031630ec32267e71a715e2015d1226f1b11fa318"
+        }
+      ],
+      "signal_power": 0.8425287509390709,
+      "unit_power": 1.0036672905203439,
+      "sha256": "fd12e9d5feaa46fc8a0419fb1ef3b2ae3455904f8a7483fd7da45addd9419c43"
+    },
+    {
+      "seed": 655024,
+      "scene": [
+        10,
+        "ata0",
+        2,
+        "repeat"
+      ],
+      "path": {
+        "kind": "repeat",
+        "first": -3.762986652886051,
+        "last": 3.11384581103733,
+        "events": [
+          33125,
+          64236,
+          100651
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0704851263527706,
+          "rx_hash": "5620d9326886ed7fb087449142a16f5988ba4a6470a21aaa7eef1284530afd64"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.39579614252883977,
+          "rx_hash": "0c9465459f64c3ada18e350e036b8addbd974e7baca29c8dc6dc0b678b463cb6"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.1884584299093262,
+          "rx_hash": "edd9f83379d886d72098f625e5a8bd86c2956e766f59bb440f705941a6702330"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.12627647697164127,
+          "rx_hash": "d451d0c96e3c59d759db1236498612d7dd2b6c61cf74747368db426d062abdbd"
+        }
+      ],
+      "signal_power": 1.0114244100829055,
+      "unit_power": 0.9990248608181301,
+      "sha256": "aa27d0441b97a46a01c7e063e74240f3c35a5c59ea9f841842dc9c06fb9eea62"
+    },
+    {
+      "seed": 655025,
+      "scene": [
+        10,
+        "ata1",
+        1,
+        "fixed"
+      ],
+      "path": {
+        "kind": "fixed",
+        "first": 4.2155493492176905,
+        "last": -3.1036349670312706,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0431540521288705,
+          "rx_hash": "f575a6b5055a3e657b5674064a25ec504a1a3439651a59c3fadc7110d6365bfd"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.41383265376269873,
+          "rx_hash": "d353191b07b663f1dcf4f7018c222984310155149a8a8ea4fe0ba1cfc6c0bde7"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.21205073088571605,
+          "rx_hash": "4ce36b3c69dcc1274ba453b96c5a9b9990d856235bb4afd0ad2ddbc4d81a2026"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.1466822987827933,
+          "rx_hash": "11296cf659863f471b776ce82e27c515c4f45927392b3d16a1b21a5d1af226aa"
+        }
+      ],
+      "signal_power": 1.0652203954210935,
+      "unit_power": 1.0040074412530269,
+      "sha256": "f037ce50b7838310585339e3b814cbdf73eb2f546aa66eefcc137a0cba72dfd7"
+    },
+    {
+      "seed": 655026,
+      "scene": [
+        10,
+        "ata1",
+        1,
+        "ramp"
+      ],
+      "path": {
+        "kind": "ramp",
+        "first": -3.9896051445668363,
+        "last": 3.6681039786913496,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.1085796563589458,
+          "rx_hash": "8cc4e1feea61e4a2d41d6b43ef35d26f82b37153ca2bae35897ef47088def7c3"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.42856344685537007,
+          "rx_hash": "9bf5a6521d46775f0524e2b1b2c0d8902038550dac704b7cbcf79b7080c72c21"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.21335880114892117,
+          "rx_hash": "2d5b8f6e1ccc862609acb0ab26830b8a0202c6dde0026a64d321f31c97500eee"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.14521253353233407,
+          "rx_hash": "978bad04f40c5d47311a554371f7db20c908efd1461f805d4e0a29981932b49f"
+        }
+      ],
+      "signal_power": 1.0417223187350795,
+      "unit_power": 1.0002165388603614,
+      "sha256": "e967087312b40a740bd7eeaa19291b856353ebd54a7e228f3242863cbfcf54ef"
+    },
+    {
+      "seed": 655027,
+      "scene": [
+        10,
+        "ata1",
+        1,
+        "step"
+      ],
+      "path": {
+        "kind": "step",
+        "first": 3.7000069555740405,
+        "last": -3.2382580912554695,
+        "events": [
+          65141
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.258328485426791,
+          "rx_hash": "3ea621e13ac7c357b940ee678055e1925e2bb4dd9b1b24ed34d9c29a972fed61"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.47350183449932665,
+          "rx_hash": "8ec5456a063303b303e0dcc9f9ad6a4fb7d46b091826b42c974e00d0d6577076"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.227154591518231,
+          "rx_hash": "5912a3acce1064ac7fbcafd447b9746fe43b416b11c7249835c58b70681b0785"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.1502856255103453,
+          "rx_hash": "a21c8b52ec881aa7ed3356fee265250c4378ec17666b7e48f8d351cdc081a36c"
+        }
+      ],
+      "signal_power": 0.9857915938023283,
+      "unit_power": 1.0012810094837488,
+      "sha256": "4b982d15584421d734ec81af3d13bf477db6d518e8d62d21b6a0e6d1e9ea170b"
+    },
+    {
+      "seed": 655028,
+      "scene": [
+        10,
+        "ata1",
+        1,
+        "repeat"
+      ],
+      "path": {
+        "kind": "repeat",
+        "first": -3.416866150773569,
+        "last": 3.416540239945019,
+        "events": [
+          32789,
+          64837,
+          100956
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0591555238004067,
+          "rx_hash": "e44cfdb9d686ee2492d4d35129272728b1b60dcf3e249257823d190c3c1fef49"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.405207058772909,
+          "rx_hash": "eb0ef332997729d83761818f79a2ed68a29cf354ecf7aeed47ce834619957f3e"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.19508123274971562,
+          "rx_hash": "71c7e0f2a4d9d03c24797017359503813750bc984c8636d6809c00833339b509"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.12676148579985486,
+          "rx_hash": "26d3201e3b35fa8316668a6c1d04071a4e0fae241e07bf088910c3424d446d0c"
+        }
+      ],
+      "signal_power": 0.936320877436223,
+      "unit_power": 0.9978751721504053,
+      "sha256": "4947481b203f2754055c4af0f61355b24c07935b24858a4959360be745a17129"
+    },
+    {
+      "seed": 655029,
+      "scene": [
+        10,
+        "ata1",
+        2,
+        "fixed"
+      ],
+      "path": {
+        "kind": "fixed",
+        "first": 3.3943753415968647,
+        "last": -3.16524632307829,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0941654890986132,
+          "rx_hash": "3497fbf47f07965c949518fc4e9d15b45746425c856f318ef15521067ec78e0e"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.4240875145027259,
+          "rx_hash": "0b498ee2bb2bf8a912b821b4f4999038a043cce7a985be8615cb27ad591030ac"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.21384503189437862,
+          "rx_hash": "a84e9b59a1345d1168de611a3ba6ec8598b99ebc7f3a566d8f8cb957781802fc"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.1482910715504652,
+          "rx_hash": "1649260e8f3786b4a7bfd440d39b0df93049a35f13c412b562b36821d6a57e26"
+        }
+      ],
+      "signal_power": 1.265369748605273,
+      "unit_power": 0.9962557133648181,
+      "sha256": "36d723600db2924828e0ce429b693f09d653bf23f4c0096568f9577c2012a9cb"
+    },
+    {
+      "seed": 655030,
+      "scene": [
+        10,
+        "ata1",
+        2,
+        "ramp"
+      ],
+      "path": {
+        "kind": "ramp",
+        "first": 3.5911649549642823,
+        "last": -2.991250441368413,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0412307902302829,
+          "rx_hash": "ebeb1aa5ae44999bad5b0aa36493d4fbae995ef636559a1898b7c982ffb1d7e8"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.38234379369303984,
+          "rx_hash": "d9a8cb4253dbf602b6de3f7726a3a0401844dab64256192d1900e731d4afbd4f"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.17582529134744987,
+          "rx_hash": "303b0abc9b74c9edb75e03204a0c6a4be30a8d91959b6ba999c761dbf6949c03"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.11155303637267219,
+          "rx_hash": "aad86e89afc3f4b13065af574cbafadd335823f92cf588cd707d7074101ed75d"
+        }
+      ],
+      "signal_power": 0.8355389911940584,
+      "unit_power": 0.9991933360380874,
+      "sha256": "c0245632fbb32f7a079308315357fcef1fc5825579582a74c1e2657bb254f5e3"
+    },
+    {
+      "seed": 655031,
+      "scene": [
+        10,
+        "ata1",
+        2,
+        "step"
+      ],
+      "path": {
+        "kind": "step",
+        "first": -3.696485529089359,
+        "last": 3.011203704223597,
+        "events": [
+          58563
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.114752379142968,
+          "rx_hash": "7b7fd3a2f386eb562907c3bcebb711893e45cadadf9f9264f3097cdf03348a69"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.38833179896889963,
+          "rx_hash": "8a47461345de1351db57395d954fa50151bdd036204ff75b19226fde679570f1"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.1590153886094141,
+          "rx_hash": "3695508f3a0b03dcbe786f4edd575edc55198d4d83beaaff27bf0d2a9e6e2bcc"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.08672295443619403,
+          "rx_hash": "ed9638f05045c0bef69259336c3427bf0e5dbb3b304d31a4e23b28653ecfa3e8"
+        }
+      ],
+      "signal_power": 0.7059598643988357,
+      "unit_power": 0.997649948110279,
+      "sha256": "bddb654fea8920ff0e7a0c144a6a51261190e3227b15b59b7e13e75f587131cd"
+    },
+    {
+      "seed": 655032,
+      "scene": [
+        10,
+        "ata1",
+        2,
+        "repeat"
+      ],
+      "path": {
+        "kind": "repeat",
+        "first": -4.073752639912308,
+        "last": 2.9758147606348855,
+        "events": [
+          26308,
+          63541,
+          95361
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.094287142811563,
+          "rx_hash": "ee34a83434752be854436855efd89e03f875bf4f69f7e97bcd3f0a51b2f9232e"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.4176000138644529,
+          "rx_hash": "60bb1ebc486e4e833e0c56b23377c54e3e55f9290da630ddb8d19cae53a44c81"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.20549188008710603,
+          "rx_hash": "417ca3918d59b955fc0ddecaf5a3a3a4ab5c6d4ebd8e17b8d7c338249dddb33c"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.1394741086011899,
+          "rx_hash": "331679405323485cbf2ac61df9d4e1fd05bed8f22428ab9a00493740a91ea5d9"
+        }
+      ],
+      "signal_power": 0.8781690192756282,
+      "unit_power": 1.0012824518194048,
+      "sha256": "043429e15f9178f6040f2a0e528bb810230d076e0a77d88b2baf83700fddc6b1"
+    },
+    {
+      "seed": 655033,
+      "scene": [
+        10,
+        "stockert",
+        1,
+        "fixed"
+      ],
+      "path": {
+        "kind": "fixed",
+        "first": -4.052522592832554,
+        "last": 3.535604723766086,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.140452198873834,
+          "rx_hash": "fe90cce334dda3236d059e74d72fb1bd586215deffa2b0b551d5c199d34a1a3e"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.47420266133510813,
+          "rx_hash": "3d29c0b0b1e5627637d09baa01a07a9530d3a8196faae1d241a8e095487afbfc"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.26533641092905497,
+          "rx_hash": "89e74a5fd6a5cf8a835ee9b55daada85c43ed122b4ef795a82ae9e7cbaa46f2f"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.20031076258126337,
+          "rx_hash": "3ed859d923e24f3162197e77ff9765554684e70bdf47a65d59b7a25abdf60119"
+        }
+      ],
+      "signal_power": 0.9148115811686854,
+      "unit_power": 1.0042135608830256,
+      "sha256": "ac3dc74a31ce807a8b02e7891d322a0488a3778bba6b764ece0096f1619d5557"
+    },
+    {
+      "seed": 655034,
+      "scene": [
+        10,
+        "stockert",
+        1,
+        "ramp"
+      ],
+      "path": {
+        "kind": "ramp",
+        "first": -3.9741817150182226,
+        "last": 3.288778183094138,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.16172289352806,
+          "rx_hash": "6443b2d392698030a3cbe5fcca23244a7db77baece252538bcc29cc51df2c8a7"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.4647238282449665,
+          "rx_hash": "3abf129c79017415c57cb2b990892597eae9b94f52a4af63aea8272fffdd6542"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.2456142098709445,
+          "rx_hash": "66dab6a9ca7e100862f039692776d8e7a985127469e8d07b7643615f46e34478"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.1770571802422565,
+          "rx_hash": "49fb71cff3c29b31d221291af30b8c9e2c9e47e1986754e4652b655608aed1f9"
+        }
+      ],
+      "signal_power": 1.0034798892851426,
+      "unit_power": 1.0036680382663012,
+      "sha256": "654e8d3b3cf719973c8e42e92f6dea77ad09481551cc36ea03f00771c03df252"
+    },
+    {
+      "seed": 655035,
+      "scene": [
+        10,
+        "stockert",
+        1,
+        "step"
+      ],
+      "path": {
+        "kind": "step",
+        "first": 3.298647936404044,
+        "last": -3.5037619210566944,
+        "events": [
+          60027
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0743526106435857,
+          "rx_hash": "ab3f3b89a52cf96741a9f5e018bfb8394dd37f10823576f95cf5825d685a3772"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.41094317304954675,
+          "rx_hash": "a0834c6688faf95b8955b6eeb3728c921398d606186148126d5a700d3162949f"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.2012531740813524,
+          "rx_hash": "4eb85b1b37822b928def6ddfb7a5749fe314d93562a9172b174270ff464e4a52"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.13499875658252802,
+          "rx_hash": "a161844d17b4e34c692a9b55828f5d2ef0ee8ee9dc01e9da912b40188acaee77"
+        }
+      ],
+      "signal_power": 0.9609398582227958,
+      "unit_power": 1.0015063372350523,
+      "sha256": "3c77a79293ff81832d6b6176ed67b9b85d064017557fd55e9db0ef8119301cec"
+    },
+    {
+      "seed": 655036,
+      "scene": [
+        10,
+        "stockert",
+        1,
+        "repeat"
+      ],
+      "path": {
+        "kind": "repeat",
+        "first": -3.797364149096892,
+        "last": 3.3786158290514257,
+        "events": [
+          32253,
+          62023,
+          100165
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.12241830880003,
+          "rx_hash": "05137a0186f816f5e25a791b1a0ffd23bf2238a146ef3e3409eb552e2bfb91fe"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.446889328301242,
+          "rx_hash": "a834cf006b04082377f146e3f975d0428ccab4c9bf242f07d6727cfc9609c0fd"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.23026100882454673,
+          "rx_hash": "50286d0f364cef7ea3d25933616de1ea29372a0c781cdf490bedfe2d8ea27b95"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.1600659907427244,
+          "rx_hash": "4190ccdd127a2ee8b9b07b0fe22511004b1c5b48c029e945b1d12707ec1bccae"
+        }
+      ],
+      "signal_power": 0.9660682465357645,
+      "unit_power": 0.9993245776639988,
+      "sha256": "6c6175e5598a00fbe28b6aa9f67164819dd9998c1faf3e928229f5d7cee0e0a0"
+    },
+    {
+      "seed": 655037,
+      "scene": [
+        10,
+        "stockert",
+        2,
+        "fixed"
+      ],
+      "path": {
+        "kind": "fixed",
+        "first": -2.8348864028344143,
+        "last": 3.565683012790489,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 0.9901077314207483,
+          "rx_hash": "8dca3e4e55c453f6925d15afc297d7955b833cb94ba137a923f422ec606147c2"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.351263518115689,
+          "rx_hash": "baa20293e2275c44dcd1ee1688c70051429ec4a190413727150ca9a52931e861"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.15388432458453416,
+          "rx_hash": "c3e619a5ced2c32d769a95b535772a85a42648577684b29eac3a2ac69300f79d"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.09407741697495005,
+          "rx_hash": "1fb37e0e61ece240da6c9161d9dd477eac302845766531f33625e0799c3d7bbc"
+        }
+      ],
+      "signal_power": 0.993162326073956,
+      "unit_power": 1.0024174380592554,
+      "sha256": "544060383ee6f8e71e1c2b0c309212ae9e58a9f1a4924006aa462f1bfd194920"
+    },
+    {
+      "seed": 655038,
+      "scene": [
+        10,
+        "stockert",
+        2,
+        "ramp"
+      ],
+      "path": {
+        "kind": "ramp",
+        "first": 3.557778273395018,
+        "last": -4.190869242909127,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0295715089579647,
+          "rx_hash": "72e9bfcc650ef18cfe9ccb67b536ee0d3a8a196732cebd40badf483af3e49719"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.3768377052425834,
+          "rx_hash": "186dc8df8be09d0710bf2849c78429e0bffe5eae919553c39280072cd4cd7292"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.17036342966998735,
+          "rx_hash": "844c2148798ac3ced3acd0e62705031cbdf23070987d6e3c6b71997dd8fb0c69"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.10503582136085435,
+          "rx_hash": "630d106b03c8c9fff4c32be455e199d90fd074803d91a7d1cfcbe7c05c5cf730"
+        }
+      ],
+      "signal_power": 0.9379178022823579,
+      "unit_power": 0.9993417496314622,
+      "sha256": "527d49f5fa81ed60bcaabfb2507871a494613801dbe6c4bd72467df59f2856fa"
+    },
+    {
+      "seed": 655039,
+      "scene": [
+        10,
+        "stockert",
+        2,
+        "step"
+      ],
+      "path": {
+        "kind": "step",
+        "first": 3.0160594191302854,
+        "last": -4.167517664973106,
+        "events": [
+          56386
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 0.9910714629763566,
+          "rx_hash": "7d238562bf03ad18c22940f6d14f74e7eb08371b5a8fc598d33b7c99510c11c8"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.3428612570151273,
+          "rx_hash": "df610903e521ec22f5143cdec439ab4bbe2f501f8fed3b6d15eaa1b9ef2d4e94"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.13756335021919683,
+          "rx_hash": "ffe4570ee163fb836239b5c7eeefe793eee21ca4b6a10bb8c3aa7a8e487db7cb"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.07246484108255279,
+          "rx_hash": "3403642b5c4c531eb40acfd52caf490b447af7b82194b16608a533cea041f8c9"
+        }
+      ],
+      "signal_power": 0.9226072781344535,
+      "unit_power": 0.9996572383634713,
+      "sha256": "e9176e9689116ab6a17735bab47a93e650c7097cffac7f11632fef352baec336"
+    },
+    {
+      "seed": 655040,
+      "scene": [
+        10,
+        "stockert",
+        2,
+        "repeat"
+      ],
+      "path": {
+        "kind": "repeat",
+        "first": 4.118789612875415,
+        "last": -2.767294992196927,
+        "events": [
+          28297,
+          66600,
+          102182
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0611317634238326,
+          "rx_hash": "aafa800ee80e92219b567ca420a07a0b2fd57bb9be705c027ebe00b5b0f34621"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.39275203389119434,
+          "rx_hash": "29896d583b99709e7d6df056fc671918e726a79d87f8279e7a28bb1a305a7655"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.18433865472108116,
+          "rx_hash": "9111a64d576c783cef8714e7d64603f46ca1fe5e01c325d33b80a3f0b8b56220"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.12008969269970354,
+          "rx_hash": "165adec58ab9cb65177dcf138d378b9d2298324d5176b02d6c4eee26eccacf2c"
+        }
+      ],
+      "signal_power": 0.8524284935060189,
+      "unit_power": 1.0021410791978569,
+      "sha256": "6f6da19b09ae837a54efbd556dbb13a91d30865d1ff58c8831956a84fb0cbd38"
+    },
+    {
+      "seed": 655041,
+      "scene": [
+        10,
+        "stockert",
+        1,
+        "fixed"
+      ],
+      "path": {
+        "kind": "fixed",
+        "first": -3.866820541278843,
+        "last": 4.208685520313315,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.2475980570780496,
+          "rx_hash": "6d973a5a30d1ff86925d6ed306fefec0312b47f9361564ef0bb3ad6b5f0ae840"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.514565927068673,
+          "rx_hash": "59ff31fe510d5a1fb593b58140f10685c28c8b0160dfb3f69815c8662a01f05b"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.2763306666515886,
+          "rx_hash": "9c3649a840ba5c2a3a276901d2cfb5432b009ec9ff73d717e02847043b6007a5"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.19737812478270828,
+          "rx_hash": "7ed7c2142662022e770aeac21137d6799f048658cc4e933225897058a7c21259"
+        }
+      ],
+      "signal_power": 0.9775098708396635,
+      "unit_power": 0.9977945797162164,
+      "sha256": "8d3784f13d3de2935ebe4974bf5544f2d8c018d3f78607c914037c0e380cb8f6"
+    },
+    {
+      "seed": 655042,
+      "scene": [
+        10,
+        "stockert",
+        1,
+        "ramp"
+      ],
+      "path": {
+        "kind": "ramp",
+        "first": 3.5314769401299535,
+        "last": -3.093488415525092,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0912163877810448,
+          "rx_hash": "77d201918c4b20633a432f8d36cd15497906453c998d281bd8b854efa90a31fd"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.4265033962774674,
+          "rx_hash": "7ad9758fdb949af560c20bd4d68a540b900c3fa69c4eaf6a2deec2f5ba2c7af8"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.21638049954111943,
+          "rx_hash": "d7a030bc7efb451472c544ec6f868f068be290edffdde972659d2573d34f5a2f"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.14997755975126345,
+          "rx_hash": "d580d45bf72472d5550baece542911ae2bc00bcf74e887f90e14405e257ffe14"
+        }
+      ],
+      "signal_power": 1.1357576572435615,
+      "unit_power": 1.000648371527629,
+      "sha256": "4b2d71b0a4fb62a7927e6f0267483d29b5b6716e0386d1d69bb3d6dcf3d6fef3"
+    },
+    {
+      "seed": 655043,
+      "scene": [
+        10,
+        "stockert",
+        1,
+        "step"
+      ],
+      "path": {
+        "kind": "step",
+        "first": -3.572021971030324,
+        "last": 3.484871403918744,
+        "events": [
+          59665
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0457889237575233,
+          "rx_hash": "446a13c9e3e3fd76bdd8a0abe9793a02ace7ae471cd94fc5146718e74f59d41b"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.4103001682070767,
+          "rx_hash": "78caf9f78c87b9c3efe7cec3f177bd967b32c53569cc3dcccba8010215848ed9"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.20687749702385638,
+          "rx_hash": "30d2a28da95b4da7904823ac86fc026a594bfd2e2a9bc9a1ee38af1721ceed73"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.14116428260213776,
+          "rx_hash": "fb00ec7e4166b57152ca0777d7de3a75faba80a241e0ef217540b758753af17f"
+        }
+      ],
+      "signal_power": 1.0885838410514022,
+      "unit_power": 0.9973578384866373,
+      "sha256": "b64ed0547f66acb0f63a3ffb52e9253efe0c3e693042233c25dafe44d938e5af"
+    },
+    {
+      "seed": 655044,
+      "scene": [
+        10,
+        "stockert",
+        1,
+        "repeat"
+      ],
+      "path": {
+        "kind": "repeat",
+        "first": -4.159623919232619,
+        "last": 4.085061750199449,
+        "events": [
+          27597,
+          58441,
+          94262
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.1443324586818842,
+          "rx_hash": "4b6a4fb3f64d4c32933ee15ed936259dabea73d9a15187ebb64740f0cc5c0112"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.4344158417424801,
+          "rx_hash": "fe80fefb67bcc93989fbabbc8c4d7296a91769d3ede857b3075c9541eb1ebe59"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.21508075136739335,
+          "rx_hash": "8d503dd5c841f13fb3a470efb426501e08df3c6c16194105094745759d82f615"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.14862273062149034,
+          "rx_hash": "c82e61046c25f1377df0a8b75cff07c80ad4f698e1e997cb72c4548b0a8ac110"
+        }
+      ],
+      "signal_power": 1.0516522639965733,
+      "unit_power": 1.0002748070050445,
+      "sha256": "76343d7e4d0e7bc90a06dc2747e57c8e7f1999bf1b572b8f32cd8f7a672bc62e"
+    },
+    {
+      "seed": 655045,
+      "scene": [
+        10,
+        "stockert",
+        2,
+        "fixed"
+      ],
+      "path": {
+        "kind": "fixed",
+        "first": -3.659959432944465,
+        "last": 2.938454395198461,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0839209881595093,
+          "rx_hash": "9f026090632e3bf3b98ad683cf447dae49db2e9d14cc1f049ebe1d48b2280826"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.39628493145059207,
+          "rx_hash": "83ed9b4e0e2fa405edcd3c4a6fdf2a7695d242bbf160408d8a09f9ceff51c18f"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.17986522605177785,
+          "rx_hash": "f524f378423465c750985d91f6730f583897aafee2d33d02aa1993471ec93d9b"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.11200646628479691,
+          "rx_hash": "c79555697ed2d6073e65475f8d8a11c231d3a5b7ff2e689bf46100a59696a1ee"
+        }
+      ],
+      "signal_power": 0.9839299211401066,
+      "unit_power": 0.9999569688034351,
+      "sha256": "769d20e138d1abf40b9d2f217cd1ff70b1ee5188f221e72d4521086c4c8ab004"
+    },
+    {
+      "seed": 655046,
+      "scene": [
+        10,
+        "stockert",
+        2,
+        "ramp"
+      ],
+      "path": {
+        "kind": "ramp",
+        "first": 3.594900831153262,
+        "last": -2.8439245226042464,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.096329116649586,
+          "rx_hash": "7087a411f335c56c3a2121d386f51a468aa42900f5290492bff6ec81f3b7af56"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.3888681269679212,
+          "rx_hash": "443b97269c0316c0f42789a5d111f1f18e1603546745e84e130ce8939b75d133"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.17059013959140323,
+          "rx_hash": "68026392e07f8a5e89baba4ffb857009779c76ac835fedabc426113fac897934"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.10462417772714831,
+          "rx_hash": "b19c48369c4e1aab573ae5b88089285f6ae724c4547deea42b48646666f0a657"
+        }
+      ],
+      "signal_power": 1.0096122626390982,
+      "unit_power": 1.0019256624207884,
+      "sha256": "665e77ba2bf0602b9446b0e23f8e6b241c6539a7e22b48e706fd81bab4e9ed85"
+    },
+    {
+      "seed": 655047,
+      "scene": [
+        10,
+        "stockert",
+        2,
+        "step"
+      ],
+      "path": {
+        "kind": "step",
+        "first": 3.098035391274187,
+        "last": -2.8056326451299745,
+        "events": [
+          74488
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0762292924652903,
+          "rx_hash": "de2a5501854146095a6424f6b9091b8654aa4140ab1ba359ec2171bef705b9ce"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.3809474729081709,
+          "rx_hash": "853c45da3d438af48f2d27a86033c14dc48a928b75986b409536689bee2b4a16"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.16061895266936665,
+          "rx_hash": "9f2decb318f7dc6ad84e49cd958719129bc8ff22cc57856647d802858050ad83"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.09068565926541847,
+          "rx_hash": "69a594cdf0ece8ce48477bbc353e2aa2f2350601f74067e02fff1e5964899fdb"
+        }
+      ],
+      "signal_power": 0.9688739451980095,
+      "unit_power": 1.0050957614254044,
+      "sha256": "740db9151e952bce05f73563430a9b87bb09e8b53d2d92fd42b85143a5b7ff4f"
+    },
+    {
+      "seed": 655048,
+      "scene": [
+        10,
+        "stockert",
+        2,
+        "repeat"
+      ],
+      "path": {
+        "kind": "repeat",
+        "first": -3.1229613268610885,
+        "last": 3.546042298581825,
+        "events": [
+          31838,
+          67596,
+          101417
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0027709149683057,
+          "rx_hash": "7671eb5123dee7a82e9fe15eed43e3790f4023cf20575d7d1e547c23bd4329da"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.35953904842484746,
+          "rx_hash": "c4555e285a5d2d548d5fc3bd83a3947fd96c81f9e2981a7f59abca9acc1d623d"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.16146307958603398,
+          "rx_hash": "27f24f43a69bca0e39da0a630eed5200981296cc01ee5f4e3948cd6ca52dceaf"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.10182425406884821,
+          "rx_hash": "d9f9aa9dc1e55404919cf40322ef0328285c2db7287bed7834d9c930b85107f8"
+        }
+      ],
+      "signal_power": 1.2065104519029968,
+      "unit_power": 0.9996714837866287,
+      "sha256": "1561e1dd609131802c9bd7cb7c4c139e8ebaffbcd9472266cbae2517597b0096"
+    },
+    {
+      "seed": 655049,
+      "scene": [
+        10,
+        "ata0",
+        1,
+        "fixed"
+      ],
+      "path": {
+        "kind": "fixed",
+        "first": -2.9338673892589773,
+        "last": 4.053428518702224,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.074046047977664,
+          "rx_hash": "05aa725ac7152c06c84e26f05ddd98bc067fcc4865acc9c7eb14cb2934b97380"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.3742863365377518,
+          "rx_hash": "0139eed1f87dfceb8988c0ba37532956f21e5282beed4023a03d5880f310aecb"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.1547295370516312,
+          "rx_hash": "ab2299243022816bcfd79cbd0fc92dcb6a4f5391b2128fb5d90d15d190bc29ab"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.08627054794158912,
+          "rx_hash": "9d0cfb395fb655dc89b12c4ba22f0c6741d05a6c5bf69780e1e99fbf2b732e85"
+        }
+      ],
+      "signal_power": 0.957226817849537,
+      "unit_power": 1.0014300892756052,
+      "sha256": "e0bce35ce6900a24fb511450b6021b15fa75eac77f7e000cdfe652cef761784e"
+    },
+    {
+      "seed": 655050,
+      "scene": [
+        10,
+        "ata0",
+        1,
+        "ramp"
+      ],
+      "path": {
+        "kind": "ramp",
+        "first": -3.0072440935031675,
+        "last": 3.1190738840189454,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0659833130468797,
+          "rx_hash": "37178c718c4150dd7da0e3f741765b11aafb0fea45d4b85ca7a45e9f68ed0bbd"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.3833786201139009,
+          "rx_hash": "7457e1664ab789ca5817d588f29f2c2b77f8b28e17845dbf0973ae441d45e7ae"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.16863662592446269,
+          "rx_hash": "ba9ec53369f3fe8f766beae7b532b7d590011b69f12b4cab36e741d592c4c954"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.10135713430929469,
+          "rx_hash": "b0a7580021ffa2223e10965957fb1ea231f93a115a59a9766028ea5072b3c531"
+        }
+      ],
+      "signal_power": 0.9694291798299127,
+      "unit_power": 1.002732740337664,
+      "sha256": "5f266f95f0129a1d4e4e2b5278e7c48d6f5c559b9a5b3ede9fd1a33d76cbc900"
+    },
+    {
+      "seed": 655051,
+      "scene": [
+        10,
+        "ata0",
+        1,
+        "step"
+      ],
+      "path": {
+        "kind": "step",
+        "first": -3.276537400801147,
+        "last": 3.1397599412405874,
+        "events": [
+          58967
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0352818712266274,
+          "rx_hash": "6ce4a8674c7d877e2759829bce68aec3d097ba9d67d12f87dcaec9fd6b207ccf"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.3742726730140741,
+          "rx_hash": "9698dbc91055ca7cb1a2ae31a318bf89f165daa04ff894d3556681e3c1691c25"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.168375246933953,
+          "rx_hash": "4f9d5962b87ea2920326af86119d35a5dff397aa056a0a5cc18b65b462de1de6"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.10502603712361418,
+          "rx_hash": "c1bc4b7b2fbae9107492a642ed29d37947c385a3e0bb923b6c0adc928b16b8c7"
+        }
+      ],
+      "signal_power": 0.9872632212430061,
+      "unit_power": 1.001274399348706,
+      "sha256": "062ec606e79719d2649e46420695a5f6098fe38ab8c1c01992de53aea39aaa85"
+    },
+    {
+      "seed": 655052,
+      "scene": [
+        10,
+        "ata0",
+        1,
+        "repeat"
+      ],
+      "path": {
+        "kind": "repeat",
+        "first": 3.5275611714306208,
+        "last": -2.756482429410335,
+        "events": [
+          27066,
+          67961,
+          101171
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0498149855432128,
+          "rx_hash": "bbaa1fe9fb181026556a583213e98bf8a58702709dfb7107eadc5a6ce79eb22c"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.37948822634778206,
+          "rx_hash": "03173ab26d74b3d740b1ab54368a85303d2a973c77ac7a933ce1b625af8f2d8f"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.17069482852057116,
+          "rx_hash": "bc8a62c7854501da27b489e58cffcd7d585f1aa2f9c4d11f709d99a2edbb62e5"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.10645823012899332,
+          "rx_hash": "dfc67d2f5aa817219422615bec8bff259d9c060ea3d8396eebb23b22ff6852df"
+        }
+      ],
+      "signal_power": 0.9035621556364088,
+      "unit_power": 1.0018119769941496,
+      "sha256": "42ea0a6154ba66c001e023df0dc6f9dce026e55274f84d6b0fc971fa3dd314c2"
+    },
+    {
+      "seed": 655053,
+      "scene": [
+        10,
+        "ata0",
+        2,
+        "fixed"
+      ],
+      "path": {
+        "kind": "fixed",
+        "first": 3.7309089473005166,
+        "last": -4.103946494160823,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.1486495105919923,
+          "rx_hash": "b38eb7815dd1f664573779447743f55130319d99b9b6bfe48469af7bdc673712"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.42885606568819706,
+          "rx_hash": "b0eeec1a3cf053389361a34b4b0cc0ee63e95c616530e4e8a180763288f4b627"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.19731138178086233,
+          "rx_hash": "78baad8efcd6fb55c5d12978dcbc485e47a47ce872310000ea631039d404634c"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.12188276552188025,
+          "rx_hash": "1e1b53082c9d4e43cfb72db3979b0e5556e2518a55be942e3fb2d5013e1940ee"
+        }
+      ],
+      "signal_power": 0.9643768794137323,
+      "unit_power": 0.9996251642358168,
+      "sha256": "3f0ed47aee11ed50c07e25f2a7b4f50a6d8d24ce1a69ce52f4b0acfe7d54ad84"
+    },
+    {
+      "seed": 655054,
+      "scene": [
+        10,
+        "ata0",
+        2,
+        "ramp"
+      ],
+      "path": {
+        "kind": "ramp",
+        "first": 3.1597157341952,
+        "last": -3.618495690816307,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0758357243243004,
+          "rx_hash": "9b050d226191fc01830a42fc0d286afc4d7d8734f98fa59f55efceecc735b238"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.38601436192087774,
+          "rx_hash": "86d435a44e9c53f3d6b1118b79ed2f133127badcd5fdf3a0c7457ad3964da173"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.1648069161849938,
+          "rx_hash": "4220b479e686a4b439508e52253f449c9ae6cc97a45d6478e4e80e7a7a981439"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.09313040415325544,
+          "rx_hash": "7d0dc784716cd7daa8f33f5311fea711508012cbac868d6654d4b01ab57a975f"
+        }
+      ],
+      "signal_power": 1.1395870375396033,
+      "unit_power": 0.9994480275579047,
+      "sha256": "f1ce100d40c91612a56286a574d81051eb2653f2d0a813df6a50936aecfb75f5"
+    },
+    {
+      "seed": 655055,
+      "scene": [
+        10,
+        "ata0",
+        2,
+        "step"
+      ],
+      "path": {
+        "kind": "step",
+        "first": -3.7093612012559825,
+        "last": 3.137949343205932,
+        "events": [
+          70311
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.1077239537375114,
+          "rx_hash": "9e2d56d6e5e701a6846b18b11111256a59eb184164eb89426b0b7218db164f5f"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.4068867134391053,
+          "rx_hash": "7ae3b4d43035a7fb26a1517c6c3b430fb309fc48083726ab95f73b51145b0a16"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.18616498630539943,
+          "rx_hash": "67ddcc1aa1a62c778fd292938fded3f16d338456081480331d1896dc9714eac2"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.1168741425089744,
+          "rx_hash": "983a4b86bff70aed4b4ec49de938c12d70af06a7f5507c311930c3c3760d1748"
+        }
+      ],
+      "signal_power": 0.8712792528970467,
+      "unit_power": 0.9995864774498271,
+      "sha256": "2f3980cc882d8062b059ba37631220c98ad91eb89ceaa302f8715b6f820a73fd"
+    },
+    {
+      "seed": 655056,
+      "scene": [
+        10,
+        "ata0",
+        2,
+        "repeat"
+      ],
+      "path": {
+        "kind": "repeat",
+        "first": -3.7175594445490217,
+        "last": 3.9019339900018664,
+        "events": [
+          26930,
+          60894,
+          99790
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0351244262142623,
+          "rx_hash": "94825cae9455dbd38089052c4fed6ac44a29203b3fd21b83298a27c5fab78df3"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.3745348518474544,
+          "rx_hash": "bd8fe9d7e5e068cd1042bc4d9a19f9d03067f095913b817d42fa33a68af81f40"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.16841225265757426,
+          "rx_hash": "4f685472455a5d992279b6f92d1199e5af285f24dc56e3fab40d0d79fea59b25"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.10479059186834497,
+          "rx_hash": "53d413a5fb3acd6b1dbb178f720dbeee56507718357654ecde29f7d3680da0eb"
+        }
+      ],
+      "signal_power": 0.8721103766916757,
+      "unit_power": 0.9998761156293562,
+      "sha256": "00da0e7e451b3a1cbf3613637b856649d4064c40353c8bcf5b0782e2f917eb11"
+    },
+    {
+      "seed": 655057,
+      "scene": [
+        10,
+        "ata1",
+        1,
+        "fixed"
+      ],
+      "path": {
+        "kind": "fixed",
+        "first": 3.8515711053736346,
+        "last": -3.6239914527798214,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.049256977073087,
+          "rx_hash": "00688c9f8e3efeb6fed0db205b4383193c494c64984f477b1f6bf16b47051ce2"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.4053621830930193,
+          "rx_hash": "b84fb2f0f38cbb52dcd8723e4ce588558ff617e91ba0282a0b0dd4d66782c660"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.20068173602206194,
+          "rx_hash": "bf658072ef197e75fd6f624514dea5fca5c40113da0734ae65f11ae578f5dac2"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.13535830708765106,
+          "rx_hash": "444899fa6bedebd8b8b498a1cd8b014c0e97ea4559e57153cb1845d3105611d8"
+        }
+      ],
+      "signal_power": 1.080633592209867,
+      "unit_power": 0.999326745924124,
+      "sha256": "84f12c72d19dfe59cb0d78d04abbd12a9626dd80e439e19ed5bd7ef54f2ddbd1"
+    },
+    {
+      "seed": 655058,
+      "scene": [
+        10,
+        "ata1",
+        1,
+        "ramp"
+      ],
+      "path": {
+        "kind": "ramp",
+        "first": 2.7925418863361253,
+        "last": -2.963266390023833,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.1018936886931445,
+          "rx_hash": "c7ab026373308f449b24b1f82621b59d78c9daca700b76b41c65bcb6a6649beb"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.4008642692732983,
+          "rx_hash": "78c549222c5781fbf1daf31a52478af36e4762022a1ed8e9890e7dc3670bd241"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.1745064128325931,
+          "rx_hash": "6049171c0df8ec49e3584d2b1009f85ec3a28f57318cfb462374508e402d1a44"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.10029801485046101,
+          "rx_hash": "2e64cc5ed129c53ada387af48283864822bdfc1072cb44da9a3a5c8d9eba033f"
+        }
+      ],
+      "signal_power": 1.0375476289952064,
+      "unit_power": 0.9990491794036098,
+      "sha256": "027f41958ece5487b5fd1a4d6f57ea86f066eed736fc5c2d06c9060995cafc77"
+    },
+    {
+      "seed": 655059,
+      "scene": [
+        10,
+        "ata1",
+        1,
+        "step"
+      ],
+      "path": {
+        "kind": "step",
+        "first": 3.9765281663473697,
+        "last": -3.5672651913058884,
+        "events": [
+          63657
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.1568138439747127,
+          "rx_hash": "9d79d27fc5cbbbd7bd16146b945ba21345f48bf108dbf51aa494d6f0b527c408"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.4416759404212403,
+          "rx_hash": "e8028f856da3fa9afd63dcff2fde1d8a4b4d710e76ad698af007f7bdc19f2346"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.21211687630389825,
+          "rx_hash": "35aaa1ce17565bc939a548d1a387669c119d967a0a9773adf13714d90f68e0bd"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.1376048788867068,
+          "rx_hash": "d0a64269dc7024022fb6112cd2e73242547ef075401cb7e50c2669b75d7707ff"
+        }
+      ],
+      "signal_power": 1.1190497037103964,
+      "unit_power": 1.000753790579555,
+      "sha256": "374874ed3a32d2b759cdf03615cb246fd2be26bc06a1ccc3aff5b372011d2162"
+    },
+    {
+      "seed": 655060,
+      "scene": [
+        10,
+        "ata1",
+        1,
+        "repeat"
+      ],
+      "path": {
+        "kind": "repeat",
+        "first": -3.1413087391852033,
+        "last": 3.710751626393001,
+        "events": [
+          30477,
+          59736,
+          95714
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0207434912051567,
+          "rx_hash": "0184201ee722e8ededf64ccfbb38c6db2639f4f1d0bcf6e95b735a60b0b5f928"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.35361521217458325,
+          "rx_hash": "ccae40d8e8e1f2ea5642f283ef80807a81024e3f3f95a2364bd5b92be41f8a09"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.1457444981053379,
+          "rx_hash": "dcde6fd4e6b907f10ce4108332adc4c1c23995de98ff676aa4ebf7ee7839b94a"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.08174976200240908,
+          "rx_hash": "a8fd45cf04a6c7a923033aed9e7a23da3147cb5b0ba62b5389afad119f4ca611"
+        }
+      ],
+      "signal_power": 0.8475924975626588,
+      "unit_power": 0.9996899214335059,
+      "sha256": "1c9c639e784de26d965a9cd6b7185ec8df166241532a1716b4171d49aa9f6136"
+    },
+    {
+      "seed": 655061,
+      "scene": [
+        10,
+        "ata1",
+        2,
+        "fixed"
+      ],
+      "path": {
+        "kind": "fixed",
+        "first": -2.844385211388146,
+        "last": 3.5991255886979614,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0759030132238931,
+          "rx_hash": "50e443aa1dd163e0f4c13fefc071894388a6a790c3a12957d282a3b05afc8063"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.3802404578050004,
+          "rx_hash": "4d6e2a322f3d11a7ad86cc39d1f934d2640f75f02da541348b32c50bc40fb736"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.16101594255003762,
+          "rx_hash": "32b35db0f861f5db5a3aa556c41b40fb66da6860e33f9fc7681138deac5b6655"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.09212029927579672,
+          "rx_hash": "bc04bf82eab8070eba5b2ff72724db9a0313af707b81ccd8830ee999069ebe6a"
+        }
+      ],
+      "signal_power": 0.9263060648501573,
+      "unit_power": 1.004525616425549,
+      "sha256": "9e33789636a0055d37f88c737dfc34408c9c2c4eb9d5e6d5f9a087a5049daf9d"
+    },
+    {
+      "seed": 655062,
+      "scene": [
+        10,
+        "ata1",
+        2,
+        "ramp"
+      ],
+      "path": {
+        "kind": "ramp",
+        "first": -3.7230790693438816,
+        "last": 3.8551594116847365,
+        "events": []
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.1380496862998752,
+          "rx_hash": "9f75a8e83370550aad99de5572e15e83b0a40b4ebc679c13ce41bf55a4eb748b"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.43690689310536795,
+          "rx_hash": "15f5b708ab406a53b6ec5f069378d9d9891f2d5250aee35d18ca6883da057e1c"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.2124968730447194,
+          "rx_hash": "6eac7923e4d63df734ac97d9ea05acf9fc3792890e4e9af887c58e960d3b9761"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.14001994492574593,
+          "rx_hash": "b884a83c4e383a36fc7c9d0ae56e88919e5339772297f75e0363524f99e50d92"
+        }
+      ],
+      "signal_power": 1.4269007908645017,
+      "unit_power": 0.9994519464728425,
+      "sha256": "0c21e78ece59ee617e3546011fcf99ccd5f81bb7c55ed8817d88d825ba413386"
+    },
+    {
+      "seed": 655063,
+      "scene": [
+        10,
+        "ata1",
+        2,
+        "step"
+      ],
+      "path": {
+        "kind": "step",
+        "first": 4.1826853462443125,
+        "last": -2.8507822464259847,
+        "events": [
+          59196
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.1183033440516679,
+          "rx_hash": "32b81bcae526150b6dc53bbb6cf892eaf387c20fdcaa7bb79767470f91c4a73a"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.41272205715503774,
+          "rx_hash": "fb9c18ccfc20e3b619cada8cf44432e1659c5f1e5bb17286c3116b3cac6ace5f"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.1915225525795648,
+          "rx_hash": "78090c2cfcddefa705bbc04687b699a2ba10b5857a9c8096afedf44dadf9d784"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.12265557232891593,
+          "rx_hash": "e7e1fb29e9b8112da9af71af4221c2280d9eb84e5f23901c62fb2894264fcc7b"
+        }
+      ],
+      "signal_power": 0.9319541315673254,
+      "unit_power": 1.001388395852916,
+      "sha256": "95b73d79f45f52fa6d35d5d1b00932ccdf1974df8af06363b506099fcef5cb11"
+    },
+    {
+      "seed": 655064,
+      "scene": [
+        10,
+        "ata1",
+        2,
+        "repeat"
+      ],
+      "path": {
+        "kind": "repeat",
+        "first": 3.9380710563169448,
+        "last": -3.4961691945398856,
+        "events": [
+          29095,
+          67136,
+          96067
+        ]
+      },
+      "calibration": [
+        {
+          "snr": 0,
+          "estimate": 1.0430773342461839,
+          "rx_hash": "2ee678d51010e994e31fca95d40988943c65a05b6491c016723b5d2f4e5a4048"
+        },
+        {
+          "snr": 5,
+          "estimate": 0.39065647529271497,
+          "rx_hash": "78312624f0ee927335e52e415e09f6ef599b8c21b9b92b6ea42ec59b9589fcc5"
+        },
+        {
+          "snr": 10,
+          "estimate": 0.1802080727564579,
+          "rx_hash": "d253ec2a0abc923d02861118ec2fe813dd45a27f6feb4cf72621d5df44ab3df7"
+        },
+        {
+          "snr": 15,
+          "estimate": 0.11133326900986043,
+          "rx_hash": "b3dc1e7e332a6f39d26fe23bd120b3e0bf357b14def703d06fcd12019f853deb"
+        }
+      ],
+      "signal_power": 0.9105821755368282,
+      "unit_power": 1.0010532681576683,
+      "sha256": "0ced8c10d00807cdcde581ffce17501b1b76b06fae33fdf65b7d247d398a781e"
+    }
+  ]
+}
