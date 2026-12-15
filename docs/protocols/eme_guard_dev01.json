@@ -1,0 +1,18 @@
+{
+  "experiment": "eme_guard_dev01",
+  "purpose": "development",
+  "rates": [10, 20, 40, 50],
+  "sessions": ["11_32_25", "11_32_40", "11_32_56"],
+  "arms": {
+    "online": {},
+    "half": {"strength": 0.5},
+    "guard": {"guard": true, "strength": 1.0},
+    "guard_half": {"guard": true, "strength": 0.5},
+    "fixed_rho": {"guard": true, "strength": 1.0, "grid": [0.95]},
+    "binary": {"guard": true, "strength": 1.0, "grid": [0.0, 1.0]},
+    "product": {"strength": 0.5, "prior": "product"},
+    "fitted": {"strength": 0.5, "prior": "single_gauss"},
+    "exp": {"strength": 0.5, "prior": "hand"}
+  },
+  "scope": "在原有六条开发录音上用首簇 56 个已知符号的预测似然估计上一帧边界信息的可靠度。候选相关功率系数取 0、0.5、0.8、0.95、0.99、1 并等权初始化。与固定传递一半信息、全强度固定相关及二选一方法比较。同时在相同半强度下比较各先验。"
+}
