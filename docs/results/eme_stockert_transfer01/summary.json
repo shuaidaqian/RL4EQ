@@ -1,0 +1,942 @@
+{
+  "status": "completed",
+  "purpose": "heldout_record_replay",
+  "sessions": [
+    {
+      "session": "11_30_02",
+      "row_count": 13131,
+      "results": [
+        {
+          "arm": "online",
+          "frames": 1459,
+          "errors": 121410,
+          "bits": 1120512,
+          "ber": 0.10835225325565456,
+          "first_frame": 36,
+          "saved": 0,
+          "wins": 0,
+          "losses": 0,
+          "arm_only": 0,
+          "online_only": 0,
+          "worst_start": 265,
+          "worst_ber": 0.154140625,
+          "max_residual": 9.999658792018015e-06,
+          "windows": [
+            {
+              "start_frame": 0,
+              "frames": 245,
+              "errors": 19437,
+              "ber": 0.10330038265306123
+            },
+            {
+              "start_frame": 245,
+              "frames": 244,
+              "errors": 21325,
+              "ber": 0.11379888148907104
+            },
+            {
+              "start_frame": 489,
+              "frames": 244,
+              "errors": 17917,
+              "ber": 0.09561240607923498
+            },
+            {
+              "start_frame": 733,
+              "frames": 244,
+              "errors": 19358,
+              "ber": 0.103302168715847
+            },
+            {
+              "start_frame": 977,
+              "frames": 244,
+              "errors": 24380,
+              "ber": 0.13010160519125682
+            },
+            {
+              "start_frame": 1221,
+              "frames": 238,
+              "errors": 18993,
+              "ber": 0.10390953256302521
+            }
+          ]
+        },
+        {
+          "arm": "base",
+          "frames": 1459,
+          "errors": 180709,
+          "bits": 1120512,
+          "ber": 0.16127359635595157,
+          "first_frame": 48,
+          "saved": 59299,
+          "wins": 1459,
+          "losses": 0,
+          "arm_only": 87597,
+          "online_only": 28298,
+          "worst_start": 1024,
+          "worst_ber": 0.20942708333333335,
+          "max_residual": 9.999658792018015e-06,
+          "windows": [
+            {
+              "start_frame": 0,
+              "frames": 245,
+              "errors": 28302,
+              "ber": 0.15041454081632652
+            },
+            {
+              "start_frame": 245,
+              "frames": 244,
+              "errors": 31336,
+              "ber": 0.16722165300546446
+            },
+            {
+              "start_frame": 489,
+              "frames": 244,
+              "errors": 27507,
+              "ber": 0.14678855020491802
+            },
+            {
+              "start_frame": 733,
+              "frames": 244,
+              "errors": 29301,
+              "ber": 0.15636206454918034
+            },
+            {
+              "start_frame": 977,
+              "frames": 244,
+              "errors": 35115,
+              "ber": 0.18738793545081966
+            },
+            {
+              "start_frame": 1221,
+              "frames": 238,
+              "errors": 29148,
+              "ber": 0.15946691176470587
+            }
+          ]
+        },
+        {
+          "arm": "local",
+          "frames": 1459,
+          "errors": 124638,
+          "bits": 1120512,
+          "ber": 0.11123307916381082,
+          "first_frame": 36,
+          "saved": 3228,
+          "wins": 904,
+          "losses": 433,
+          "arm_only": 17028,
+          "online_only": 13800,
+          "worst_start": 267,
+          "worst_ber": 0.15966145833333334,
+          "max_residual": 9.999993488196094e-06,
+          "windows": [
+            {
+              "start_frame": 0,
+              "frames": 245,
+              "errors": 19970,
+              "ber": 0.10613307823129252
+            },
+            {
+              "start_frame": 245,
+              "frames": 244,
+              "errors": 21963,
+              "ber": 0.11720350922131147
+            },
+            {
+              "start_frame": 489,
+              "frames": 244,
+              "errors": 18444,
+              "ber": 0.09842469262295082
+            },
+            {
+              "start_frame": 733,
+              "frames": 244,
+              "errors": 19776,
+              "ber": 0.10553278688524591
+            },
+            {
+              "start_frame": 977,
+              "frames": 244,
+              "errors": 24905,
+              "ber": 0.13290321892076504
+            },
+            {
+              "start_frame": 1221,
+              "frames": 238,
+              "errors": 19580,
+              "ber": 0.10712097338935574
+            }
+          ]
+        },
+        {
+          "arm": "frequency",
+          "frames": 1459,
+          "errors": 124373,
+          "bits": 1120512,
+          "ber": 0.11099658013479552,
+          "first_frame": 36,
+          "saved": 2963,
+          "wins": 888,
+          "losses": 429,
+          "arm_only": 14011,
+          "online_only": 11048,
+          "worst_start": 1024,
+          "worst_ber": 0.15669270833333335,
+          "max_residual": 9.999960049703829e-06,
+          "windows": [
+            {
+              "start_frame": 0,
+              "frames": 245,
+              "errors": 19888,
+              "ber": 0.10569727891156462
+            },
+            {
+              "start_frame": 245,
+              "frames": 244,
+              "errors": 21785,
+              "ber": 0.1162536287568306
+            },
+            {
+              "start_frame": 489,
+              "frames": 244,
+              "errors": 18388,
+              "ber": 0.09812585382513661
+            },
+            {
+              "start_frame": 733,
+              "frames": 244,
+              "errors": 19786,
+              "ber": 0.10558615095628415
+            },
+            {
+              "start_frame": 977,
+              "frames": 244,
+              "errors": 24979,
+              "ber": 0.1332981130464481
+            },
+            {
+              "start_frame": 1221,
+              "frames": 238,
+              "errors": 19547,
+              "ber": 0.10694043242296919
+            }
+          ]
+        },
+        {
+          "arm": "tail",
+          "frames": 1459,
+          "errors": 121764,
+          "bits": 1120512,
+          "ber": 0.10866818026045237,
+          "first_frame": 36,
+          "saved": 354,
+          "wins": 603,
+          "losses": 583,
+          "arm_only": 7835,
+          "online_only": 7481,
+          "worst_start": 265,
+          "worst_ber": 0.15671875,
+          "max_residual": 9.999916444608329e-06,
+          "windows": [
+            {
+              "start_frame": 0,
+              "frames": 245,
+              "errors": 19548,
+              "ber": 0.10389030612244898
+            },
+            {
+              "start_frame": 245,
+              "frames": 244,
+              "errors": 21536,
+              "ber": 0.11492486338797814
+            },
+            {
+              "start_frame": 489,
+              "frames": 244,
+              "errors": 17932,
+              "ber": 0.09569245218579235
+            },
+            {
+              "start_frame": 733,
+              "frames": 244,
+              "errors": 19294,
+              "ber": 0.10296063866120218
+            },
+            {
+              "start_frame": 977,
+              "frames": 244,
+              "errors": 24447,
+              "ber": 0.1304591444672131
+            },
+            {
+              "start_frame": 1221,
+              "frames": 238,
+              "errors": 19007,
+              "ber": 0.10398612570028011
+            }
+          ]
+        },
+        {
+          "arm": "hard",
+          "frames": 1459,
+          "errors": 147749,
+          "bits": 1120512,
+          "ber": 0.13185847184144392,
+          "first_frame": 43,
+          "saved": 26339,
+          "wins": 1420,
+          "losses": 32,
+          "arm_only": 50107,
+          "online_only": 23768,
+          "worst_start": 1023,
+          "worst_ber": 0.17955729166666667,
+          "max_residual": 9.99997472803431e-06,
+          "windows": [
+            {
+              "start_frame": 0,
+              "frames": 245,
+              "errors": 23243,
+              "ber": 0.12352784863945578
+            },
+            {
+              "start_frame": 245,
+              "frames": 244,
+              "errors": 25522,
+              "ber": 0.13619578210382513
+            },
+            {
+              "start_frame": 489,
+              "frames": 244,
+              "errors": 22110,
+              "ber": 0.11798796106557376
+            },
+            {
+              "start_frame": 733,
+              "frames": 244,
+              "errors": 23861,
+              "ber": 0.12733200990437157
+            },
+            {
+              "start_frame": 977,
+              "frames": 244,
+              "errors": 29271,
+              "ber": 0.15620197233606556
+            },
+            {
+              "start_frame": 1221,
+              "frames": 238,
+              "errors": 23742,
+              "ber": 0.12989101890756302
+            }
+          ]
+        },
+        {
+          "arm": "fitted",
+          "frames": 1459,
+          "errors": 120532,
+          "bits": 1120512,
+          "ber": 0.1075686828878227,
+          "first_frame": 37,
+          "saved": -878,
+          "wins": 652,
+          "losses": 732,
+          "arm_only": 19302,
+          "online_only": 20180,
+          "worst_start": 267,
+          "worst_ber": 0.15091145833333333,
+          "max_residual": 9.99848657291737e-06,
+          "windows": [
+            {
+              "start_frame": 0,
+              "frames": 245,
+              "errors": 19304,
+              "ber": 0.10259353741496598
+            },
+            {
+              "start_frame": 245,
+              "frames": 244,
+              "errors": 21292,
+              "ber": 0.11362278005464481
+            },
+            {
+              "start_frame": 489,
+              "frames": 244,
+              "errors": 17841,
+              "ber": 0.09520683913934426
+            },
+            {
+              "start_frame": 733,
+              "frames": 244,
+              "errors": 19272,
+              "ber": 0.10284323770491803
+            },
+            {
+              "start_frame": 977,
+              "frames": 244,
+              "errors": 23949,
+              "ber": 0.12780161372950818
+            },
+            {
+              "start_frame": 1221,
+              "frames": 238,
+              "errors": 18874,
+              "ber": 0.10325849089635854
+            }
+          ]
+        },
+        {
+          "arm": "product",
+          "frames": 1459,
+          "errors": 121436,
+          "bits": 1120512,
+          "ber": 0.10837545693397305,
+          "first_frame": 35,
+          "saved": 26,
+          "wins": 581,
+          "losses": 578,
+          "arm_only": 3789,
+          "online_only": 3763,
+          "worst_start": 265,
+          "worst_ber": 0.15427083333333333,
+          "max_residual": 9.996332705853992e-06,
+          "windows": [
+            {
+              "start_frame": 0,
+              "frames": 245,
+              "errors": 19462,
+              "ber": 0.10343324829931973
+            },
+            {
+              "start_frame": 245,
+              "frames": 244,
+              "errors": 21376,
+              "ber": 0.11407103825136612
+            },
+            {
+              "start_frame": 489,
+              "frames": 244,
+              "errors": 17897,
+              "ber": 0.09550567793715847
+            },
+            {
+              "start_frame": 733,
+              "frames": 244,
+              "errors": 19321,
+              "ber": 0.10310472165300545
+            },
+            {
+              "start_frame": 977,
+              "frames": 244,
+              "errors": 24396,
+              "ber": 0.13018698770491802
+            },
+            {
+              "start_frame": 1221,
+              "frames": 238,
+              "errors": 18984,
+              "ber": 0.10386029411764706
+            }
+          ]
+        },
+        {
+          "arm": "exp",
+          "frames": 1459,
+          "errors": 120220,
+          "bits": 1120512,
+          "ber": 0.10729023874800091,
+          "first_frame": 34,
+          "saved": -1190,
+          "wins": 630,
+          "losses": 740,
+          "arm_only": 19103,
+          "online_only": 20293,
+          "worst_start": 267,
+          "worst_ber": 0.15117187499999998,
+          "max_residual": 9.999633581205924e-06,
+          "windows": [
+            {
+              "start_frame": 0,
+              "frames": 245,
+              "errors": 19272,
+              "ber": 0.1024234693877551
+            },
+            {
+              "start_frame": 245,
+              "frames": 244,
+              "errors": 21251,
+              "ber": 0.11340398736338797
+            },
+            {
+              "start_frame": 489,
+              "frames": 244,
+              "errors": 17798,
+              "ber": 0.09497737363387977
+            },
+            {
+              "start_frame": 733,
+              "frames": 244,
+              "errors": 19251,
+              "ber": 0.10273117315573771
+            },
+            {
+              "start_frame": 977,
+              "frames": 244,
+              "errors": 23808,
+              "ber": 0.12704918032786885
+            },
+            {
+              "start_frame": 1221,
+              "frames": 238,
+              "errors": 18840,
+              "ber": 0.10307247899159665
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "session": "11_33_09",
+      "row_count": 918,
+      "results": [
+        {
+          "arm": "online",
+          "frames": 102,
+          "errors": 6566,
+          "bits": 78336,
+          "ber": 0.08381842320261437,
+          "first_frame": 105,
+          "saved": 0,
+          "wins": 0,
+          "losses": 0,
+          "arm_only": 0,
+          "online_only": 0,
+          "worst_start": 0,
+          "worst_ber": 0.10195312499999999,
+          "max_residual": 9.997978158959957e-06,
+          "windows": [
+            {
+              "start_frame": 0,
+              "frames": 102,
+              "errors": 6566,
+              "ber": 0.08381842320261439
+            }
+          ]
+        },
+        {
+          "arm": "base",
+          "frames": 102,
+          "errors": 10887,
+          "bits": 78336,
+          "ber": 0.1389782475490196,
+          "first_frame": 145,
+          "saved": 4321,
+          "wins": 102,
+          "losses": 0,
+          "arm_only": 5678,
+          "online_only": 1357,
+          "worst_start": 0,
+          "worst_ber": 0.15916666666666665,
+          "max_residual": 9.87267345822222e-06,
+          "windows": [
+            {
+              "start_frame": 0,
+              "frames": 102,
+              "errors": 10887,
+              "ber": 0.1389782475490196
+            }
+          ]
+        },
+        {
+          "arm": "local",
+          "frames": 102,
+          "errors": 6780,
+          "bits": 78336,
+          "ber": 0.08655024509803921,
+          "first_frame": 105,
+          "saved": 214,
+          "wins": 66,
+          "losses": 26,
+          "arm_only": 882,
+          "online_only": 668,
+          "worst_start": 0,
+          "worst_ber": 0.10580729166666668,
+          "max_residual": 9.98569743048252e-06,
+          "windows": [
+            {
+              "start_frame": 0,
+              "frames": 102,
+              "errors": 6780,
+              "ber": 0.08655024509803921
+            }
+          ]
+        },
+        {
+          "arm": "frequency",
+          "frames": 102,
+          "errors": 6684,
+          "bits": 78336,
+          "ber": 0.08532475490196079,
+          "first_frame": 105,
+          "saved": 118,
+          "wins": 53,
+          "losses": 33,
+          "arm_only": 704,
+          "online_only": 586,
+          "worst_start": 0,
+          "worst_ber": 0.10385416666666668,
+          "max_residual": 9.989542023947925e-06,
+          "windows": [
+            {
+              "start_frame": 0,
+              "frames": 102,
+              "errors": 6684,
+              "ber": 0.08532475490196079
+            }
+          ]
+        },
+        {
+          "arm": "tail",
+          "frames": 102,
+          "errors": 6629,
+          "bits": 78336,
+          "ber": 0.08462265114379085,
+          "first_frame": 105,
+          "saved": 63,
+          "wins": 38,
+          "losses": 26,
+          "arm_only": 319,
+          "online_only": 256,
+          "worst_start": 0,
+          "worst_ber": 0.10315104166666667,
+          "max_residual": 9.995081051176645e-06,
+          "windows": [
+            {
+              "start_frame": 0,
+              "frames": 102,
+              "errors": 6629,
+              "ber": 0.08462265114379085
+            }
+          ]
+        },
+        {
+          "arm": "hard",
+          "frames": 102,
+          "errors": 8091,
+          "bits": 78336,
+          "ber": 0.1032858455882353,
+          "first_frame": 117,
+          "saved": 1525,
+          "wins": 98,
+          "losses": 4,
+          "arm_only": 2534,
+          "online_only": 1009,
+          "worst_start": 0,
+          "worst_ber": 0.1203125,
+          "max_residual": 9.99216457307852e-06,
+          "windows": [
+            {
+              "start_frame": 0,
+              "frames": 102,
+              "errors": 8091,
+              "ber": 0.1032858455882353
+            }
+          ]
+        },
+        {
+          "arm": "fitted",
+          "frames": 102,
+          "errors": 6427,
+          "bits": 78336,
+          "ber": 0.08204401552287582,
+          "first_frame": 105,
+          "saved": -139,
+          "wins": 32,
+          "losses": 59,
+          "arm_only": 940,
+          "online_only": 1079,
+          "worst_start": 0,
+          "worst_ber": 0.10036458333333333,
+          "max_residual": 9.98419060205908e-06,
+          "windows": [
+            {
+              "start_frame": 0,
+              "frames": 102,
+              "errors": 6427,
+              "ber": 0.08204401552287581
+            }
+          ]
+        },
+        {
+          "arm": "product",
+          "frames": 102,
+          "errors": 6578,
+          "bits": 78336,
+          "ber": 0.08397160947712418,
+          "first_frame": 105,
+          "saved": 12,
+          "wins": 42,
+          "losses": 34,
+          "arm_only": 169,
+          "online_only": 157,
+          "worst_start": 0,
+          "worst_ber": 0.10208333333333335,
+          "max_residual": 9.983204083067385e-06,
+          "windows": [
+            {
+              "start_frame": 0,
+              "frames": 102,
+              "errors": 6578,
+              "ber": 0.08397160947712418
+            }
+          ]
+        },
+        {
+          "arm": "exp",
+          "frames": 102,
+          "errors": 6413,
+          "bits": 78336,
+          "ber": 0.08186529820261437,
+          "first_frame": 106,
+          "saved": -153,
+          "wins": 34,
+          "losses": 59,
+          "arm_only": 933,
+          "online_only": 1086,
+          "worst_start": 0,
+          "worst_ber": 0.10013020833333335,
+          "max_residual": 9.995337049414007e-06,
+          "windows": [
+            {
+              "start_frame": 0,
+              "frames": 102,
+              "errors": 6413,
+              "ber": 0.08186529820261439
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "session": "11_33_25",
+      "row_count": 918,
+      "results": [
+        {
+          "arm": "online",
+          "frames": 102,
+          "errors": 6929,
+          "bits": 78336,
+          "ber": 0.08845230800653595,
+          "first_frame": 56,
+          "saved": 0,
+          "wins": 0,
+          "losses": 0,
+          "arm_only": 0,
+          "online_only": 0,
+          "worst_start": 15,
+          "worst_ber": 0.11768229166666666,
+          "max_residual": 9.995161607037377e-06,
+          "windows": [
+            {
+              "start_frame": 0,
+              "frames": 102,
+              "errors": 6929,
+              "ber": 0.08845230800653596
+            }
+          ]
+        },
+        {
+          "arm": "base",
+          "frames": 102,
+          "errors": 11648,
+          "bits": 78336,
+          "ber": 0.14869281045751634,
+          "first_frame": 107,
+          "saved": 4719,
+          "wins": 102,
+          "losses": 0,
+          "arm_only": 6212,
+          "online_only": 1493,
+          "worst_start": 14,
+          "worst_ber": 0.18234375,
+          "max_residual": 9.953732113592033e-06,
+          "windows": [
+            {
+              "start_frame": 0,
+              "frames": 102,
+              "errors": 11648,
+              "ber": 0.14869281045751634
+            }
+          ]
+        },
+        {
+          "arm": "local",
+          "frames": 102,
+          "errors": 7260,
+          "bits": 78336,
+          "ber": 0.09267769607843138,
+          "first_frame": 56,
+          "saved": 331,
+          "wins": 64,
+          "losses": 23,
+          "arm_only": 1061,
+          "online_only": 730,
+          "worst_start": 15,
+          "worst_ber": 0.122578125,
+          "max_residual": 9.99235740444731e-06,
+          "windows": [
+            {
+              "start_frame": 0,
+              "frames": 102,
+              "errors": 7260,
+              "ber": 0.09267769607843136
+            }
+          ]
+        },
+        {
+          "arm": "frequency",
+          "frames": 102,
+          "errors": 7232,
+          "bits": 78336,
+          "ber": 0.0923202614379085,
+          "first_frame": 56,
+          "saved": 303,
+          "wins": 63,
+          "losses": 26,
+          "arm_only": 943,
+          "online_only": 640,
+          "worst_start": 15,
+          "worst_ber": 0.12182291666666667,
+          "max_residual": 9.995927958617714e-06,
+          "windows": [
+            {
+              "start_frame": 0,
+              "frames": 102,
+              "errors": 7232,
+              "ber": 0.0923202614379085
+            }
+          ]
+        },
+        {
+          "arm": "tail",
+          "frames": 102,
+          "errors": 6956,
+          "bits": 78336,
+          "ber": 0.08879697712418301,
+          "first_frame": 56,
+          "saved": 27,
+          "wins": 34,
+          "losses": 28,
+          "arm_only": 288,
+          "online_only": 261,
+          "worst_start": 15,
+          "worst_ber": 0.11796875,
+          "max_residual": 9.996031523077524e-06,
+          "windows": [
+            {
+              "start_frame": 0,
+              "frames": 102,
+              "errors": 6956,
+              "ber": 0.08879697712418301
+            }
+          ]
+        },
+        {
+          "arm": "hard",
+          "frames": 102,
+          "errors": 8889,
+          "bits": 78336,
+          "ber": 0.11347273284313726,
+          "first_frame": 76,
+          "saved": 1960,
+          "wins": 101,
+          "losses": 1,
+          "arm_only": 3122,
+          "online_only": 1162,
+          "worst_start": 15,
+          "worst_ber": 0.14528645833333334,
+          "max_residual": 9.980920938832048e-06,
+          "windows": [
+            {
+              "start_frame": 0,
+              "frames": 102,
+              "errors": 8889,
+              "ber": 0.11347273284313725
+            }
+          ]
+        },
+        {
+          "arm": "fitted",
+          "frames": 102,
+          "errors": 6780,
+          "bits": 78336,
+          "ber": 0.08655024509803921,
+          "first_frame": 63,
+          "saved": -149,
+          "wins": 34,
+          "losses": 62,
+          "arm_only": 1074,
+          "online_only": 1223,
+          "worst_start": 15,
+          "worst_ber": 0.11393229166666667,
+          "max_residual": 9.989200112578279e-06,
+          "windows": [
+            {
+              "start_frame": 0,
+              "frames": 102,
+              "errors": 6780,
+              "ber": 0.08655024509803921
+            }
+          ]
+        },
+        {
+          "arm": "product",
+          "frames": 102,
+          "errors": 6930,
+          "bits": 78336,
+          "ber": 0.08846507352941177,
+          "first_frame": 55,
+          "saved": 1,
+          "wins": 37,
+          "losses": 44,
+          "arm_only": 196,
+          "online_only": 195,
+          "worst_start": 15,
+          "worst_ber": 0.11739583333333332,
+          "max_residual": 9.977667434695998e-06,
+          "windows": [
+            {
+              "start_frame": 0,
+              "frames": 102,
+              "errors": 6930,
+              "ber": 0.08846507352941176
+            }
+          ]
+        },
+        {
+          "arm": "exp",
+          "frames": 102,
+          "errors": 6764,
+          "bits": 78336,
+          "ber": 0.08634599673202614,
+          "first_frame": 65,
+          "saved": -165,
+          "wins": 36,
+          "losses": 60,
+          "arm_only": 1060,
+          "online_only": 1225,
+          "worst_start": 15,
+          "worst_ber": 0.11367187499999999,
+          "max_residual": 9.997909592251987e-06,
+          "windows": [
+            {
+              "start_frame": 0,
+              "frames": 102,
+              "errors": 6764,
+              "ber": 0.08634599673202614
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

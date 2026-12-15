@@ -1,0 +1,64 @@
+{
+  "commit": "e51497a3e1d8f238a58d3dabade747d7e0729086",
+  "lock": "a15268fa98cd0479db663ee46fa4c92c6db48d34dbc0201ccbb7d7edaa163f1a",
+  "protocol": {
+    "experiment": "eme_stockert_transfer01",
+    "purpose": "heldout_record_replay",
+    "sessions": [
+      "11_30_02",
+      "11_33_09",
+      "11_33_25"
+    ],
+    "expected_frames": [
+      1459,
+      102,
+      102
+    ],
+    "rates": [
+      50
+    ],
+    "known_header": 5120,
+    "training_source": "obs2",
+    "arms": {
+      "online": {},
+      "base": {
+        "steps": 0,
+        "tail": false
+      },
+      "local": {
+        "hazard": 1.0,
+        "tail": false
+      },
+      "frequency": {
+        "tail": false
+      },
+      "tail": {
+        "hazard": 1.0
+      },
+      "hard": {
+        "method": "hard"
+      },
+      "fitted": {
+        "prior": "single_gauss"
+      },
+      "product": {
+        "prior": "product"
+      },
+      "exp": {
+        "prior": "hand"
+      }
+    },
+    "default": {
+      "prior": "joint",
+      "steps": 3,
+      "hazard": 0.02,
+      "tail": true,
+      "rank": 4,
+      "method": "soft"
+    },
+    "primary": "30秒长记录，以整段在线联合候选与相同四簇、相同重置概率的原导频方法 base 的数据位 BER 配对差为主要开发后迁移量。每帧按时间顺序只处理一次。",
+    "secondary": "在线联合候选与 local 的配对差反映总历史增量。与 frequency、tail 分别量化尾部和慢变量的附加价值。保留手工、单指数拟合高斯及边缘乘积先验和等轮硬判决。按两次短记录分别报告，不能用事后跨臂选择替换候选。",
+    "stability": "长记录按从数据开始的连续 5 秒分窗，末窗按实长。报告首帧、整段、分窗 BER、各臂误码不一致位、求解残差、误码最高的连续 50 帧窗口。观察窗口不当作独立会话。",
+    "limitations": "同一测量日，仅记录级保留，短发射参考重复。没有真值频偏。固定同步窗、删去训练中的同日样本，静默和头部用于预处理。选取第一组完整发射参考长度内的接收样本，未用文件尾额外样本评分。"
+  }
+}
