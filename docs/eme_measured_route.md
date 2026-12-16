@@ -1,5 +1,7 @@
 # 实测约束下的宽带 EME 离线学习与在线持续均衡
 
+[暂停交接](eme_pause_20261216.md) · [双站统计约束评测](results/eme_sep16_confirm01/README.md) · [单进程计时](results/eme_latency_dev01/README.md)
+
 2026-12-14，分支 eme-measured-continual-eq，从 7cb27c0 分出。研究点一沿用[已发表的月面反射模型](https://jeit.ac.cn/cn/article/doi/10.11999/JEIT251028?viewType=HTML)，本分支只处理接收端。旧实验、判据与确认结论保持原义。
 
 ## 当前入口
