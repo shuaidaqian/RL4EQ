@@ -1,0 +1,14 @@
+{
+  "experiment": "eme_native_dev01",
+  "purpose": "development",
+  "rates": [10,20,40,50],
+  "sessions": ["11_32_25","11_32_40","11_32_56"],
+  "strength": {"10": 0.125, "20": 0.125, "40": 0.125, "50": 0.5},
+  "arms": {"reference": null, "exact": 0.00001, "medium": 0.001, "loose": 0.01},
+  "orders": [
+    ["reference","exact","medium","loose"],
+    ["loose","medium","exact"],
+    ["medium","exact","loose"]
+  ],
+  "scope": "原六段开发回放。固定每档权重和时间基。先比较同容差 1e-5 下加速版与 Python 逐帧软输出和符号判决，另报告放宽两档容差的代价。单进程，BLAS 和 FFT 单线程，计入首帧，仅计整个 step。独立发射从零积压开始，按每帧耗时减去帧长并在零截断计算排队。每次重放按同一顺序输入波形，重复只衡量时延波动。"
+}
