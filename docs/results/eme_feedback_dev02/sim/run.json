@@ -1,0 +1,245 @@
+{
+  "commit": "760cfe3652d07aa0750f87865d778f8ba7bf4791",
+  "plan": {
+    "experiment": "eme_feedback_dev02",
+    "purpose": "development",
+    "seeds": [
+      658001,
+      658002,
+      658003,
+      658004,
+      658005,
+      658006,
+      658007,
+      658008,
+      658009,
+      658010,
+      658011,
+      658012,
+      658013,
+      658014,
+      658015,
+      658016,
+      658017,
+      658018,
+      658019,
+      658020,
+      658021,
+      658022,
+      658023,
+      658024,
+      658025,
+      658026,
+      658027,
+      658028,
+      658029,
+      658030,
+      658031,
+      658032,
+      658033,
+      658034,
+      658035,
+      658036,
+      658037,
+      658038,
+      658039,
+      658040,
+      658041,
+      658042,
+      658043,
+      658044,
+      658045,
+      658046,
+      658047,
+      658048,
+      658049,
+      658050,
+      658051,
+      658052,
+      658053,
+      658054,
+      658055,
+      658056,
+      658057,
+      658058,
+      658059,
+      658060,
+      658061,
+      658062,
+      658063,
+      658064
+    ],
+    "rates": [
+      10,
+      50
+    ],
+    "repetitions": [
+      1,
+      1
+    ],
+    "stations": [
+      "stockert",
+      "stockert",
+      "ata0",
+      "ata1"
+    ],
+    "q": [
+      1,
+      2
+    ],
+    "motions": [
+      "fixed",
+      "ramp",
+      "step",
+      "repeat"
+    ],
+    "snrs": [
+      0,
+      5,
+      10,
+      15
+    ],
+    "real": {
+      "rates": [
+        10,
+        20,
+        40,
+        50
+      ],
+      "sessions": [
+        "11_32_25",
+        "11_32_40",
+        "11_32_56"
+      ]
+    },
+    "arms": {
+      "online": {
+        "strength": 0
+      },
+      "local": {
+        "strength": 0,
+        "tail": false,
+        "hazard": 1
+      },
+      "light": {
+        "strength": 0.125
+      },
+      "half": {
+        "strength": 0.5
+      },
+      "full": {
+        "strength": 1
+      },
+      "predict4": {
+        "effective": 4
+      },
+      "predict32": {
+        "effective": 32
+      },
+      "predict224": {
+        "effective": 224
+      },
+      "product": {
+        "strength": 0.5,
+        "prior": "product"
+      },
+      "fitted": {
+        "strength": 0.5,
+        "prior": "single_gauss"
+      },
+      "exp": {
+        "strength": 0.5,
+        "prior": "hand"
+      }
+    },
+    "scope": "开发评估。原六段开发录音与新生成的 64 个统计约束随机场分开。生成器、观测日、分组和 13.1072 秒时长沿用双站统计实验，模拟信号不作实测业务解码结论。每次独立发射重置。所有候选均用整帧导频初始化、三轮软迭代、0.9765625 Hz 间距及 10 k 四维、其余二维时间基。只比较同一波形同一评分位的配对结果。",
+    "policy": "每帧已知 224 位置在时变先验下的条件预测对数分数，用于下一帧边界强度。四个候选权重 0、1/8、1/2、1 共用一个实际递推和慢变量。平均负对数预测密度分别乘以 4、32、224，遗忘时间常数 0.8 秒。首帧无边界，第二帧起始权重为四个候选的算术平均。当前频率和 q 由同帧导频估计，存在条件拟合，不能把分数当成独立预测检验。",
+    "report": "按速率、信噪比、分段列出错位、在线历史增量、起始和末端、变化后早段、端点权重及数值残差。不得按开发结果改称独立确认。",
+    "correction": "dev01 先写含预选种子的运行说明，登记器在仿真前拒绝，未生成任何随机场。旧清单作废。改为先登记新清单再写运行说明，实测运行说明不再列出模拟种子。仿真沿用原先的信道、候选和比较，实测沿用 dev01 的回放。"
+  },
+  "inputs": {
+    "data/eme/camras/fast.npz": "0d1dbb8ff2e711f9270cbf7acd3af74669a2977f93a69408ceb2c8a5102355e7",
+    "data/eme/camras/maps.npz": "f527f8d31ae2ae8775c43471d0b27cfc133f183b121260f9d561b6f687a2f1e4",
+    "data/eme/camras/september50.npz": "1a26b7538bb16b6cade9efdaa3554953c3a9e2978df2cb90c8bf0ad5f80ed1fd",
+    "data/eme/camras/sources.json": "12ca5a7e200528d7508236f9a30b1849dd7e17fadd6ced39f1e74b61d77c79bc",
+    "data/eme/camras/stockert.json": "3726023459e17c9cc292b2c7f417a3f87874a49be86d925ae27dd33446fa0883",
+    "data/eme/sep16/profiles.npz": "ce9bb09ae6c927adee7ec113400474fca3610fa515071c5b20e6618583f5f004",
+    "data/eme/sep16/sources.json": "8c97aa300e958b466db8daba5f3d4e860a0dc17e343b86b7472e092581dc96f8",
+    "data/eme/sep16/summary.json": "68201c69d6c3d69b53537aa07a3fea6a9f327be38c1cde9e883b4e11fc83cad9",
+    "docs/protocols/eme_fair_dev01.json": "7a7a11d0ba2100b0e8ff9ba261c7607b606462c2c313d07c4bfa1ee7195594bd",
+    "docs/protocols/eme_feedback_dev02.json": "53dcf688bab8b3f2d07a10a3ad740a65430c9ffd36f8a8a85bc942fe9197effb",
+    "docs/protocols/eme_sep16_confirm01.json": "e0b8f48d2bd03966a0ce1b35c081fb6b0d407fd47f4967a252c8ea293f0a9c0b",
+    "docs/protocols/eme_sep16_sources01.json": "a487d21fd0c0963973ce0229e8dd7eb62916a9e32d33bb72109d8d6ade238ffb",
+    "docs/protocols/eme_stockert_split01.json": "c15f5e04070b491b1b9cfde5837ab695549f14b904b5b1e32d2d0377b9cba18d",
+    "eme_bridge/__init__.py": "c82954ef065b526cb0f53b1c7aa1448ae25dcb3f861ae7302e63b507c28126cc",
+    "eme_bridge/receiver.py": "0834442f39229c3df949218c7b6aa47ad0f94528a21f474b932b9b433855a552",
+    "eme_bridge/replay.py": "ec7b51fc2f2770bfa93604b67a23c8f483e68c862846566bd89efd5c1be93624",
+    "eme_compact/__init__.py": "821e20811f1d0c227e57e79dc66dc98392b51358f390b78f36abfdaa7c000d6a",
+    "eme_compact/receiver.py": "3129c3fcf195e90a8db9899aa8294695d9cc36b1f5964ab754159454e7c5facc",
+    "eme_fair/__init__.py": "c1c5bcf39bf6ba8d9045fe9ae00c1d1edce49723cc20a04cc5cbe34a557681ab",
+    "eme_fair/evaluate.py": "3b776e1ec3da33cb1b2c5a0abfd568dfa16f2ba5df691e7eaf9f69ff611b2a8d",
+    "eme_fair/priors.py": "5c330c805b9446cdc4e6e0859617dce5f95c945403c4812ae1999729dad783b4",
+    "eme_feedback/__init__.py": "28f3a70ccebfcc14200de762d1e416fb7890079bf96b147c7d20cab43d8680bc",
+    "eme_feedback/experiment.py": "4a1e7ec5d8c75abb2dfacb99389acf5cbf7d980fc6b68d944658591babc2d668",
+    "eme_feedback/receiver.py": "8ccf8158b20c502ae40bff142306c7eaf71c6b3ed0a8c38471876160059634d2",
+    "eme_frequency/__init__.py": "803612eae4775a4ca76da6dcfc9ee510bf1c8c9ffb0756000fda12f15e025a39",
+    "eme_frequency/confirmation.py": "4156280c8e8fb5f642c6e86eaee79ed41d5b1529aa301e521db6f4093dc5b2af",
+    "eme_frequency/grid.py": "3938fef506f6ce5377c21d3ac9b129b9b5910cb3b56f05dc76eee2e8b2d5872e",
+    "eme_frequency/replay.py": "e87fd673995611f32cdf5bdde350aeda189b127387e791f66898491aa80b29e1",
+    "eme_native/__init__.py": "a73e0443fe03c97d71d3af3dcaa735f0ae076f83262fa7c14c54ff3ffb188825",
+    "eme_native/build.py": "bceb4d96b9c677188834f685c3543bfa82ee5bb76fb1985b067a1d9d41d4ec28",
+    "eme_native/frequency.py": "3ceae47eff6038c4c8e3291b33402f3d03999cc6b751650bc5816f445507dcc2",
+    "eme_native/kernel.cpp": "b38eef284df6db6d2b1681bdb2bd707fa1715358a7e27d9cfd7045bcc627bff3",
+    "eme_native/kernel.py": "168311b6c93640ad4ba3b1fe3b79d9bd406b9ea320676f8447ae6e46ff42575e",
+    "eme_native/receiver.py": "fdf7ee1937d12b60811ffdcf582effc1c8dd92de86cde72e18b4a65333fb6e30",
+    "eme_report/__init__.py": "018fe319541c44991bf5cf801224a405cf83fc3884ff595c5d8576b22a505d5c",
+    "eme_report/trajectory.py": "ad2ae0c0ee19e5fed462c5c07009ab0b2c0b5cdb425ed1ca11d42a169fd95465",
+    "eme_sep16/__init__.py": "99432f468fe366828ea1a3e0e428fbd9f6118d163f79e429c72ce32764b85f9f",
+    "eme_sep16/analysis.py": "b7e75efa0505e26b85acb78c466ac7f20c21c12acf29c58ca97c484744acbca4",
+    "eme_sep16/experiment.py": "d54d19ae18b35667ead58344252f027a01b9c89f0bd8153d3d439cdcbf6607ed",
+    "eme_sep16/extract.py": "d14891e24eea8e11d097f3f17dab1d7baa555e9b1cacfb9624811ec297c1338e",
+    "eme_soft/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eme_soft/compare.py": "306e5bf50e4dbc3f3fe4913cf538a8716d24ac1c9df4acba91808ec6801b7bda",
+    "eme_soft/online.py": "5e2cbae0b6795d264c9a20cd715274ff2d473f394a251d26309edf6b71847263",
+    "eme_soft/replay.py": "42ac697585fa4d5452104a244b8aa730b800d71ca603100be75cb5c054e2ed7e",
+    "eme_soft/state.py": "ab7fd2e8879a7630eef4ce3892960b0fe19fa4419fd1b4ecf1c34de97f5db7da",
+    "eme_stockert/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eme_stockert/acquire.py": "e29a9ab09ad530094b8a6cb7c7ecb200f469e8e723c525f8823285e8bb78439f",
+    "eme_stockert/archive.py": "5f0e0244d5b6eec846a0f22fa53da0610e804f9987d4e24a3f1280049feaaed6",
+    "eme_stockert/front.py": "85c54c843ad1b1424f9990bdb84abedecae0762a61de8092103536b56bedec71",
+    "eme_stockert/train.py": "01e7543c688c76b719caa575934d3c79a05b9bbf630f16593397966a50a2bb5b",
+    "eme_stockert/transfer.py": "2dd41fbd0549c83bbf7132474aa39f57fcdbb050d180885a36b6250144502af4",
+    "eme_stress/__init__.py": "1baa4f8ffb10516b835ef93d8f906698ae1b685ea07adf94bf2f8263965b6913",
+    "eme_stress/run.py": "dcc78636480d79edf06c33c9c2aa96f880784eb4f954c2f5d41aaf4bed5b7656",
+    "eme_stress/wave.py": "22ea858a37570f4cdbeacf0c5ddf3221c3d317a9eb18032075d092a0bdb76a34",
+    "eme_tail/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eme_tail/detect.py": "a4cf9e7560d37bcd718f1e86ee131b25ab6299b32a8d87f360fd0a47f09630d1",
+    "eme_tail/model.py": "e3fd6b05b59da094301482056279fc3cab464e17c288be4689d818bd8fd592dd",
+    "eme_tail/replay.py": "977713229b801085ae80904c39726299941d75a10ace24caef0278b2297a6e51",
+    "evaluation/seed_registry.py": "f73566d1b9fe39eb9a1f1d10d0c406f134ca61dbcd7cecedd5f5a13a8f467632",
+    "measured_eme/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "measured_eme/block_eval.py": "d8a070b19b53353b1a0ac58cece6e3c05e36c9d243e9d680c01a1fe2876e8f63",
+    "measured_eme/blocks.py": "497c3dd4d4029718637b36484696a0543f50cd03e81337853644f80b83d9a993",
+    "measured_eme/calibrate.py": "7096e60b039279f811ad73645065e97e350b14b5b169cb07feb3f9e6bd9a8ffc",
+    "measured_eme/calibration_eval.py": "b794b9979dbcc76c2b2232495ca52572db0ac154128ece6b452b0668c2abf691",
+    "measured_eme/drift.py": "a202927c96d5712cd602a436bba6b70c1cc8e35890e4685063c39ae0d99ff9c1",
+    "measured_eme/observations.py": "15a6de724df20f425d5ef558245c0c4a0cf0d6500f1c02f12cff72fbfc5de412",
+    "measured_eme/online.py": "e0deef0dd197232d224967ba5f7ced6517dd954c1df90739e97c864905ebcd0e",
+    "measured_eme/onset.py": "3901a23d1d6780a7c857ffac66ab002fbdd3893668ce3d4a36cc9839054e4964",
+    "measured_eme/precursor.py": "d81c165f564b18c591e07ddec35c2df2319f37a7eacd7cf980a7275f1e964f60",
+    "measured_eme/predictive.py": "2eac27fdbcc71d44c907645ccec67c44919f7fea9a5e8aeea6f738e048438188",
+    "measured_eme/rate_maps.py": "48d16c03404778686c9f4b8581b614231402aa8d28646fcd943f388aa591d0f2",
+    "measured_eme/rates.py": "efe31e3c978d93d1680a6dacbeeff195721ba9ca8eaec95d5f2573b1d5834e31",
+    "measured_eme/real_eval.py": "2efee96608595da7fd32ef165f244e06ed92dbaadba0d15836e575e327d81ab5",
+    "measured_eme/receiver.py": "a03f12297a5d082aae14350ac07fa908ea5e510d719229030357f3bafde6d602",
+    "measured_eme/recording.py": "7d898cf1375762cab47cd49078a4b279492dac2934355d04a01ff96df1bb9d2b",
+    "measured_eme/screen.py": "3f2f0f9055791a995e024486313c064d3f9445d3591e3e16e3428bbf2939f84c",
+    "measured_eme/switch.py": "4754e2ce1b6b2e76f09b01af87400a340cd36dfda6f641f08effe9fe23b9a32c"
+  },
+  "binaries": {
+    "kernel.dll": "9219784bb9d5a9422d339c821407e0aed6d0d8ca91c7da6658cffd1f31b63b54",
+    "mkl_rt.2.dll": "c12e83ca5e325b15f75242cf1d72e4258a96af09fd178ca5d1bb8e6f43fe47b7"
+  },
+  "workers": 3,
+  "cpu": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel"
+}
