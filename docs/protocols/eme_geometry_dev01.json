@@ -1,0 +1,61 @@
+{
+  "experiment": "eme_geometry_dev01",
+  "purpose": "development",
+  "rates": [
+    10,
+    20,
+    40,
+    50
+  ],
+  "sessions": [
+    "11_32_25",
+    "11_32_40",
+    "11_32_56"
+  ],
+  "arms": {
+    "raw": {
+      "scale": false
+    },
+    "time_only": {
+      "rank": "auto",
+      "adjust_pilot": false
+    },
+    "full": {
+      "rank": "auto"
+    },
+    "same_rank": {},
+    "raw_rich": {
+      "rank": "auto",
+      "scale": false
+    },
+    "light": {
+      "rank": "auto",
+      "strength": 0.125
+    },
+    "local": {
+      "rank": "auto",
+      "strength": 0,
+      "hazard": 1,
+      "tail": false
+    },
+    "online": {
+      "rank": "auto",
+      "strength": 0
+    },
+    "product": {
+      "rank": "auto",
+      "product": true
+    },
+    "product_light": {
+      "rank": "auto",
+      "product": true,
+      "strength": 0.125
+    },
+    "strong": {
+      "rank": "auto",
+      "strength": 1
+    }
+  },
+  "scope": "仅六段原开发录音。raw 为原联合表参考。2021 年使用 21:21 UTC 单站预计算几何尺度，2025 年使用 11:32 UTC 双站尺度。先验按历史观测逐张缩放频率并等权合并。auto 在全部经几何缩放的联合表上按两种 q 均保留至少 99.9% 的准则选定，每个速率统一使用，raw_rich 也沿用。省略 rank 沿用 4、2、2、2 原维数。默认 β=0.5、三轮。报告对照所有逐帧错误数，不根据评分改变捕获。",
+  "auxiliary": "10 千符号/秒下在 9 月 11 日两份开发图和 9 月 16 日三个接收通道上，按 q 比较均方根频率和各时延时间协方差相对误差。诊断图只用于评价。"
+}
