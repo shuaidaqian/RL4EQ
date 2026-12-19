@@ -1,0 +1,60 @@
+{
+  "commit": "d1314aa2b559768bd2ada21550ceaa9ed4ba1ebf",
+  "lock": "85194e63af05b7245b7a04eab91ac80dbde3023d7e047cd453d2b0d7cb91c369",
+  "plan": {
+    "experiment": "eme_zenodo_holdout02",
+    "purpose": "heldout_record_replay",
+    "source_split": "eme_zenodo_split02",
+    "preflight": "docs/results/eme_zenodo_capture02/preflight.json",
+    "rates": {
+      "10": {
+        "registered": 11,
+        "captured": 10,
+        "frames": 23,
+        "factor": 1
+      },
+      "40": {
+        "registered": 3,
+        "captured": 3,
+        "frames": 96,
+        "factor": 4
+      }
+    },
+    "failed": [
+      "21_36_54"
+    ],
+    "arms": {
+      "dense": {
+        "strength": 0.5
+      },
+      "coarse": {
+        "strength": 0.5,
+        "factor": 1
+      },
+      "local": {
+        "hazard": 1.0,
+        "tail": false
+      },
+      "online": {},
+      "base": {
+        "steps": 0,
+        "tail": false
+      },
+      "product": {
+        "strength": 0.5,
+        "prior": "product"
+      },
+      "fitted": {
+        "strength": 0.5,
+        "prior": "single_gauss"
+      },
+      "exp": {
+        "strength": 0.5,
+        "prior": "hand"
+      }
+    },
+    "primary": "主候选 dense，频率间距统一为 0.9765625 Hz，端点信息强度 0.5。按速率各自比较相对 local 的全部历史增量、相对 online 的端点增量。40 k 另报相对 coarse 的频率加密增量。10 k 的 coarse 与 dense 设定相同，是逐位一致性检查。全部方法均用相同的定时、掩码、采样和导频，除粗网格以外均用主候选频率网格。禁止根据结果替换主候选。",
+    "metrics": "每份文件首段按时间顺序解码一次。捕获后完整帧全部评分，单帧 768 位，预检失败者计一次捕获失败且无 BER。按速率报告覆盖率、条件 BER、首帧与末五帧、逐文件误码差及成对不一致位。报告各先验、原导频基线和所有反向结果。相同发射参考和同一观测夜，不作按帧独立推断。",
+    "boundary": "每次独立发射重新初始化。预检估噪与对齐只用已知捕获段，训练固定为 obs0、1、2。接收工作进程仅取得同步波形、估噪、已知 224 个导频和配置。先返回所有分支判决，再读取 768 位数据参考。验收位置不提供给算法。"
+  }
+}
