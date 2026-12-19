@@ -75,6 +75,8 @@ def main():
         for kw in plan["arms"].values():
             m = variant(rate,noise,target,r,kw)
             dec, diag = decode(m,y,x[:,m.layout.pilots])
+            # 固定权重由接收机配置给出，通用解码接口的缺省占位不能代表实际权重。
+            diag["beta"] = m.refiner.strength
             results.append((dec,diag))
         truth = x[:,m.layout.data]>0
         baseline = results[0][0]!=truth
