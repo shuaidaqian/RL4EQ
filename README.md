@@ -1,6 +1,6 @@
 # 实测统计约束下的宽带地月地持续均衡
 
-**2026-12-16 已暂停研究。** [当前进度与恢复入口](docs/eme_pause_20261216.md) · [双站实测统计约束的 96 会话仿真](docs/results/eme_sep16_confirm01/README.md) · [单进程计时](docs/results/eme_latency_dev01/README.md)
+**2026-12-19 已恢复研究。** [最新判断与结果索引](docs/eme_phase3_review.md) · [新增实测回放](docs/results/eme_zenodo_holdout02/README.md) · [频率分辨率确认](docs/results/eme_grid_confirm01/README.md) · [原生实现计时](docs/results/eme_native_dev01/README.md)
 
 当前分支 `eme-measured-continual-eq` 承接已发表的月面反射信道建模研究。接收机离线学习时延和多普勒统计，在线以有限导频、当前波形和历史状态恢复数据。按帧处理，实时性另测。
 

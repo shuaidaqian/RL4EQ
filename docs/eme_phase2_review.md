@@ -1,6 +1,6 @@
 # 从月面实测学习先验，在线跟踪长记忆信道
 
-后续的[外部统计确认结果](results/eme_sep16_confirm01/README.md)与[单进程计时](results/eme_latency_dev01/README.md)已经归档。当前状态见[暂停交接](eme_pause_20261216.md)。
+后续的[外部统计确认结果](results/eme_sep16_confirm01/README.md)与[单进程计时](results/eme_latency_dev01/README.md)已经归档。后续工作见[第三阶段研究判断](eme_phase3_review.md)。
 
 建议将研究点二凝练为**实测统计约束下的宽带地月地信道软迭代与跨帧均衡**。研究点一提供[已发表的宽带月面反射信道模型](https://jeit.ac.cn/cn/article/doi/10.11999/JEIT251028?viewType=HTML)。在这一传播结构下，第二点要回答的是有限导频时，哪些物理信息可以从历史带到当前而减少未知数据错误。
 
