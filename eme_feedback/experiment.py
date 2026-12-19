@@ -22,7 +22,7 @@ from measured_eme.rates import acquisition_noise
 from .receiver import receiver
 
 
-PLAN = ROOT/"docs/protocols/eme_feedback_dev01.json"
+PLAN = ROOT/"docs/protocols/eme_feedback_dev02.json"
 LOCK = PLAN.with_suffix(".lock.json")
 DTYPE = np.dtype([
     ("errors","<i2"), ("online_only","<i2"), ("arm_only","<i2"), ("first","<i2"),
@@ -130,7 +130,7 @@ def real(plan, folder):
         print(name,[row["errors"] for row in sessions[name]["summary"]],flush=True)
     write_json(folder/"real.json",sessions)
 
-def simulate(plan, folder, workers):
+def simulate(plan, folder, workers, run):
     name = plan["experiment"]
     jobs = assignments(plan)
     if next(iter(plan["arms"])) != "online":
@@ -138,6 +138,7 @@ def simulate(plan, folder, workers):
     reg = reserve_seeds(ROOT,experiment=name,seeds=plan["seeds"],purpose=plan["purpose"],
                         details=dict(commit=git_head(),protocol=PLAN.name,lock=digest(LOCK)))
     try:
+        write_json(folder/"run.json",run)
         for rate in plan["rates"]:
             batch = [job for job in jobs if job[1][0]==rate]
             output = folder/f"r{rate}"
@@ -152,6 +153,10 @@ def simulate(plan, folder, workers):
                         raise ValueError("会话编号不符")
                     validate(result[0],plan["arms"])
                     results[i] = result
+                    checkpoint = ROOT/"artifacts"/name
+                    checkpoint.mkdir(exist_ok=True, parents=True)
+                    np.savez_compressed(checkpoint/f"{batch[i][0]}.npz", data=result[0],
+                                        offsets=result[1], info=json.dumps(result[2]))
                     print(rate,n,len(batch),batch[i][0],flush=True)
             arrays, offsets, info = zip(*results, strict=True)
             data = np.stack(arrays)
@@ -191,14 +196,15 @@ def main():
     fft = Path(libraries()[0]._name)
     folder = ROOT/"docs/results"/plan["experiment"]/args.mode
     folder.mkdir(parents=True)
-    write_json(folder/"run.json",dict(commit=git_head(),plan=plan,inputs=codes,
-                                       binaries={p.name:digest(p) for p in (LIBRARY,fft)},
-                                       workers=1 if args.mode=="real" else args.workers,
-                                       cpu=platform.processor()))
+    run = dict(commit=git_head(),plan=dict(plan),inputs=codes,
+               binaries={p.name:digest(p) for p in (LIBRARY,fft)},
+               workers=1 if args.mode=="real" else args.workers,cpu=platform.processor())
     if args.mode=="real":
+        run["plan"].pop("seeds")
+        write_json(folder/"run.json",run)
         real(plan,folder)
     else:
-        simulate(plan,folder,args.workers)
+        simulate(plan,folder,args.workers,run)
 
 
 if __name__=="__main__":
