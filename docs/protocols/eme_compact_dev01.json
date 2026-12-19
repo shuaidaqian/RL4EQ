@@ -1,0 +1,16 @@
+{
+  "experiment": "eme_compact_dev01",
+  "purpose": "development",
+  "rates": [10,20,40,50],
+  "sessions": ["11_32_25","11_32_40","11_32_56"],
+  "arms": {
+    "local": {"strength": 0, "hazard": 1, "tail": false},
+    "online": {"strength": 0},
+    "light": {"strength": 0.125},
+    "half": {"strength": 0.5},
+    "full": {"strength": 1},
+    "rank4": {"strength": 0.5, "rank": 4},
+    "short": {"strength": 0.5, "steps": 2}
+  },
+  "scope": "仅原六条开发记录。先一次已知均值全帧回归，后续默认三轮软迭代，10 千符号/秒用四维，其他用二维。按档位与 eme_rank_dev01 同等设置对照。仅通过当帧已知导频与在线历史推断符号。逐帧计时从 step 调用到返回，含首帧，不含初始化与前端。"
+}
