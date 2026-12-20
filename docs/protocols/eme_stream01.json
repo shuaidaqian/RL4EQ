@@ -1,0 +1,52 @@
+{
+  "experiment": "eme_stream01",
+  "purpose": "retrospective",
+  "source": "eme_stockert_transfer01",
+  "sessions": [
+    "11_30_02",
+    "11_33_09",
+    "11_33_25"
+  ],
+  "expected_frames": [
+    1459,
+    102,
+    102
+  ],
+  "arms": {
+    "geometry": {
+      "export": true
+    },
+    "raw": {
+      "scale": false
+    },
+    "local": {
+      "strength": 0,
+      "hazard": 1,
+      "tail": false
+    },
+    "online": {
+      "strength": 0
+    },
+    "post": {
+      "moment": true
+    },
+    "light": {
+      "strength": 0.125
+    },
+    "full": {
+      "strength": 1
+    },
+    "product": {
+      "product": true
+    },
+    "fitted": {
+      "prior": "single_gauss"
+    },
+    "hand": {
+      "prior": "hand"
+    },
+    "matched": {}
+  },
+  "boundary": "同一日三段已评分记录。与历史方法使用逐字节相同的同步波形、导频和估噪。使用冻结的 r50 配置。长短分报，所有算法判决后才读评分符号。该批只做回顾性比较。matched 是核对导出模型的原实现，手设和拟合保持原统计尺度。",
+  "diagnostics": "全程、首帧、首末 5 帧、5 秒分窗、最差连续 50 帧、各臂相对导出模型的成对误码。首尾 5 帧各 102.4 毫秒。分窗按帧开始时间。帧不作独立样本。"
+}
