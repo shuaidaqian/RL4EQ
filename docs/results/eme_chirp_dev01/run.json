@@ -1,0 +1,62 @@
+{
+  "mode": "development",
+  "plan": {
+    "experiment": "eme_chirp01",
+    "development": "eme_chirp_dev01",
+    "source": "eme_chirp_sources01.json",
+    "start_s": 3,
+    "duration_s": 24,
+    "guard_hz": [
+      14,
+      19
+    ],
+    "margin_hz": 1,
+    "rate": 50,
+    "rollout_start": 50000,
+    "frames": 1000,
+    "acquisition": 5,
+    "method": "按发射和接收台站时刻的两段几何估算传播频移、变化率和伸缩。静默及开头 2.5 秒内确定双通道复权及定时。活动区第 3 至第 27 秒作为 24 秒分析段。50 千符号每秒复数抽头数 581，中心间隔为 50000×1201/1500007 Hz，半宽按几何全宽一半加 1 Hz。以每时延偏移绝对值在 [14,19) Hz 的频点估计噪声。按邻近协方差功率扣噪收缩。100 Hz 保存复轨迹，十点插值。后续接收机只见同步复波形、更新导频及估噪，不能见复轨迹。",
+    "validation": "固定校准区、时延数和通带。仅用偶数序号的解调观测估计后对奇数序号预测，同时报告原样通带、功率收缩及中心平移半个间隔。另每 100 ms 遮蔽连续 1 ms，两侧额外各遮 4 个符号，缺口插值八次。按整段报告 1 减预测残差能量与被遮蔽观测能量之比。由于接收机滤波和插值，偶奇样本不宣称独立。对长度、同步范围、发射参考、样本有限性、实现重构和输入摘要做强制核验。整段有效区间内 22 秒实现闭合相对 RMS 需小于 1e-5。错频、偶奇和缺口分数为诊断，不用于换记录或删样本。若读取失败、格式不符或不能重构则记录失败，不按分数替换。",
+    "interpretation": "探测序列来自原始双站观测，同一天有关联的强度图已曝光，不能称六次独立观测日。由实测得到的信道轨迹仍含硬件、校准和估计残差。后续加载其他 BPSK 只能称实测复轨迹回放。"
+  },
+  "selected": [
+    "2025-06-21T08:48:35"
+  ],
+  "tx": {
+    "name": "tx_signals/zadoff-chu-fs250000-fzc50000-l1500007-q1201-30sec-1x.sigmf-meta",
+    "meta": {
+      "sha256": "c931d3cb943590dc9cfbf7a4241985c0b2740e057905620775ea3634b46323d5",
+      "bytes": 643
+    },
+    "data": {
+      "sha256": "bd7bc47428dcad2ba6e37029f76a75158c8b7fc25ef4d16a66028ed924c82604",
+      "bytes": 30000000
+    },
+    "capture": "2025-06-20T08:30:04.261806Z",
+    "max_error": 4.361758161981306e-05
+  },
+  "inputs": {
+    "docs/protocols/eme_chirp01.json": "1d438e8c8b4c64021d8bada0ef9137003c96acf48d8b237152369fc42a511aa9",
+    "docs/protocols/eme_chirp_sources01.json": "104aaa8f88a3d1bb63f1ac03f75545d40c5082436b222a6924efabd9572db078",
+    "data/eme/chirp/geometry.json": "9f7133172ca52ed397ac4f889f74bb892d596cc94ab1ce4ad2fc148547389c5f",
+    "docs/protocols/eme_geometry01.json": "1e76db927b2f2c36fadd14d4efc79bd3f7892b474f97fe10926add5447f2b5c7",
+    "eme_geometry/horizons.py": "b38c814a88c6578d449f674407b64f04368074cc362ae82fc2cb25866bc9310b",
+    "eme_bridge/replay.py": "ec7b51fc2f2770bfa93604b67a23c8f483e68c862846566bd89efd5c1be93624",
+    "eme_external/run.py": "4d49bca6a93e69fb0f6643208f8b79b2e717f256249196a5cc66209643fdcc61",
+    "eme_moments/experiment.py": "76ad9fbfc56be34202ff285ca4406d53579ad899376397fa23caebb83da68a6a",
+    "eme_chirp/__init__.py": "55e3def84b194747552678751fd5e9ffd498515634908b0ab5a955b4dfabde1f",
+    "eme_chirp/estimate.py": "029b150131433f39d4091a2fae57eefc1a077505c5d44f4608d110cba29e1023",
+    "eme_chirp/extract.py": "5558c2e33c59f2b568bc45eb4b64f7b806e27eba9caffb25469e1e83dfc7825b",
+    "eme_chirp/front.py": "93959f81f38d84d574f2f7d5a437863598f05b948ca4f7f122d44028f8f9fbb5",
+    "eme_chirp/geometry.py": "5c462a8c8ca99081fa28a75f2f4ea78fdbab641c6e65b643c04eb77ba3b08e60",
+    "eme_chirp/replay.py": "6451f09e801a2ec4d648bc85a26d62e33623b32dde9f07e516477629ba666721",
+    "eme_chirp/source.py": "86ffd9c7f0a8250a3e09c0c4306206f4bd36b410ab38df8754ade3a88c9a9a97",
+    "eme_stockert/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eme_stockert/acquire.py": "e29a9ab09ad530094b8a6cb7c7ecb200f469e8e723c525f8823285e8bb78439f",
+    "eme_stockert/archive.py": "5f0e0244d5b6eec846a0f22fa53da0610e804f9987d4e24a3f1280049feaaed6",
+    "eme_stockert/front.py": "85c54c843ad1b1424f9990bdb84abedecae0762a61de8092103536b56bedec71",
+    "eme_stockert/train.py": "01e7543c688c76b719caa575934d3c79a05b9bbf630f16593397966a50a2bb5b",
+    "eme_stockert/transfer.py": "2dd41fbd0549c83bbf7132474aa39f57fcdbb050d180885a36b6250144502af4"
+  },
+  "commit": "db670c04695457e9c0ca92022c883c95251692a8"
+}
