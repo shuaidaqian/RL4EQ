@@ -1,0 +1,84 @@
+{
+  "source": {
+    "date": "2025-09-11T08:05:44.000",
+    "url": "https://data.camras.nl/lunar-radar/correlated/combined_stockert_radar_2025_09_11_08_05_44-2025_09_11_08_12_02.fits",
+    "bytes": 67112640,
+    "shape": [
+      8192,
+      2048
+    ]
+  },
+  "raw_sha256": "d82b425554ff5e5447b6326068c3bea0f57a176c89599ff29afa5d6db7f05ecb",
+  "profiles_sha256": "f328bc2997b1eab8408dfc8f479cc28a9ffc9fbcc4f4db0d61e98003bf9556ad",
+  "observation": {
+    "global_peak_ms": -10.337935393554687,
+    "peak_over_median": 10.014207475892778,
+    "row_shift": 0,
+    "tx": "DWINGELOO",
+    "rx": "STOCKERT",
+    "date": "2025-09-11T08:05:44.000",
+    "bunit": null,
+    "shape": [
+      8192,
+      2048
+    ],
+    "maps": {
+      "stockert_10_q1": {
+        "reference_ms": -10.337935393554687,
+        "reference_hz": -0.06238295616870726,
+        "weight_after_1ms": 0.6111149158257968,
+        "delay90_ms": 5.9,
+        "rms_hz": 1.0577121109017547
+      },
+      "stockert_10_q2": {
+        "reference_ms": -10.337935393554687,
+        "reference_hz": -0.06238295616870726,
+        "weight_after_1ms": 0.21402874920758846,
+        "delay90_ms": 2.6,
+        "rms_hz": 0.6738938790160587
+      },
+      "stockert_20_q1": {
+        "reference_ms": -10.337935393554687,
+        "reference_hz": -0.05933988513609423,
+        "weight_after_1ms": 0.6237608675768124,
+        "delay90_ms": 5.95,
+        "rms_hz": 1.0632530521193038
+      },
+      "stockert_20_q2": {
+        "reference_ms": -10.337935393554687,
+        "reference_hz": -0.05933988513609423,
+        "weight_after_1ms": 0.2280761674038603,
+        "delay90_ms": 2.7,
+        "rms_hz": 0.6889324260185332
+      },
+      "stockert_40_q1": {
+        "reference_ms": -10.337935393554687,
+        "reference_hz": -0.1049859506252897,
+        "weight_after_1ms": 0.6307940405167277,
+        "delay90_ms": 5.975,
+        "rms_hz": 1.0726747834522743
+      },
+      "stockert_40_q2": {
+        "reference_ms": -10.337935393554687,
+        "reference_hz": -0.1049859506252897,
+        "weight_after_1ms": 0.23910175315247484,
+        "delay90_ms": 2.775,
+        "rms_hz": 0.7105662898785355
+      },
+      "stockert_50_q1": {
+        "reference_ms": -10.337935393554687,
+        "reference_hz": -0.1049859506252897,
+        "weight_after_1ms": 0.6333857235623087,
+        "delay90_ms": 5.98,
+        "rms_hz": 1.074348727346834
+      },
+      "stockert_50_q2": {
+        "reference_ms": -10.337935393554687,
+        "reference_hz": -0.1049859506252897,
+        "weight_after_1ms": 0.24365385221939406,
+        "delay90_ms": 2.82,
+        "rms_hz": 0.7160126718598384
+      }
+    }
+  }
+}
