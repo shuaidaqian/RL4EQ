@@ -1,0 +1,73 @@
+{
+  "experiment": "eme_repeat_eval01",
+  "purpose": "secondary_replay",
+  "preflight": "docs/results/eme_repeat_capture01/preflight.json",
+  "rates": [
+    10,
+    40
+  ],
+  "expected": {
+    "10": {
+      "slots": 11,
+      "files": 8,
+      "frames": 217,
+      "complete": 8
+    },
+    "40": {
+      "slots": 3,
+      "files": 2,
+      "frames": 288,
+      "complete": 3
+    }
+  },
+  "width_key": "zenodo",
+  "ranks": {
+    "10": 6,
+    "40": 4
+  },
+  "arms": {
+    "geometry": {
+      "rank": "auto"
+    },
+    "raw_rich": {
+      "rank": "auto",
+      "scale": false
+    },
+    "raw": {
+      "scale": false
+    },
+    "same_rank": {},
+    "time_only": {
+      "rank": "auto",
+      "adjust_pilot": false
+    },
+    "local": {
+      "rank": "auto",
+      "strength": 0,
+      "hazard": 1,
+      "tail": false
+    },
+    "online": {
+      "rank": "auto",
+      "strength": 0
+    },
+    "light": {
+      "rank": "auto",
+      "strength": 0.125
+    },
+    "product": {
+      "rank": "auto",
+      "product": true
+    },
+    "strong": {
+      "rank": "auto",
+      "strength": 1
+    },
+    "old_dense": {
+      "original": true
+    }
+  },
+  "primary": "候选为 geometry，四簇 224 个更新导频、默认三轮整帧软迭代、0.9765625 Hz 间距、固定半强度端点，几何条件取统一 21:21 UTC 对应星历宽度，按 99.9% 双 q 保留率取维数。按速率分别列出与 raw_rich 的配对差异以隔离几何尺度，与 local、online 比较历史和端点增量。每项只有净少错位数严格大于零时描述为该组改善。不得按结果更改主方法。",
+  "secondary": "同一套旧初始化参考 old_dense 即首段旧方法，未缩放且取旧时间基维数的原生接收机为 raw。另列单独改变时标的 same_rank、仅回归使用星历的 time_only、弱端点、全端点和边缘乘积。全部时段和仅完整发射同时报告。按文件给出全部时段配对差额、首帧和末五帧。",
+  "scope": "仅预检中通过的 14 个非重叠后续时段。按段重置，先重做同一头部捕获并逐项对照，传给解码器的符号仅限 224 个更新导频，所有分支提交判决后方能读取评分位置。验收位置保持未知。同一夜、同一录音文件、相同参考序列的二级复测，首段已公开结果，不能主张独立文件或跨日确认，不按比特或发射次数当作独立样本。"
+}
