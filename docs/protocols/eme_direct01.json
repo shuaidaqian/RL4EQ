@@ -1,0 +1,78 @@
+{
+  "experiment": "eme_direct01",
+  "purpose": "validation",
+  "trajectories": "eme_chirp01",
+  "repeats": 2,
+  "seeds": [
+    663001,
+    663002,
+    663003,
+    663004,
+    663005,
+    663006,
+    663007,
+    663008,
+    663009,
+    663010,
+    663011,
+    663012
+  ],
+  "rate": 50,
+  "frames": 1000,
+  "acquisition": 5,
+  "first": 50000,
+  "snrs": [
+    0,
+    5,
+    10,
+    15
+  ],
+  "conditions": [
+    "natural",
+    "jump"
+  ],
+  "delta_hz": [
+    7,
+    -7
+  ],
+  "event_frame": 499,
+  "event_index": 512,
+  "arms": {
+    "combine": {
+      "moment": true
+    },
+    "point": {
+      "beta": 0
+    },
+    "post": {
+      "moment": true,
+      "beta": 0
+    },
+    "predict": {},
+    "local": {
+      "moment": true,
+      "reset": true
+    },
+    "online": {
+      "moment": true,
+      "beta": 0,
+      "strength": 0
+    },
+    "product": {
+      "moment": true,
+      "product": true
+    },
+    "unscaled": {
+      "moment": true,
+      "unscaled": true
+    },
+    "hand": {
+      "moment": true,
+      "hand": true
+    }
+  },
+  "design": "在读取六个评测时段的探测原始接收样本前冻结。全体轨迹均用于回放，逐条报告。以 581 抽头、100 Hz 时变复轨迹经十点插值作逐符号 50 千符号每秒卷积。以整条 24 秒测得的平均抽头能量归一化，仅作用于生成端。截取第 1 秒起的 5 帧捕获和 1000 帧数据，另给生成端 L-1 个未知前置符号。每次探测用两个独立的随机 BPSK 与单位噪声实现，每个实现内四档 SNR 和所有方法配对。接收机仅从前 2560 个捕获符号估噪，每帧 224 个更新导频和同步波形。没有真实 BPSK 标签回流。不同条件、噪声和轨迹从空状态独立启动。",
+  "changes": "natural 保留提取后的剩余相位演化。jump 在 natural 的带噪同步波形上叠加相位连续的公共频移，于评分第 499 帧内零起点 512 号符号处开始积分，两个重复对应 +7 和 −7 Hz。以第 500 帧起的前 15 帧、随后 40 帧分报 BER。比较配对估计频差减去已知附加量，不把 natural 的频移估计当作物理真值。16 个连续 102.4 ms 窗中首次连续三窗的平均附加频差均不超过 1.5 Hz，按首窗编号 0 至 13 计时，未达记 14。",
+  "controls": "候选 combine 为几何缩放、预测导频与频率后验矩，端点两处均为 1/2。point 原频率点估计，post 仅加频率矩，predict 仅预测导频。local 每帧重启，online 留慢变量和尾符号而去掉两处复端点，product 同几何边缘乘积，unscaled 用 obs2 原宽，hand 手设 1 ms 指数和 2 Hz 高斯。均 2 维三轮整帧迭代。其余设置共用，只比较预定者，不替换主候选。",
+  "analysis": "主描述为 natural 每条轨迹、四档 SNR 及两次实现等权的全程 BER，报告 combine 相对每一对照的净少错位数与反向记录。另分信噪比和日期、首 5 与末 80 帧、八分位、最差连续 50 帧和人工变化前后。先在同一轨迹内部平均，再给六段等权汇总。仅两个观测日，不能把帧、比特、发射序列或重复噪声作为独立月面测量，也不作跨日显著性推断。"
+}
