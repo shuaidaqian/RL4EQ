@@ -1,0 +1,208 @@
+{
+  "inputs": {
+    "data/eme/camras/fast.npz": "0d1dbb8ff2e711f9270cbf7acd3af74669a2977f93a69408ceb2c8a5102355e7",
+    "data/eme/camras/maps.npz": "f527f8d31ae2ae8775c43471d0b27cfc133f183b121260f9d561b6f687a2f1e4",
+    "data/eme/camras/september50.npz": "1a26b7538bb16b6cade9efdaa3554953c3a9e2978df2cb90c8bf0ad5f80ed1fd",
+    "data/eme/camras/sources.json": "12ca5a7e200528d7508236f9a30b1849dd7e17fadd6ced39f1e74b61d77c79bc",
+    "data/eme/camras/stockert.json": "3726023459e17c9cc292b2c7f417a3f87874a49be86d925ae27dd33446fa0883",
+    "data/eme/horizons/ephemerides.json": "76c892322992ee1c66e66ab729a7f4b8fccfc81031fcb46275f604dc0fd5d607",
+    "data/eme/horizons/separate.npz": "7ce0875225b2fb7286f91f09dd22384df3b2495d305376caf9b4b00edd46bc29",
+    "data/eme/horizons/summary.json": "eadc308f78ae187955e3147a4c78207e802f1f9e6cfedc4bae675613f70ec949",
+    "data/eme/horizons_sep11/ephemerides.json": "5635373a2c111f627b9ec9cb6f331cb3f5c42ad504f2d665e5db2415eb76ecfb",
+    "data/eme/sep11_late/profiles.npz": "f328bc2997b1eab8408dfc8f479cc28a9ffc9fbcc4f4db0d61e98003bf9556ad",
+    "data/eme/sep16/profiles.npz": "ce9bb09ae6c927adee7ec113400474fca3610fa515071c5b20e6618583f5f004",
+    "data/eme/sep16/sources.json": "8c97aa300e958b466db8daba5f3d4e860a0dc17e343b86b7472e092581dc96f8",
+    "data/eme/sep16/summary.json": "68201c69d6c3d69b53537aa07a3fea6a9f327be38c1cde9e883b4e11fc83cad9",
+    "docs/protocols/eme_fair_dev01.json": "7a7a11d0ba2100b0e8ff9ba261c7607b606462c2c313d07c4bfa1ee7195594bd",
+    "docs/protocols/eme_geometry01.json": "1e76db927b2f2c36fadd14d4efc79bd3f7892b474f97fe10926add5447f2b5c7",
+    "docs/protocols/eme_predict_dev01.json": "c788550750952f670669efd85c938be81066bdb89c02f52fa9de87adef96223b",
+    "docs/protocols/eme_sep16_confirm01.json": "e0b8f48d2bd03966a0ce1b35c081fb6b0d407fd47f4967a252c8ea293f0a9c0b",
+    "docs/protocols/eme_sep16_sources01.json": "a487d21fd0c0963973ce0229e8dd7eb62916a9e32d33bb72109d8d6ade238ffb",
+    "docs/protocols/eme_stockert_split01.json": "c15f5e04070b491b1b9cfde5837ab695549f14b904b5b1e32d2d0377b9cba18d",
+    "docs/protocols/eme_stream01.json": "7d7a7a01c95d03dfa4c0471fdfb15d1d719ec6176cd055391ed4c7344fbe7054",
+    "docs/results/eme_export_dev01/r10.npz": "1dd7f8ceb8ef8b243e6367bbe8499175f48665cdc45b43599aaed95cdd288aac",
+    "docs/results/eme_export_dev01/r20.npz": "6eb470d2cf3bb82569eca42c0f750ebc6812a0504b386cd1cd02898c9aece835",
+    "docs/results/eme_export_dev01/r40.npz": "fb9f4021fb25da3e413c33887eabe8cdf24bd182256344e19242574bb1ba52d6",
+    "docs/results/eme_export_dev01/r50.npz": "8d8dc99284fc4dd46b94f4bdd2beb562ff61014fe5f7c5ce37a64ec666ed22c5",
+    "eme_bridge/__init__.py": "c82954ef065b526cb0f53b1c7aa1448ae25dcb3f861ae7302e63b507c28126cc",
+    "eme_bridge/receiver.py": "0834442f39229c3df949218c7b6aa47ad0f94528a21f474b932b9b433855a552",
+    "eme_bridge/replay.py": "ec7b51fc2f2770bfa93604b67a23c8f483e68c862846566bd89efd5c1be93624",
+    "eme_compact/__init__.py": "821e20811f1d0c227e57e79dc66dc98392b51358f390b78f36abfdaa7c000d6a",
+    "eme_compact/receiver.py": "3129c3fcf195e90a8db9899aa8294695d9cc36b1f5964ab754159454e7c5facc",
+    "eme_external/analysis.py": "31913a76eeda49589e89fc386bcadf4ad9b11ea8dccfea408bb22b6786415493",
+    "eme_external/fields.py": "28a4bb59fdb1f5a1873146639ef95910b792fec9eb1e57b01de7a33104306907",
+    "eme_external/receiver.py": "167ff8722374d12a27cb14426a62e4529bafb721287a2beba717223a832b9b92",
+    "eme_external/run.py": "4d49bca6a93e69fb0f6643208f8b79b2e717f256249196a5cc66209643fdcc61",
+    "eme_external/source.py": "5405f841476c157da4c3a03e909b94fb658335c2ed9827164c8c87c18b59a788",
+    "eme_fair/__init__.py": "c1c5bcf39bf6ba8d9045fe9ae00c1d1edce49723cc20a04cc5cbe34a557681ab",
+    "eme_fair/evaluate.py": "3b776e1ec3da33cb1b2c5a0abfd568dfa16f2ba5df691e7eaf9f69ff611b2a8d",
+    "eme_fair/priors.py": "5c330c805b9446cdc4e6e0859617dce5f95c945403c4812ae1999729dad783b4",
+    "eme_feedback/__init__.py": "28f3a70ccebfcc14200de762d1e416fb7890079bf96b147c7d20cab43d8680bc",
+    "eme_feedback/experiment.py": "4a1e7ec5d8c75abb2dfacb99389acf5cbf7d980fc6b68d944658591babc2d668",
+    "eme_feedback/receiver.py": "8ccf8158b20c502ae40bff142306c7eaf71c6b3ed0a8c38471876160059634d2",
+    "eme_frequency/__init__.py": "803612eae4775a4ca76da6dcfc9ee510bf1c8c9ffb0756000fda12f15e025a39",
+    "eme_frequency/confirmation.py": "4156280c8e8fb5f642c6e86eaee79ed41d5b1529aa301e521db6f4093dc5b2af",
+    "eme_frequency/grid.py": "3938fef506f6ce5377c21d3ac9b129b9b5910cb3b56f05dc76eee2e8b2d5872e",
+    "eme_frequency/replay.py": "e87fd673995611f32cdf5bdde350aeda189b127387e791f66898491aa80b29e1",
+    "eme_geometry/__init__.py": "445c718e7efb2d3fdc8f3323f6444e6982e87b4c5c53d2c89ea773efa0b056c3",
+    "eme_geometry/development.py": "c7678bf010aaa7f5193720cb836a809687a117fe95dee56fdac09a6daf6afe09",
+    "eme_geometry/horizons.py": "b38c814a88c6578d449f674407b64f04368074cc362ae82fc2cb25866bc9310b",
+    "eme_geometry/law.py": "5c01e68842dafbcf35a291183312791104c736fa1389cb24ce7338f5e7d076aa",
+    "eme_geometry/receiver.py": "9db98f7d57ac2d6d95c675f320304b03d308a91b96c637045df6c3096355bbb6",
+    "eme_geometry/training.py": "8c6aaa3a654dbe6078c0d648ef7559187ba74a51732f01a8c780275f5a1ff801",
+    "eme_moments/__init__.py": "33e824d17278084b379e33d08c19a9afa89ea9849f4486d7cf4ab6515f390180",
+    "eme_moments/development.py": "6e9859669dbdee2d8506446590683d5623178b059fca147497b0458c45a42ba3",
+    "eme_moments/experiment.py": "76ad9fbfc56be34202ff285ca4406d53579ad899376397fa23caebb83da68a6a",
+    "eme_moments/receiver.py": "8bb52a527b9affdef9ea7ce8c656ffed7de925d8db5e5fa0e09406e9011c77e9",
+    "eme_native/__init__.py": "a73e0443fe03c97d71d3af3dcaa735f0ae076f83262fa7c14c54ff3ffb188825",
+    "eme_native/build.py": "bceb4d96b9c677188834f685c3543bfa82ee5bb76fb1985b067a1d9d41d4ec28",
+    "eme_native/frequency.py": "3ceae47eff6038c4c8e3291b33402f3d03999cc6b751650bc5816f445507dcc2",
+    "eme_native/kernel.cpp": "b38eef284df6db6d2b1681bdb2bd707fa1715358a7e27d9cfd7045bcc627bff3",
+    "eme_native/kernel.py": "168311b6c93640ad4ba3b1fe3b79d9bd406b9ea320676f8447ae6e46ff42575e",
+    "eme_native/receiver.py": "fdf7ee1937d12b60811ffdcf582effc1c8dd92de86cde72e18b4a65333fb6e30",
+    "eme_predict/__init__.py": "3b7e8250a31050553b48a5d27fe28072a2d310665a1d722e60062a07de70c0ab",
+    "eme_predict/experiment.py": "fbc6b2801893dbb7afa0e28c5ceba679e137dd3707ae117f744e350c641c66b4",
+    "eme_predict/pilot.py": "efc12ef34076ba6a938eef0f13c5ff3590469184e7f9d216190db7f5391a3a16",
+    "eme_predict/receiver.py": "fb855e7abac5989579d9a8ef468ac6588dfeab04b7eaa73ff3ec48d22b384403",
+    "eme_report/__init__.py": "018fe319541c44991bf5cf801224a405cf83fc3884ff595c5d8576b22a505d5c",
+    "eme_report/trajectory.py": "ad2ae0c0ee19e5fed462c5c07009ab0b2c0b5cdb425ed1ca11d42a169fd95465",
+    "eme_sep16/__init__.py": "99432f468fe366828ea1a3e0e428fbd9f6118d163f79e429c72ce32764b85f9f",
+    "eme_sep16/analysis.py": "b7e75efa0505e26b85acb78c466ac7f20c21c12acf29c58ca97c484744acbca4",
+    "eme_sep16/experiment.py": "d54d19ae18b35667ead58344252f027a01b9c89f0bd8153d3d439cdcbf6607ed",
+    "eme_sep16/extract.py": "d14891e24eea8e11d097f3f17dab1d7baa555e9b1cacfb9624811ec297c1338e",
+    "eme_soft/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eme_soft/compare.py": "306e5bf50e4dbc3f3fe4913cf538a8716d24ac1c9df4acba91808ec6801b7bda",
+    "eme_soft/online.py": "5e2cbae0b6795d264c9a20cd715274ff2d473f394a251d26309edf6b71847263",
+    "eme_soft/replay.py": "42ac697585fa4d5452104a244b8aa730b800d71ca603100be75cb5c054e2ed7e",
+    "eme_soft/state.py": "ab7fd2e8879a7630eef4ce3892960b0fe19fa4419fd1b4ecf1c34de97f5db7da",
+    "eme_stockert/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eme_stockert/acquire.py": "e29a9ab09ad530094b8a6cb7c7ecb200f469e8e723c525f8823285e8bb78439f",
+    "eme_stockert/archive.py": "5f0e0244d5b6eec846a0f22fa53da0610e804f9987d4e24a3f1280049feaaed6",
+    "eme_stockert/front.py": "85c54c843ad1b1424f9990bdb84abedecae0762a61de8092103536b56bedec71",
+    "eme_stockert/train.py": "01e7543c688c76b719caa575934d3c79a05b9bbf630f16593397966a50a2bb5b",
+    "eme_stockert/transfer.py": "2dd41fbd0549c83bbf7132474aa39f57fcdbb050d180885a36b6250144502af4",
+    "eme_stream/benchmark.py": "15acc4c33d30f5bc03721b2f4260ddf24546b51a2736f2c1be3bf2c119d67507",
+    "eme_stream/replay.py": "1863c651dbaa1869267181e7d8f9cb23c07906ac1aa53f0375984830e2358a96",
+    "eme_stress/__init__.py": "1baa4f8ffb10516b835ef93d8f906698ae1b685ea07adf94bf2f8263965b6913",
+    "eme_stress/run.py": "dcc78636480d79edf06c33c9c2aa96f880784eb4f954c2f5d41aaf4bed5b7656",
+    "eme_stress/wave.py": "22ea858a37570f4cdbeacf0c5ddf3221c3d317a9eb18032075d092a0bdb76a34",
+    "eme_tail/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eme_tail/detect.py": "a4cf9e7560d37bcd718f1e86ee131b25ab6299b32a8d87f360fd0a47f09630d1",
+    "eme_tail/model.py": "e3fd6b05b59da094301482056279fc3cab464e17c288be4689d818bd8fd592dd",
+    "eme_tail/replay.py": "977713229b801085ae80904c39726299941d75a10ace24caef0278b2297a6e51",
+    "evaluation/seed_registry.py": "f73566d1b9fe39eb9a1f1d10d0c406f134ca61dbcd7cecedd5f5a13a8f467632",
+    "lunar_eq/__init__.py": "1a7875dc59a76883d7a34540b81b3c0e2e88b468e77c02db1cb2a82618bdf585",
+    "lunar_eq/__main__.py": "4722dccbec16e069305f26729d4aed37177d21ade076034808fed151f286a0a1",
+    "lunar_eq/build.py": "90b9b13ea7f98c3582c1619cb9a52ebfad83648af0416e67942a25ade71c8942",
+    "lunar_eq/model.py": "b22aaff0f59f66dead51e61e454788444b4bf9687d50107ba4c451554703487c",
+    "lunar_eq/receiver.py": "7e25fb368cf090fb745d946e3ff47dd4030332be77d0efc6b23fc469ff7ccfdc",
+    "lunar_eq/six.cpp": "fb162d81b8c6afb87b00167a77d16564e6d04c19918e8d4193a01dab2f917c13",
+    "lunar_eq/wide.py": "a031f8b76dbed228ecb02920749a59ede455b590ae919bf4d2f7471b8f8d2e86",
+    "measured_eme/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "measured_eme/block_eval.py": "d8a070b19b53353b1a0ac58cece6e3c05e36c9d243e9d680c01a1fe2876e8f63",
+    "measured_eme/blocks.py": "497c3dd4d4029718637b36484696a0543f50cd03e81337853644f80b83d9a993",
+    "measured_eme/calibrate.py": "7096e60b039279f811ad73645065e97e350b14b5b169cb07feb3f9e6bd9a8ffc",
+    "measured_eme/calibration_eval.py": "b794b9979dbcc76c2b2232495ca52572db0ac154128ece6b452b0668c2abf691",
+    "measured_eme/drift.py": "a202927c96d5712cd602a436bba6b70c1cc8e35890e4685063c39ae0d99ff9c1",
+    "measured_eme/observations.py": "15a6de724df20f425d5ef558245c0c4a0cf0d6500f1c02f12cff72fbfc5de412",
+    "measured_eme/online.py": "e0deef0dd197232d224967ba5f7ced6517dd954c1df90739e97c864905ebcd0e",
+    "measured_eme/onset.py": "3901a23d1d6780a7c857ffac66ab002fbdd3893668ce3d4a36cc9839054e4964",
+    "measured_eme/precursor.py": "d81c165f564b18c591e07ddec35c2df2319f37a7eacd7cf980a7275f1e964f60",
+    "measured_eme/predictive.py": "2eac27fdbcc71d44c907645ccec67c44919f7fea9a5e8aeea6f738e048438188",
+    "measured_eme/rate_maps.py": "48d16c03404778686c9f4b8581b614231402aa8d28646fcd943f388aa591d0f2",
+    "measured_eme/rates.py": "efe31e3c978d93d1680a6dacbeeff195721ba9ca8eaec95d5f2573b1d5834e31",
+    "measured_eme/real_eval.py": "2efee96608595da7fd32ef165f244e06ed92dbaadba0d15836e575e327d81ab5",
+    "measured_eme/receiver.py": "a03f12297a5d082aae14350ac07fa908ea5e510d719229030357f3bafde6d602",
+    "measured_eme/recording.py": "7d898cf1375762cab47cd49078a4b279492dac2934355d04a01ff96df1bb9d2b",
+    "measured_eme/screen.py": "3f2f0f9055791a995e024486313c064d3f9445d3591e3e16e3428bbf2939f84c",
+    "measured_eme/switch.py": "4754e2ce1b6b2e76f09b01af87400a340cd36dfda6f641f08effe9fe23b9a32c"
+  },
+  "env": {
+    "python": "3.12.7",
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "os": "Windows-10-10.0.19045-SP0",
+    "cpu": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1"
+    },
+    "binaries": {
+      "kernel.dll": "9219784bb9d5a9422d339c821407e0aed6d0d8ca91c7da6658cffd1f31b63b54",
+      "six.dll": "862a415dd697d3821cd6c27ad093245937b31f0d06b9e1d0b25537f4030899ec",
+      "mkl_rt.2.dll": "c12e83ca5e325b15f75242cf1d72e4258a96af09fd178ca5d1bb8e6f43fe47b7"
+    }
+  },
+  "commit": "7ec3466481c62d1c281619a6d2375b46b1b9f773",
+  "workers": 1,
+  "plan": {
+    "experiment": "eme_predict_dev01",
+    "real_experiment": "eme_predict_real01",
+    "purpose": "development",
+    "rates": [
+      10,
+      50
+    ],
+    "snrs": [
+      0,
+      5,
+      10,
+      15
+    ],
+    "repetitions": [
+      2,
+      2
+    ],
+    "stations": [
+      "late",
+      "stockert",
+      "ata0"
+    ],
+    "q": [
+      1,
+      2
+    ],
+    "motions": [
+      "fixed",
+      "ramp",
+      "step",
+      "repeat"
+    ],
+    "arms": {
+      "point": {
+        "beta": 0
+      },
+      "post": {
+        "beta": 0,
+        "moment": true
+      },
+      "predict": {},
+      "combine": {
+        "moment": true
+      },
+      "weak": {
+        "beta": 0.125
+      },
+      "fixed_var": {
+        "adjust_missing": false
+      }
+    },
+    "real": {
+      "rates": [
+        10,
+        20,
+        40,
+        50
+      ],
+      "sessions": [
+        "11_32_25",
+        "11_32_40",
+        "11_32_56"
+      ]
+    },
+    "goal": "开发比较。几何固定，回归传递 β=½，单独考察把前帧端点先验用于当帧导频频偏评分。比较原频偏点估计、原频偏加后验矩、条件导频、条件导频加后验矩、弱条件、条件导频但未校正未知符号方差。全部使用同一帧的 224 个已知位置。",
+    "sources": "使用已评过的 2025-09-11 Stockert 后段和 2025-09-16 Stockert、ATA 0 三张图，场景等权。每档各 48 场，场内四档等权。评分帧长 1024，按速率缩放到每场 13.1072 秒。几何只由站点时刻决定。另用最早的六段开发录波核对，逐位比较预测版的原生和 Python 版。",
+    "analysis": "归档全程 BER、首末各 102.4 ms、频率绝对偏差、跳变后 307.2 与随后 819.2 ms，及既有频率恢复窗和截尾。比较当前频偏点估计、频率矩与条件估计的误码。此批不做确认性推断，不复用为新算法的独立验证。"
+  }
+}
