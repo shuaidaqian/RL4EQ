@@ -1,0 +1,56 @@
+{
+  "plan": {
+    "experiment": "eme_reliability_train01",
+    "purpose": "training_replay",
+    "inputs": "eme_confidence_train01",
+    "first_frames": 192,
+    "priors": [
+      "track",
+      "hand"
+    ],
+    "strengths": [
+      0,
+      0.5,
+      1
+    ],
+    "rounds": 2,
+    "damping": 0.5,
+    "snrs": [
+      0,
+      5,
+      10,
+      15
+    ],
+    "scope": "仅用 9 月 10 日已登记的训练刺激，每次从头 192 帧持续解码。交叉比较数据软方差校正与末级期望传播。三档校正强度、两种先验各给出零至两轮判决。前 8 段用于方法选择，后 3 段只作同日开发检查。复轨迹先验已用全部训练日探测。手设基线也用同一回归和检测改进。评分与端点误差统计在提交各臂后计算。"
+  },
+  "inputs": {
+    "docs/protocols/eme_reliability_train01.json": "4db0d6fde8349ef4ed2d8d6f2050bae01b4e8a6534f56beba5838b9f3a630bf4",
+    "docs/protocols/eme_confidence_train01.json": "b0b274da3e4567861fcc79a13fbd6adc5fcc1a59a50b8a0697f5a3fc044958db",
+    "docs/results/eme_tracks_train01/spectrum.npz": "9a8cc8ea8929b9ba11fd88f3082f27be7549137e8df93d9e43a28093d82c3fbc",
+    "docs/results/eme_confidence_train01/summary.json": "eda49c487c4675be1e485f5788b1579fc3cd5fe270866d3a5c938655d62176b9",
+    "eme_confidence/inputs.py": "d6e7e0b96a32fe81796c4a646d177f44dac2e16c9032f7ed76db811430a85eb2",
+    "eme_confidence/measure.py": "f5877f029f7c64bd5c62ccc82b6e43b4f30daee5e6343b292d173e38d53df28e",
+    "eme_tracks/train.py": "fa7cfb9a90e46fc90b74d7489756ddf39096f299735035f25058e81dbc50cac3",
+    "eme_reliability/__init__.py": "f427f38c37453a773904b5806e8e248a341656cdb7de2bbab9a691d8527a14b0",
+    "eme_reliability/mean.py": "8b7a16d18130784d3e20b714cc4bf4648664d1978e41e185fe4cc075e77dd22e",
+    "eme_reliability/readout.py": "723b38258ef286551952cb4eac63170daa50bbcab08bc45694e687e8286850d0",
+    "eme_reliability/train.py": "0283e22c2fa4dd26ab5b992840782986902efbb4991fe971f95ae25199b12418"
+  },
+  "commit": "66e571789ab860b245fcc66d9cd7fc697002e7df",
+  "workers": 1,
+  "axes": [
+    "snr",
+    "prior",
+    "alpha",
+    "time",
+    "round_or_diagnostic"
+  ],
+  "statistics": [
+    "squared_error",
+    "reported",
+    "error_early",
+    "reported_early",
+    "rounds",
+    "gain"
+  ]
+}
