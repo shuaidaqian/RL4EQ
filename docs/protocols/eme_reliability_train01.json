@@ -1,0 +1,24 @@
+{
+  "experiment": "eme_reliability_train01",
+  "purpose": "training_replay",
+  "inputs": "eme_confidence_train01",
+  "first_frames": 192,
+  "priors": [
+    "track",
+    "hand"
+  ],
+  "strengths": [
+    0,
+    0.5,
+    1
+  ],
+  "rounds": 2,
+  "damping": 0.5,
+  "snrs": [
+    0,
+    5,
+    10,
+    15
+  ],
+  "scope": "仅用 9 月 10 日已登记的训练刺激，每次从头 192 帧持续解码。交叉比较数据软方差校正与末级期望传播。三档校正强度、两种先验各给出零至两轮判决。前 8 段用于方法选择，后 3 段只作同日开发检查。复轨迹先验已用全部训练日探测。手设基线也用同一回归和检测改进。评分与端点误差统计在提交各臂后计算。"
+}
