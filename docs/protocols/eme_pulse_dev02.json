@@ -1,0 +1,36 @@
+{
+  "experiment": "eme_pulse_dev02",
+  "purpose": "retrospective_development",
+  "arms": [
+    "track",
+    "pulse",
+    "fixed",
+    "q2",
+    "product",
+    "hand_adj",
+    "pulse_full",
+    "q2_full",
+    "product_full",
+    "hand_full",
+    "track_full",
+    "pulse_low",
+    "hand"
+  ],
+  "replay": "eme_direct01",
+  "recordings": [
+    "11_32_25",
+    "11_32_40",
+    "11_32_56",
+    "11_33_09",
+    "11_33_25",
+    "11_30_02"
+  ],
+  "snrs": [
+    0,
+    5,
+    10,
+    15
+  ],
+  "frames": 1000,
+  "scope": "相同六段原始录波与第一组旧复轨迹刺激，仅用于开发。track 保留原新表不加相关。pulse 从训练记录学习相邻相关，fixed 同表采用解析 1/4，q2、product、hand_adj 各配解析 1/4。默认回归历史强度 0.5，full 和 low 改为 1 和 0.25。均保持频率预测强度 0.5。 修正首轮名称冲突，另加无相邻相关的原始 hand 做逐帧归档校验。原 12 臂仅改名，无超参数变更。"
+}
