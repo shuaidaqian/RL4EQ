@@ -1,0 +1,26 @@
+{
+  "inputs": {
+    "scripts/verify_lunar_stream.py": "8bfa14b0bf1e70390979414976c8e26e034baf25d64a3c56bc97aca0ccb4c4fc",
+    "docs/protocols/eme_stockert_split01.json": "338910b75835523aecf8356dd3550e3ba8c514281cce9e91255aa9660b46aa01",
+    "docs/results/eme_tracks_train01/spectrum.npz": "9a8cc8ea8929b9ba11fd88f3082f27be7549137e8df93d9e43a28093d82c3fbc",
+    "docs/results/eme_tracks_train01/training.json": "b15c64177551d42081dd7e5fdb17b4269f0a9dff8783830e0129abc24b295ce6",
+    "eme_tracks/train.py": "fa7cfb9a90e46fc90b74d7489756ddf39096f299735035f25058e81dbc50cac3",
+    "lunar_stream/__init__.py": "72e1ca90cc9b07477319f0b5459d39762c815dac9fe292f109c4acf48baf4d98",
+    "lunar_stream/__main__.py": "0b2950786fcb62f5f8b8e4670225739f386b316fab97e9d1016aa1a5c4e9cc1a",
+    "lunar_stream/model.py": "e760c8c379412bbfacf1dda2ad6098d9da208a7790791038da3c191b02ecbf0c"
+  },
+  "commit": "9bb6a4f2d3d3507fb2787e6957862a3aab55adf0",
+  "library": "9219784bb9d5a9422d339c821407e0aed6d0d8ca91c7da6658cffd1f31b63b54",
+  "mode": "combine",
+  "order": [
+    "训练后直接使用原生实现",
+    "重载原生实现",
+    "重载 Python 实现"
+  ],
+  "span_hz": 7.894410843044621,
+  "sessions": [
+    "11_32_25",
+    "11_32_40",
+    "11_32_56"
+  ]
+}
