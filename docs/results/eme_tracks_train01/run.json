@@ -1,0 +1,56 @@
+{
+  "mode": "training",
+  "selected": [
+    "2025-09-10T20:18:26",
+    "2025-09-10T20:22:09",
+    "2025-09-10T20:22:51",
+    "2025-09-10T20:23:33",
+    "2025-09-10T20:24:15",
+    "2025-09-10T20:24:57",
+    "2025-09-10T20:25:39",
+    "2025-09-10T20:26:21",
+    "2025-09-10T20:27:03",
+    "2025-09-10T20:27:45",
+    "2025-09-10T20:28:27"
+  ],
+  "inputs": {
+    "docs/protocols/eme_chirp01.json": "1d438e8c8b4c64021d8bada0ef9137003c96acf48d8b237152369fc42a511aa9",
+    "docs/protocols/eme_chirp_sources01.json": "104aaa8f88a3d1bb63f1ac03f75545d40c5082436b222a6924efabd9572db078",
+    "data/eme/chirp/geometry.json": "9f7133172ca52ed397ac4f889f74bb892d596cc94ab1ce4ad2fc148547389c5f",
+    "docs/protocols/eme_geometry01.json": "1e76db927b2f2c36fadd14d4efc79bd3f7892b474f97fe10926add5447f2b5c7",
+    "eme_geometry/horizons.py": "b38c814a88c6578d449f674407b64f04368074cc362ae82fc2cb25866bc9310b",
+    "eme_bridge/replay.py": "ec7b51fc2f2770bfa93604b67a23c8f483e68c862846566bd89efd5c1be93624",
+    "eme_external/run.py": "4d49bca6a93e69fb0f6643208f8b79b2e717f256249196a5cc66209643fdcc61",
+    "eme_moments/experiment.py": "76ad9fbfc56be34202ff285ca4406d53579ad899376397fa23caebb83da68a6a",
+    "eme_chirp/__init__.py": "55e3def84b194747552678751fd5e9ffd498515634908b0ab5a955b4dfabde1f",
+    "eme_chirp/estimate.py": "029b150131433f39d4091a2fae57eefc1a077505c5d44f4608d110cba29e1023",
+    "eme_chirp/extract.py": "5558c2e33c59f2b568bc45eb4b64f7b806e27eba9caffb25469e1e83dfc7825b",
+    "eme_chirp/front.py": "93959f81f38d84d574f2f7d5a437863598f05b948ca4f7f122d44028f8f9fbb5",
+    "eme_chirp/geometry.py": "5c462a8c8ca99081fa28a75f2f4ea78fdbab641c6e65b643c04eb77ba3b08e60",
+    "eme_chirp/replay.py": "6451f09e801a2ec4d648bc85a26d62e33623b32dde9f07e516477629ba666721",
+    "eme_chirp/source.py": "86ffd9c7f0a8250a3e09c0c4306206f4bd36b410ab38df8754ade3a88c9a9a97",
+    "eme_stockert/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eme_stockert/acquire.py": "e29a9ab09ad530094b8a6cb7c7ecb200f469e8e723c525f8823285e8bb78439f",
+    "eme_stockert/archive.py": "5f0e0244d5b6eec846a0f22fa53da0610e804f9987d4e24a3f1280049feaaed6",
+    "eme_stockert/front.py": "85c54c843ad1b1424f9990bdb84abedecae0762a61de8092103536b56bedec71",
+    "eme_stockert/train.py": "01e7543c688c76b719caa575934d3c79a05b9bbf630f16593397966a50a2bb5b",
+    "eme_stockert/transfer.py": "2dd41fbd0549c83bbf7132474aa39f57fcdbb050d180885a36b6250144502af4",
+    "docs/protocols/eme_tracks01.json": "a48dfe6d619ba8b01178bbff6b0142167c01bfb1affb52c89fefa2f50bc13173",
+    "data/eme/chirp/extra_geometry.json": "219f2bbb28a96fc97dcddd42131cbb112bdff36b2fa7ba45de813f0d754842a9",
+    "eme_tracks/prepare.py": "399ecae965bea572c0903025c9915600ad8b260df1421d571b683d46b23a42e0"
+  },
+  "tx": {
+    "name": "tx_signals/zadoff-chu-fs250000-fzc50000-l1500007-q1201-30sec-1x.sigmf-meta",
+    "meta": {
+      "sha256": "c931d3cb943590dc9cfbf7a4241985c0b2740e057905620775ea3634b46323d5",
+      "bytes": 643
+    },
+    "data": {
+      "sha256": "bd7bc47428dcad2ba6e37029f76a75158c8b7fc25ef4d16a66028ed924c82604",
+      "bytes": 30000000
+    },
+    "capture": "2025-06-20T08:30:04.261806Z",
+    "max_error": 4.361758161981306e-05
+  },
+  "commit": "6ad8407f910bd4c15f7445674df725b6415ee4e0"
+}

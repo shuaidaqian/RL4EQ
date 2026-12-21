@@ -1,0 +1,29 @@
+{
+  "experiment": "eme_tracks_dev01",
+  "purpose": "retrospective_development",
+  "arms": [
+    "combine",
+    "hand",
+    "q2",
+    "track",
+    "product",
+    "delay"
+  ],
+  "replay": "eme_direct01",
+  "recordings": [
+    "11_32_25",
+    "11_32_40",
+    "11_32_56",
+    "11_33_09",
+    "11_33_25",
+    "11_30_02"
+  ],
+  "snrs": [
+    0,
+    5,
+    10,
+    15
+  ],
+  "frames": 1000,
+  "scope": "原始 BPSK 六段和旧实测复轨迹回放六段都已经用过。本轮重用旧回放每段第一份已归档波形，不复抽，不加阶跃。只用于开发。各臂同历史机制、导频、迭代次数和时间秩，先验不同。track 为实测复轨迹训练，product 为其边缘乘积，delay 为其时延边缘配固定高斯频谱。"
+}
