@@ -16588,6 +16588,30 @@
         "lock": "bb884dfdef90e7b3d8bebb282f0db8dde2623c2cf20c56e39a3cc74b34684085"
       },
       "completion_note": "六段实测复轨迹和十二次独立虚拟载荷的逐帧评分完成。"
+    },
+    {
+      "experiment": "eme_confidence_train01",
+      "purpose": "training",
+      "seeds": [
+        664001,
+        664002,
+        664003,
+        664004,
+        664005,
+        664006,
+        664007,
+        664008,
+        664009,
+        664010,
+        664011
+      ],
+      "status": "completed",
+      "details": {
+        "commit": "6c979e31158a5b98f69ee754953b38a7f27e9d93",
+        "protocol": "eme_confidence_train01.json",
+        "lock": "9d1012ac8c6563eeea1d10715eed03b1f43c1e6f302f56189996ca4ce61f519c"
+      },
+      "completion_note": "11 份训练用 BPSK 刺激已保存，后续拟合读取固定样本。"
     }
   ],
   "historical_reserved_ranges": [

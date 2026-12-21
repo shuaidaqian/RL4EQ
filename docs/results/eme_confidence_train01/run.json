@@ -1,0 +1,58 @@
+{
+  "plan": {
+    "experiment": "eme_confidence_train01",
+    "purpose": "training",
+    "trajectories": "eme_tracks_train01",
+    "rate": 50,
+    "acquisition": 5,
+    "frames": 1000,
+    "first": 50000,
+    "seeds": [
+      664001,
+      664002,
+      664003,
+      664004,
+      664005,
+      664006,
+      664007,
+      664008,
+      664009,
+      664010,
+      664011
+    ],
+    "snrs": [
+      0,
+      5,
+      10,
+      15
+    ],
+    "fit_indexes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "check_indexes": [
+      8,
+      9,
+      10
+    ],
+    "scope": "按 eme_tracks01 中 9 月 10 日的训练顺序，每段只生成一份独立 BPSK 与复噪声，同档同波形配对。前八段拟合校正量，末三段用于开发检查，基础先验已经看过全部 11 段。只允许离线评估器读回放复轨迹和发送数据标签，在线进程只用波形、导频、捕获估噪和站点几何。不得在此读取预留测试波形。"
+  },
+  "inputs": {
+    "docs/protocols/eme_confidence_train01.json": "d2ad4ff8ef2c6fb54f84ccca9ec523821c5475c76cac8cfd1bc462e50d77df4b",
+    "docs/results/eme_tracks_train01/summary.json": "84da6a82928a3bc8ced5c60c58a054626386fbd82b6b2008e7c8c51078426eda",
+    "docs/protocols/eme_tracks01.json": "454702efa6c47709442be500b67b2eaa5e9d471a2ce3e57a47996059ebe4ff9e",
+    "eme_confidence/inputs.py": "cb89d9944406add6bfd6d9f4c954ae19bec8b6cd3234bc54cf8ea5b8f2dcac22",
+    "eme_tracks/prepare.py": "2d5cc3d54fac23ecfac2c80f129b6bbd8c846b26f3cb9fc2541881d3ed1a26a8",
+    "eme_direct/run.py": "389ac76c01e18ec3fd7abe4ac2194304ca482e7bff99db57f3bdd6d14df9b469",
+    "eme_chirp/replay.py": "6451f09e801a2ec4d648bc85a26d62e33623b32dde9f07e516477629ba666721",
+    "eme_chirp/source.py": "86ffd9c7f0a8250a3e09c0c4306206f4bd36b410ab38df8754ade3a88c9a9a97",
+    "measured_eme/rates.py": "efe31e3c978d93d1680a6dacbeeff195721ba9ca8eaec95d5f2573b1d5834e31"
+  },
+  "commit": "6c979e31158a5b98f69ee754953b38a7f27e9d93"
+}
