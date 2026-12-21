@@ -1,0 +1,73 @@
+{
+  "commit": "60c89642b69c07915e547dbb4a236af7671b4e35",
+  "inputs": {
+    "scripts/benchmark_eme_fast.py": "0a9943099e20edd8bfc6af21a8ca903a223375615a142979afc0bfa3c71d3a40",
+    "lunar_fast/__init__.py": "bce342738b5bc7453acd7493ba3e3a692ea3b05c2b4b930e55cc7a374781d56f",
+    "lunar_fast/receiver.py": "082564acfd08a78a7b83f33151fe56db4b47be6bc8d46df4ee9015517319583e"
+  },
+  "session": "11_30_02",
+  "input": {
+    "receive_hash": "298f9750a0147c37726636b02bac2cb2e83597a22472afd50a470910153a8c05",
+    "pilot_hash": "a8198e29beab2e7d466a0e59388a8f063cc9d8e5cb98be2b945d1306f9d97b83",
+    "noise": 0.26915832607001355
+  },
+  "environment": {
+    "python": "3.12.7",
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "os": "Windows-10-10.0.19045-SP0",
+    "cpu": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1"
+    },
+    "binaries": {
+      "kernel.dll": "9219784bb9d5a9422d339c821407e0aed6d0d8ca91c7da6658cffd1f31b63b54",
+      "six.dll": "862a415dd697d3821cd6c27ad093245937b31f0d06b9e1d0b25537f4030899ec",
+      "mkl_rt.2.dll": "c12e83ca5e325b15f75242cf1d72e4258a96af09fd178ca5d1bb8e6f43fe47b7"
+    }
+  },
+  "rule": {
+    "centers": [
+      0.056170206458160496,
+      0.1252489193723998,
+      0.3428996303760257,
+      1.0298837119211242
+    ],
+    "alpha": [
+      0,
+      0,
+      0.5,
+      1
+    ],
+    "rounds": 2,
+    "training_errors": 524963,
+    "candidates": 45,
+    "damping": 0.5
+  },
+  "span": 7.894410843044621,
+  "warmup": 8,
+  "cases": {
+    "spectral": [
+      1e-05,
+      3,
+      2
+    ],
+    "two_two": [
+      0.01,
+      2,
+      2
+    ],
+    "one_two": [
+      0.01,
+      1,
+      2
+    ],
+    "one_one": [
+      0.01,
+      1,
+      1
+    ]
+  }
+}
