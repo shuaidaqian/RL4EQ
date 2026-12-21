@@ -1,0 +1,50 @@
+{
+  "commit": "c31dc9cb5562d873f0c75b46ba389f6182cbf6d3",
+  "plan": {
+    "experiment": "eme_pulse_dev02",
+    "purpose": "retrospective_development",
+    "arms": [
+      "track",
+      "pulse",
+      "fixed",
+      "q2",
+      "product",
+      "hand_adj",
+      "pulse_full",
+      "q2_full",
+      "product_full",
+      "hand_full",
+      "track_full",
+      "pulse_low",
+      "hand"
+    ],
+    "replay": "eme_direct01",
+    "recordings": [
+      "11_32_25",
+      "11_32_40",
+      "11_32_56",
+      "11_33_09",
+      "11_33_25",
+      "11_30_02"
+    ],
+    "snrs": [
+      0,
+      5,
+      10,
+      15
+    ],
+    "frames": 1000,
+    "scope": "相同六段原始录波与第一组旧复轨迹刺激，仅用于开发。track 保留原新表不加相关。pulse 从训练记录学习相邻相关，fixed 同表采用解析 1/4，q2、product、hand_adj 各配解析 1/4。默认回归历史强度 0.5，full 和 low 改为 1 和 0.25。均保持频率预测强度 0.5。 修正首轮名称冲突，另加无相邻相关的原始 hand 做逐帧归档校验。原 12 臂仅改名，无超参数变更。"
+  },
+  "inputs": {
+    "docs/protocols/eme_pulse_dev02.json": "d090493248d3b7671899cf9336c4353249b86ee0a55259cb5604a8d2620420fc",
+    "docs/results/eme_tracks_train01/spectrum.npz": "9a8cc8ea8929b9ba11fd88f3082f27be7549137e8df93d9e43a28093d82c3fbc",
+    "docs/results/eme_tracks_train01/training.json": "b15c64177551d42081dd7e5fdb17b4269f0a9dff8783830e0129abc24b295ce6",
+    "eme_tracks/train.py": "fa7cfb9a90e46fc90b74d7489756ddf39096f299735035f25058e81dbc50cac3",
+    "eme_tracks/develop.py": "c0821f6e13def25b352128cf5fd19c22c89432fcfa63fdc5b3e269597b5d81cf",
+    "scripts/replay_eme_pulse.py": "cd1f10d9a385349df86d202eda582c4d5fbabd58d98831afa4d31362f42f0e01",
+    "eme_pulse/__init__.py": "565b19ab03b9a2f5347de70e345a1003368c96b93a8270b77305d73e931a2b16",
+    "eme_pulse/develop.py": "739129c200c13b950542526162b8505f95ce11bfaaf3c9377fbd685adb8237da",
+    "eme_pulse/receiver.py": "da5f26019048a4e30e9543c1c6b54e9576be6d22aae0ef864dc80a167185d1da"
+  }
+}
