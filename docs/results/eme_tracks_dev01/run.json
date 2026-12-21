@@ -1,0 +1,39 @@
+{
+  "commit": "6f973b011f4cc5e9cd525d21b62920d1e8844e43",
+  "plan": {
+    "experiment": "eme_tracks_dev01",
+    "purpose": "retrospective_development",
+    "arms": [
+      "combine",
+      "hand",
+      "q2",
+      "track",
+      "product",
+      "delay"
+    ],
+    "replay": "eme_direct01",
+    "recordings": [
+      "11_32_25",
+      "11_32_40",
+      "11_32_56",
+      "11_33_09",
+      "11_33_25",
+      "11_30_02"
+    ],
+    "snrs": [
+      0,
+      5,
+      10,
+      15
+    ],
+    "frames": 1000,
+    "scope": "原始 BPSK 六段和旧实测复轨迹回放六段都已经用过。本轮重用旧回放每段第一份已归档波形，不复抽，不加阶跃。只用于开发。各臂同历史机制、导频、迭代次数和时间秩，先验不同。track 为实测复轨迹训练，product 为其边缘乘积，delay 为其时延边缘配固定高斯频谱。"
+  },
+  "inputs": {
+    "docs/protocols/eme_tracks_dev01.json": "1b99f944c87b3613ed1f2c16c0879cff78b0e4c279cb73aacf3d901dad712ad2",
+    "docs/results/eme_tracks_train01/spectrum.npz": "9a8cc8ea8929b9ba11fd88f3082f27be7549137e8df93d9e43a28093d82c3fbc",
+    "docs/results/eme_tracks_train01/training.json": "b15c64177551d42081dd7e5fdb17b4269f0a9dff8783830e0129abc24b295ce6",
+    "eme_tracks/train.py": "fa7cfb9a90e46fc90b74d7489756ddf39096f299735035f25058e81dbc50cac3",
+    "eme_tracks/develop.py": "c0821f6e13def25b352128cf5fd19c22c89432fcfa63fdc5b3e269597b5d81cf"
+  }
+}
