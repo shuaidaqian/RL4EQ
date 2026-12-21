@@ -1,0 +1,144 @@
+{
+  "experiment": "eme_validation01",
+  "purpose": "validation",
+  "trajectories": "eme_tracks_eval01",
+  "repeats": 2,
+  "seeds": [
+    665001,
+    665002,
+    665003,
+    665004,
+    665005,
+    665006,
+    665007,
+    665008,
+    665009,
+    665010,
+    665011,
+    665012,
+    665013,
+    665014,
+    665015,
+    665016,
+    665017,
+    665018,
+    665019,
+    665020,
+    665021,
+    665022,
+    665023,
+    665024
+  ],
+  "rate": 50,
+  "frames": 1000,
+  "acquisition": 5,
+  "first": 50000,
+  "snrs": [
+    0,
+    5,
+    10,
+    15
+  ],
+  "delta_hz": [
+    7,
+    -7
+  ],
+  "event_frame": 499,
+  "event_index": 512,
+  "after": 80,
+  "devices": {
+    "calibrated": [
+      "track",
+      "fit",
+      "both"
+    ],
+    "analytic": [
+      "hand",
+      "fit",
+      "both"
+    ],
+    "separable": [
+      "product",
+      "fit",
+      "both"
+    ],
+    "local": [
+      "track",
+      "fit",
+      "reset"
+    ],
+    "slow": [
+      "track",
+      "fit",
+      "tail"
+    ],
+    "post": [
+      "track",
+      "fit",
+      "post"
+    ],
+    "uncorrected": [
+      "track",
+      "zero",
+      "both"
+    ],
+    "uniform": [
+      "track",
+      "one",
+      "both"
+    ],
+    "maps": [
+      "maps",
+      "base",
+      "both"
+    ],
+    "old_hand": [
+      "hand",
+      "base",
+      "both"
+    ]
+  },
+  "linear": {
+    "calibrated": "without_ep",
+    "uncorrected": "original"
+  },
+  "shock": [
+    "calibrated",
+    "post"
+  ],
+  "comparisons": [
+    [
+      "history",
+      "local",
+      "calibrated",
+      "all"
+    ],
+    [
+      "edge",
+      "slow",
+      "calibrated",
+      "all"
+    ],
+    [
+      "algorithm",
+      "original",
+      "calibrated",
+      "all"
+    ],
+    [
+      "prior",
+      "analytic",
+      "calibrated",
+      "all"
+    ],
+    [
+      "frequency",
+      "post",
+      "calibrated",
+      "shock"
+    ]
+  ],
+  "scope": "按 eme_tracks01 中预留顺序，每段两组独立 BPSK 和复噪声。四档按位配对。前 2560 个已知符号估噪，每帧只交给接收机 1024 个同步复样本与 224 个导频。波形和判决提交以后评分。复轨迹提取检查及失效原样登记，不增删。目录标称时间不等于新观测日，实测信道估计与合成的载荷和噪声组成半实物回放。",
+  "primary": "五项配对差加四档 calibrated 自身首 5 帧减末 80 帧的差。全程自然波形，shock 为人工阶跃后首个完整帧起 15 帧。每段内两次刺激等权，配对差四档等权，先左减右。按 12 条预定复轨迹分别计方向，平局计未胜。检验零假设为在每条固定复轨迹上，独立载荷和噪声两次平均以后取得正差的概率均不超过一半。独立种子组下用 Binomial(12,0.5) 单侧上尾界并对九项 Holm 校正。仅在全体均值正、三天的逐日均值都正且 Holm 校正值小于 0.05 时记为方向获支持。不能外推到独立观测日期总体。附报其余拆解、逐日及 SNR、恢复与历史随时间变化，不用于替换方向。",
+  "boundary": "每段评分长度 20.48 秒，首段窗 102.4 ms、末段窗 1.6384 秒。人工阶跃于第 500 帧中点，正负各一次，独立重放前缀，含阶跃的帧不入 15 帧恢复主窗。各算法在线不见频移标签、真实噪声、真实信道或数据标签。"
+}
