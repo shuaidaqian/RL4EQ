@@ -1,0 +1,721 @@
+{
+  "base": "https://data.camras.nl/moon_radar_2026/",
+  "references": [
+    "tx_signals_eme/cw-20wpm-PI9RD-fs250000.sigmf-meta",
+    "tx_signals_eme/cw-30wpm-PI9RD-fs250000.sigmf-meta",
+    "tx_signals_eme/cw-45wpm-PI9RD-fs250000.sigmf-meta",
+    "tx_signals_eme/cw-fs250000-2.4sec-1x.sigmf-meta",
+    "tx_signals_eme/cw-fs250000-30sec-1x.sigmf-meta",
+    "tx_signals_eme/q65-30b-PI9RD_TEST-fs250000.sigmf-meta",
+    "tx_signals_eme/q65-60c-PI9RD_TEST-fs250000.sigmf-meta",
+    "tx_signals_eme/q65-120d-PI9RD_TEST-fs250000.sigmf-meta",
+    "tx_signals_eme/venus-mfsk4096-rs9-sp3-d4-30s-tx00.sigmf-meta",
+    "tx_signals_eme/venus-mfsk4096-rs9-sp3-d4-30s-tx01.sigmf-meta",
+    "tx_signals_eme/venus-mfsk4096-rs9-sp3-d4-30s-tx02.sigmf-meta",
+    "tx_signals_eme/venus-mfsk4096-rs9-sp3-d4-30s-tx03.sigmf-meta",
+    "tx_signals_eme/venus-mfsk4096-rs9-sp3-d4-30s-tx04.sigmf-meta",
+    "tx_signals_eme/venus-mfsk4096-rs9-sp3-d4-30s-tx05.sigmf-meta",
+    "tx_signals_eme/venus-mfsk4096-rs9-sp3-d4-259s-tx00.sigmf-meta",
+    "tx_signals_eme/venus-mfsk4096-rs9-sp3-d4-259s-tx01.sigmf-meta",
+    "tx_signals_eme/venus-mfsk4096-rs9-sp3-d4-259s-tx02.sigmf-meta",
+    "tx_signals_eme/venus-mfsk4096-rs9-sp3-d4-259s-tx03.sigmf-meta",
+    "tx_signals_eme/venus-mfsk4096-rs9-sp3-d4-259s-tx04.sigmf-meta",
+    "tx_signals_eme/venus-mfsk4096-rs9-sp3-d4-259s-tx05.sigmf-meta",
+    "tx_signals_eme/zadoff-chu-fs250000-fzc1000-l10000-q449-10sec-1x.sigmf-meta",
+    "tx_signals_eme/zadoff-chu-fs250000-fzc25000-l250000-q1531-10sec-24x.sigmf-meta",
+    "tx_signals_eme/zadoff-chu-fs250000-fzc25000-l375000-q677-15sec-2x.sigmf-meta",
+    "tx_signals_eme/zadoff-chu-fs250000-fzc25000-l750000-q1351-30sec-1x.sigmf-meta",
+    "tx_signals_eme/zadoff-chu-fs250000-fzc25000-l750000-q1351-30sec-4x.sigmf-meta",
+    "tx_signals_eme/zadoff-chu-fs250000-fzc25000-l750000-q1351-30sec-8x.sigmf-meta",
+    "tx_signals_eme/zadoff-chu-fs250000-fzc25000-l750000-q4591-30sec-1x.sigmf-meta",
+    "tx_signals_eme/zadoff-chu-fs250000-fzc50000-l1500000-q1351-30sec-1x.sigmf-meta",
+    "tx_signals_eme/zadoff-chu-fs250000-fzc50000-l1500000-q1351-30sec-4x.sigmf-meta",
+    "tx_signals_eme/zadoff-chu-fs250000-fzc50000-l1500000-q1351-30sec-8x.sigmf-meta",
+    "tx_signals_eme/zadoff-chu-fs250000-fzc50000-l3000000-q2707-60sec-2x.sigmf-meta",
+    "tx_signals_eme/zadoff-chu-fs250000-fzc50000-l3000000-q2707-60sec-4x.sigmf-meta",
+    "tx_signals_eme/zadoff-chu-fs250000-fzc125000-l15000000-q5407-120sec-1x.sigmf-meta",
+    "tx_signals_eme/zadoff-chu-fs250000-fzc125000-l15000000-q5407-120sec-2x.sigmf-meta"
+  ],
+  "records": [
+    {
+      "name": "2026-10-11/dwingeloo_moon_2026_10_11_09_24_58_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_11_09_24_58",
+      "sha256": "7681292b18b15f22d17bed6ae6347563eb51a5da2594978136d7d473c1458db1",
+      "description": "zadoff-chu-fs250000-fzc25000-l750000-q1351-30sec-1x.sigmf-meta",
+      "receivers": [
+        "2026-10-11/stockert_25m_moon_2026_10_11_09_24_58_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-11/stockert_25m_moon_2026_10_11_09_24_58_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-11/wsrt_moon_2026_10_11_09_24_58_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-11/wsrt_moon_2026_10_11_09_24_58_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-11/dwingeloo_moon_2026_10_11_09_27_04_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_11_09_27_04",
+      "sha256": "d603d4cf5cdb99300912c08632bf331c7cf2fc139d60c1c4602399f62af2d0fa",
+      "description": "zadoff-chu-fs250000-fzc25000-l750000-q1351-30sec-1x.sigmf-meta",
+      "receivers": [
+        "2026-10-11/stockert_25m_moon_2026_10_11_09_27_04_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-11/stockert_25m_moon_2026_10_11_09_27_04_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-11/wsrt_moon_2026_10_11_09_27_04_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-11/wsrt_moon_2026_10_11_09_27_04_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-11/dwingeloo_moon_2026_10_11_09_28_21_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_11_09_28_21",
+      "sha256": "55dd17b9d1cfb6d8837ce584dd5da11fbb3879212b587ab5dd0b74ee0038cf7d",
+      "description": "zadoff-chu-fs250000-fzc25000-l750000-q1351-30sec-1x.sigmf-meta",
+      "receivers": [
+        "2026-10-11/stockert_25m_moon_2026_10_11_09_28_21_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-11/stockert_25m_moon_2026_10_11_09_28_21_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-11/wsrt_moon_2026_10_11_09_28_21_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-11/wsrt_moon_2026_10_11_09_28_21_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-11/dwingeloo_moon_2026_10_11_09_35_24_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_11_09_35_24",
+      "sha256": "28e1935ea1d629c49791a7f1f54888283a3e3d0ffabd84acf7ac7b32cb6962a9",
+      "description": "zadoff-chu-fs250000-fzc25000-l750000-q1351-30sec-4x.sigmf-meta",
+      "receivers": [
+        "2026-10-11/stockert_25m_moon_2026_10_11_09_35_24_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-11/stockert_25m_moon_2026_10_11_09_35_24_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-11/wsrt_moon_2026_10_11_09_35_24_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-11/wsrt_moon_2026_10_11_09_35_24_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-11/dwingeloo_moon_2026_10_11_09_41_25_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_11_09_41_25",
+      "sha256": "709a18e8b62e4871893e37d45d1ffff1e6e48c2b43b3347e49e940bd5a8d834a",
+      "description": "zadoff-chu-fs250000-fzc25000-l750000-q1351-30sec-4x.sigmf-meta",
+      "receivers": [
+        "2026-10-11/stockert_25m_moon_2026_10_11_09_41_25_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-11/stockert_25m_moon_2026_10_11_09_41_25_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-11/wsrt_moon_2026_10_11_09_41_25_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-11/wsrt_moon_2026_10_11_09_41_25_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-11/dwingeloo_moon_2026_10_11_09_45_37_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_11_09_45_37",
+      "sha256": "4ef82aaf69a45b7f1ffdfb6b25310fc3e492fdf092adc5be7b53f9276d35b46c",
+      "description": "zadoff-chu-fs250000-fzc1000-l10000-q449-10sec-1x.sigmf-meta",
+      "receivers": [
+        "2026-10-11/stockert_25m_moon_2026_10_11_09_45_37_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-11/stockert_25m_moon_2026_10_11_09_45_37_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-11/wsrt_moon_2026_10_11_09_45_37_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-11/wsrt_moon_2026_10_11_09_45_37_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-11/dwingeloo_moon_2026_10_11_09_46_36_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_11_09_46_36",
+      "sha256": "3f6916ea9cff67838a167f4b234f7dcddf68944d51a0ea4fd363ffa2819b00f5",
+      "description": "zadoff-chu-fs250000-fzc25000-l750000-q1351-30sec-4x.sigmf-meta",
+      "receivers": [
+        "2026-10-11/stockert_25m_moon_2026_10_11_09_46_36_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-11/stockert_25m_moon_2026_10_11_09_46_36_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-11/wsrt_moon_2026_10_11_09_46_36_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-11/wsrt_moon_2026_10_11_09_46_36_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-11/dwingeloo_moon_2026_10_11_09_49_09_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_11_09_49_09",
+      "sha256": "27f45d87c8f317671995cb47bc0d836d1a101ece84450a342fd1e6c78649bf29",
+      "description": "zadoff-chu-fs250000-fzc50000-l1500000-q1351-30sec-1x.sigmf-meta",
+      "receivers": [
+        "2026-10-11/stockert_25m_moon_2026_10_11_09_49_09_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-11/stockert_25m_moon_2026_10_11_09_49_09_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-11/wsrt_moon_2026_10_11_09_49_09_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-11/wsrt_moon_2026_10_11_09_49_09_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-11/dwingeloo_moon_2026_10_11_09_49_57_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_11_09_49_57",
+      "sha256": "22ec6be065c72db40852c72ecd35270e92e6ec266515753454817633d777d622",
+      "description": "zadoff-chu-fs250000-fzc50000-l1500000-q1351-30sec-1x.sigmf-meta",
+      "receivers": [
+        "2026-10-11/stockert_25m_moon_2026_10_11_09_49_57_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-11/stockert_25m_moon_2026_10_11_09_49_57_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-11/wsrt_moon_2026_10_11_09_49_57_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-11/wsrt_moon_2026_10_11_09_49_57_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-11/dwingeloo_moon_2026_10_11_10_16_10_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_11_10_16_10",
+      "sha256": "5f89785652d8f54002258698991c188335d61d34fad2753e6f14f08ef070d49d",
+      "description": "zadoff-chu-fs250000-fzc25000-l750000-q1351-30sec-4x.sigmf-meta",
+      "receivers": [
+        "2026-10-11/stockert_25m_moon_2026_10_11_10_16_10_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-11/stockert_25m_moon_2026_10_11_10_16_10_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-11/wsrt_moon_2026_10_11_10_16_10_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-11/wsrt_moon_2026_10_11_10_16_10_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-11/dwingeloo_moon_2026_10_11_12_08_02_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_11_12_08_02",
+      "sha256": "b6b901ec6010ad23f7b396c301b632491ac5567d6e91e4b1ad112ac23532d833",
+      "description": "zadoff-chu-fs250000-fzc25000-l750000-q1351-30sec-1x.sigmf-meta;54;1791720483;moon",
+      "receivers": [
+        "2026-10-11/stockert_25m_moon_2026_10_11_12_08_02_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-11/stockert_25m_moon_2026_10_11_12_08_02_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-11/wsrt_moon_2026_10_11_12_08_02_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-11/wsrt_moon_2026_10_11_12_08_02_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-11/dwingeloo_moon_2026_10_11_12_09_19_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_11_12_09_19",
+      "sha256": "9958c8a5f36cd6222728d3a2ef09ba8b58e8693b26fff5ba2d67972d6c4b0b70",
+      "description": "zadoff-chu-fs250000-fzc25000-l750000-q1351-30sec-1x.sigmf-meta;54;1791720560;moon",
+      "receivers": [
+        "2026-10-11/stockert_25m_moon_2026_10_11_12_09_19_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-11/stockert_25m_moon_2026_10_11_12_09_19_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-11/wsrt_moon_2026_10_11_12_09_19_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-11/wsrt_moon_2026_10_11_12_09_19_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_18_01_59_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_18_01_59",
+      "sha256": "c59de58423f2c8940faac0a488d4d8b33f0d402569ff0a98fdf8c3a0f3694dc5",
+      "description": "cw-fs250000-10sec-1x.sigmf-meta;57;1792864920;moon",
+      "receivers": [
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_01_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_01_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_01_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_01_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_18_04_34_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_18_04_34",
+      "sha256": "8c93a50f812978a5ee13b90a0036672c9bbdc8f5deb2c6282ec5145053455747",
+      "description": "zadoff-chu-fs250000-fzc50000-l3000000-q2707-60sec-4x.sigmf-meta;57;1792865075;moon",
+      "receivers": [
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_04_34_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_04_34_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_04_34_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_04_34_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_18_10_59_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_18_10_59",
+      "sha256": "67990b06aab8f185bb1b2f8ece02fcc21582fc562f10fa472b55eb592b7817f7",
+      "description": "q65-30b-EVE2026RD-fs250000.sigmf-meta;57;1792865460;moon",
+      "receivers": [
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_10_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_10_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_10_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_10_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_18_11_59_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_18_11_59",
+      "sha256": "5c7bcfca2c52fe54f07ef45e5afadd3245c0ebbcebb8d4967638140dc49547ff",
+      "description": "q65-30b-EVE2026RD-fs250000.sigmf-meta;57;1792865520;moon",
+      "receivers": [
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_11_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_11_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_11_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_11_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_18_12_59_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_18_12_59",
+      "sha256": "4f605597bb8d15026dc92d041e963376e0b831ca03b60a6893a248f0fadc2eab",
+      "description": "q65-30b-EVE2026RD-fs250000.sigmf-meta;57;1792865580;moon",
+      "receivers": [
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_12_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_12_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_12_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_12_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_18_13_59_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_18_13_59",
+      "sha256": "36fc4368084c01343841d54045bce94a905abf8ef4bb1d6be53560764ef5a8eb",
+      "description": "q65-30b-EVE2026RD-fs250000.sigmf-meta;57;1792865640;moon",
+      "receivers": [
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_13_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_13_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_13_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_13_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_18_15_53_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_18_15_53",
+      "sha256": "4824bddf0c72e87a9f9ba34715abfbd7c2294b511c6a2ce524c3ab07be52cfd6",
+      "description": "zadoff-chu-fs250000-fzc50000-l3000000-q2707-60sec-4x.sigmf-meta;57;1792865754;moon",
+      "receivers": [
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_15_53_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_15_53_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_15_53_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_15_53_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_18_21_59_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_18_21_59",
+      "sha256": "489b7cb4083a516a1c40f9eb926baac898be9a621a7d6d4d94484d371ab3c093",
+      "description": "q65-60c-EVE2026RD-fs250000.sigmf-meta;57;1792866120;moon",
+      "receivers": [
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_21_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_21_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_21_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_21_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_18_23_59_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_18_23_59",
+      "sha256": "628eba7007c9da4c31385148c0f805a7ea83b2e09dda28ed0458a362671f68d9",
+      "description": "q65-60c-EVE2026RD-fs250000.sigmf-meta;57;1792866240;moon",
+      "receivers": [
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_23_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_23_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_23_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_23_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_18_25_59_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_18_25_59",
+      "sha256": "d1bce546938f8a2b95af6c8d0b2d1590e6dfc880356b530ad60e40067a347bb9",
+      "description": "q65-60c-EVE2026RD-fs250000.sigmf-meta;57;1792866360;moon",
+      "receivers": [
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_25_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_25_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_25_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_25_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_18_27_59_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_18_27_59",
+      "sha256": "39d03960abac32430dee098443a56337ff43ca3d4f553f128305642b99227cc4",
+      "description": "q65-60c-EVE2026RD-fs250000.sigmf-meta;57;1792866480;moon",
+      "receivers": [
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_27_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_27_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_27_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_27_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_18_30_42_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_18_30_42",
+      "sha256": "7282d558e80ec65a85228a3cb4ef3d9528765a1f38e3bdac437b46f1b407118d",
+      "description": "zadoff-chu-fs250000-fzc125000-l15000000-q5407-120sec-2x.sigmf-meta;57;1792866643;moon",
+      "receivers": [
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_30_42_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_30_42_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_30_42_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_30_42_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_18_44_42_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_18_44_42",
+      "sha256": "f652d0a79a69a5a826c4f9273b6a93f3eaf95f47bbe30d619dfdfeddef951ad9",
+      "description": "zadoff-chu-fs250000-fzc25000-l750000-q1351-30sec-8x.sigmf-meta;57;1792867483;moon",
+      "receivers": [
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_44_42_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_44_42_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_44_42_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_44_42_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_18_52_59_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_18_52_59",
+      "sha256": "2c16a17585a48e40ce220b6492304e23c749a578798144966e86a7766c1953cd",
+      "description": "q65-30b-EVE2026RD-fs250000.sigmf-meta;57;1792867980;moon",
+      "receivers": [
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_52_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_52_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_52_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_52_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_18_53_59_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_18_53_59",
+      "sha256": "ea0a22603b5c1416e3585a5d543ade4424bd1f404ef78bdb327eda547258ff9c",
+      "description": "q65-30b-EVE2026RD-fs250000.sigmf-meta;57;1792868040;moon",
+      "receivers": [
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_53_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_53_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_53_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_53_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_18_54_59_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_18_54_59",
+      "sha256": "bf185fa214c37799b14b60c2c6692a9794934697e128ced6e5cdfee76c2386f3",
+      "description": "q65-30b-EVE2026RD-fs250000.sigmf-meta;57;1792868100;moon",
+      "receivers": [
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_54_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_54_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_54_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_54_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_18_55_59_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_18_55_59",
+      "sha256": "339ad501ac25e05983ff8d281ac1bdc0da5204147c598400f85f80518a54e4f2",
+      "description": "q65-30b-EVE2026RD-fs250000.sigmf-meta;57;1792868160;moon",
+      "receivers": [
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_55_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_55_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_55_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_55_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_18_59_33_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_18_59_33",
+      "sha256": "0b473b12d03c5b887fbc732b54cf13534ceb6d018c48c63841f112d173beba03",
+      "description": "zadoff-chu-fs250000-fzc50000-l3000000-q2707-60sec-4x.sigmf-meta;57;1792868374;moon",
+      "receivers": [
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_59_33_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/stockert_moon_2026_10_24_18_59_33_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_59_33_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_18_59_33_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_19_12_33_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_19_12_33",
+      "sha256": "19477b2456893665024e5d3f9916e0ef7443b1e427ab94fd0041652e2864016e",
+      "description": "zadoff-chu-fs250000-fzc50000-l3000000-q2707-60sec-4x.sigmf-meta;57;1792869154;moon",
+      "receivers": [
+        "2026-10-24_eme/stockert_moon_2026_10_24_19_12_33_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/stockert_moon_2026_10_24_19_12_33_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_19_12_33_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_19_12_33_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_19_17_59_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_19_17_59",
+      "sha256": "7d09561d9139a1b54b024119a0b6f401516fd275ccd286977c0386b827c23b52",
+      "description": "q65-120d-EVE2026RD-fs250000.sigmf-meta;57;1792869480;moon",
+      "receivers": [
+        "2026-10-24_eme/stockert_moon_2026_10_24_19_17_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/stockert_moon_2026_10_24_19_17_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_19_17_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_19_17_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_19_19_59_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_19_19_59",
+      "sha256": "e747158d73692c57b53b3e0f089f74359011ce68982d75e04fbf91aa7f60c38d",
+      "description": "q65-120d-EVE2026RD-fs250000.sigmf-meta;57;1792869600;moon",
+      "receivers": [
+        "2026-10-24_eme/stockert_moon_2026_10_24_19_19_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/stockert_moon_2026_10_24_19_19_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_19_19_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_19_19_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_19_23_59_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_19_23_59",
+      "sha256": "30450a047760f258780f88ad59d56f56134929c7f32b97894a1f6aff5c822426",
+      "description": "q65-120d-EVE2026RD-fs250000.sigmf-meta;57;1792869840;moon",
+      "receivers": [
+        "2026-10-24_eme/stockert_moon_2026_10_24_19_23_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/stockert_moon_2026_10_24_19_23_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_19_23_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_19_23_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_19_27_32_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_19_27_32",
+      "sha256": "c370ca5974a5e8a4a419fad7fb887e023e596e86515a2197be63f3e2134fd46b",
+      "description": "zadoff-chu-fs250000-fzc125000-l15000000-q5407-120sec-2x.sigmf-meta;57;1792870053;moon",
+      "receivers": [
+        "2026-10-24_eme/stockert_moon_2026_10_24_19_27_32_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/stockert_moon_2026_10_24_19_27_32_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_19_27_32_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_19_27_32_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_19_39_49_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_19_39_49",
+      "sha256": "65defe8e67bedc4e22fa4646d4e0ac3320145bc4c99c07957ff58a8a835e0316",
+      "description": "zadoff-chu-fs250000-fzc25000-l750000-q1351-30sec-8x.sigmf-meta;57;1792870790;moon",
+      "receivers": [
+        "2026-10-24_eme/stockert_moon_2026_10_24_19_39_49_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/stockert_moon_2026_10_24_19_39_49_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_19_39_49_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_19_39_49_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_19_48_58_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_19_48_58",
+      "sha256": "63109f24348186083e7405b78c7a893031cbbee1c648ed514d023d505aeb5682",
+      "description": "zadoff-chu-fs250000-fzc50000-l3000000-q2707-60sec-4x.sigmf-meta;57;1792871339;moon",
+      "receivers": [
+        "2026-10-24_eme/stockert_moon_2026_10_24_19_48_58_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/stockert_moon_2026_10_24_19_48_58_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_19_48_58_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_19_48_58_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_19_58_00_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_19_58_00",
+      "sha256": "4857cc79a397b95136355fcb0c8a9867c0643355d2dfd160ea6edde2fa726489",
+      "description": "zadoff-chu-fs250000-fzc50000-l3000000-q2707-60sec-4x.sigmf-meta;57;1792871881;moon",
+      "receivers": [
+        "2026-10-24_eme/stockert_moon_2026_10_24_19_58_00_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/stockert_moon_2026_10_24_19_58_00_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_19_58_00_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_19_58_00_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_20_06_44_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_20_06_44",
+      "sha256": "849263127a798ea4c290c9a33fdca493f0fa9f22c33b5a572f08c78e91f6d5fa",
+      "description": "zadoff-chu-fs250000-fzc50000-l3000000-q2707-60sec-4x.sigmf-meta;57;1792872405;moon",
+      "receivers": [
+        "2026-10-24_eme/stockert_moon_2026_10_24_20_06_44_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/stockert_moon_2026_10_24_20_06_44_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_20_06_44_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_20_06_44_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_20_24_03_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_20_24_03",
+      "sha256": "07f6c19441715add056dce7ece114a1192f6fd0269780251ebdbd3ca2390c63b",
+      "description": "cw-fs250000-10sec-1x.sigmf-meta;57;1792873444;moon",
+      "receivers": [
+        "2026-10-24_eme/wsrt_moon_2026_10_24_20_24_03_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_20_24_03_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_20_26_57_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_20_26_57",
+      "sha256": "b17ca65cfdfac3d674d8bbae1cf6186e56f13eafe29b520bb3560d119917818f",
+      "description": "zadoff-chu-fs250000-fzc50000-l3000000-q2707-60sec-4x.sigmf-meta;57;1792873618;moon",
+      "receivers": [
+        "2026-10-24_eme/wsrt_moon_2026_10_24_20_26_57_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_20_26_57_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_20_35_05_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_20_35_05",
+      "sha256": "014e85be155c6f279bce24e325d13d291919cc649dba600dcf759105909f59c5",
+      "description": "zadoff-chu-fs250000-fzc125000-l15000000-q5407-120sec-2x.sigmf-meta;57;1792874106;moon",
+      "receivers": [
+        "2026-10-24_eme/wsrt_moon_2026_10_24_20_35_05_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_20_35_05_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_20_39_59_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_20_39_59",
+      "sha256": "94807bc3165f9ad74de4d6022dc2a6f2432544ae21cd36ec853227ac1d1f6542",
+      "description": "q65-30b-EVE2026RD-fs250000.sigmf-meta;57;1792874400;moon",
+      "receivers": [
+        "2026-10-24_eme/wsrt_moon_2026_10_24_20_39_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_20_39_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_20_40_59_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_20_40_59",
+      "sha256": "377920ef9c3848e51e8e39b1d8bea1eedaeced51f0b63612a21c1611dbb92439",
+      "description": "q65-30b-EVE2026RD-fs250000.sigmf-meta;57;1792874460;moon",
+      "receivers": [
+        "2026-10-24_eme/wsrt_moon_2026_10_24_20_40_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_20_40_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_20_41_59_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_20_41_59",
+      "sha256": "835ee0f018d0d6aaffe96738c59a53a1e6d7f450f24ace6ebfe1dd6da4f46190",
+      "description": "q65-30b-EVE2026RD-fs250000.sigmf-meta;57;1792874520;moon",
+      "receivers": [
+        "2026-10-24_eme/wsrt_moon_2026_10_24_20_41_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_20_41_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_20_42_59_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_20_42_59",
+      "sha256": "f8f30a611c8009af8994881d125ddfab1f8b37a08c93aedfd541e6c9d7eaddb6",
+      "description": "q65-30b-EVE2026RD-fs250000.sigmf-meta;57;1792874580;moon",
+      "receivers": [
+        "2026-10-24_eme/wsrt_moon_2026_10_24_20_42_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_20_42_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_20_44_59_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_20_44_59",
+      "sha256": "3163f26a6f9242f986f7d1ab2f9aba12c4da704eed3254566472a4b019bb0a98",
+      "description": "q65-30b-EVE2026RD-fs250000.sigmf-meta;57;1792874700;moon",
+      "receivers": [
+        "2026-10-24_eme/wsrt_moon_2026_10_24_20_44_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_20_44_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_20_45_59_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_20_45_59",
+      "sha256": "2a7e18f2626e4a891e1638b25285a2d2fc65975a42318ade41499517c5d569b8",
+      "description": "q65-30b-EVE2026RD-fs250000.sigmf-meta;57;1792874760;moon",
+      "receivers": [
+        "2026-10-24_eme/wsrt_moon_2026_10_24_20_45_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_20_45_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_20_48_45_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_20_48_45",
+      "sha256": "6dae83cf825a4ec6e77f50a91dc2778123851ce4d5941f20406359ef0f814c47",
+      "description": "zadoff-chu-fs250000-fzc25000-l750000-q1351-30sec-8x.sigmf-meta;57;1792874926;moon",
+      "receivers": [
+        "2026-10-24_eme/wsrt_moon_2026_10_24_20_48_45_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_20_48_45_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_20_56_50_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_20_56_50",
+      "sha256": "fb40d5131bbda4376b8d1bd4471b1a92142578791415351a4483b22c72f6d6d7",
+      "description": "zadoff-chu-fs250000-fzc50000-l3000000-q2707-60sec-4x.sigmf-meta;57;1792875411;moon",
+      "receivers": [
+        "2026-10-24_eme/wsrt_moon_2026_10_24_20_56_50_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_20_56_50_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_21_01_59_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_21_01_59",
+      "sha256": "14a823cbb4e4c3614059482eb92ca564b959cbb88baac4762361833d5c0d1e80",
+      "description": "q65-30b-EVE2026RD-fs250000.sigmf-meta;57;1792875720;moon",
+      "receivers": [
+        "2026-10-24_eme/wsrt_moon_2026_10_24_21_01_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_21_01_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_21_02_59_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_21_02_59",
+      "sha256": "7a76acd682d4a95ba9d4f7ff4197c65c95dad8e255c2fe107f17eebbfa6ac053",
+      "description": "q65-30b-EVE2026RD-fs250000.sigmf-meta;57;1792875780;moon",
+      "receivers": [
+        "2026-10-24_eme/wsrt_moon_2026_10_24_21_02_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_21_02_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_21_03_59_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_21_03_59",
+      "sha256": "1c85d3580c471d6a53c963cdbf531921c393f2b0e521139ec3a1861aaadcb7ed",
+      "description": "q65-30b-EVE2026RD-fs250000.sigmf-meta;57;1792875840;moon",
+      "receivers": [
+        "2026-10-24_eme/wsrt_moon_2026_10_24_21_03_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_21_03_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_21_04_55_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_21_04_55",
+      "sha256": "5eded157c4305c7a38de9825e24e867a880eba45528a974e4fa53e2d69de88ef",
+      "description": "zadoff-chu-fs250000-fzc50000-l3000000-q2707-60sec-4x.sigmf-meta;57;1792875896;moon",
+      "receivers": [
+        "2026-10-24_eme/wsrt_moon_2026_10_24_21_04_55_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_21_04_55_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_21_12_21_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_21_12_21",
+      "sha256": "103694d3ab5e26fdc52c9a9496519dbe152cb858420c22107194a78399e70be8",
+      "description": "zadoff-chu-fs250000-fzc50000-l3000000-q2707-60sec-4x.sigmf-meta;57;1792876342;moon",
+      "receivers": [
+        "2026-10-24_eme/wsrt_moon_2026_10_24_21_12_21_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_21_12_21_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_21_20_11_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_21_20_11",
+      "sha256": "d1852ffb0e877386a22a9ba9a5def3be24e2216f24cd475275495c6f28956266",
+      "description": "zadoff-chu-fs250000-fzc50000-l3000000-q2707-60sec-4x.sigmf-meta;57;1792876812;moon",
+      "receivers": [
+        "2026-10-24_eme/wsrt_moon_2026_10_24_21_20_11_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_21_20_11_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_21_24_48_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_21_24_48",
+      "sha256": "362d6e9dcd79e890606c632161d2dc2480b99c1bc1772025cdbf9041c3edfcc3",
+      "description": "zadoff-chu-fs250000-fzc125000-l15000000-q5407-120sec-2x.sigmf-meta;57;1792877089;moon",
+      "receivers": [
+        "2026-10-24_eme/wsrt_moon_2026_10_24_21_24_48_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_21_24_48_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_21_30_54_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_21_30_54",
+      "sha256": "13bf1c7efd6516346acc97028e1e671bcda03bab7c743080d06d7838cd34dbe8",
+      "description": "zadoff-chu-fs250000-fzc50000-l3000000-q2707-60sec-4x.sigmf-meta;57;1792877455;moon",
+      "receivers": [
+        "2026-10-24_eme/wsrt_moon_2026_10_24_21_30_54_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_21_30_54_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_moon_2026_10_24_21_37_58_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_21_37_58",
+      "sha256": "436a9af284f556d838741c84534b9a43e335d70c301a577da72e3c5182b7b5d9",
+      "description": "zadoff-chu-fs250000-fzc50000-l3000000-q2707-60sec-4x.sigmf-meta;57;1792877879;moon",
+      "receivers": [
+        "2026-10-24_eme/wsrt_moon_2026_10_24_21_37_58_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_moon_2026_10_24_21_37_58_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    },
+    {
+      "name": "2026-10-24_eme/dwingeloo_test_2026_10_24_17_44_59_1299.650MHz_0.25Msps_ci16_le.sigmf-meta",
+      "stamp": "2026_10_24_17_44_59",
+      "sha256": "f70be99127474f8f2242387fb46bbc444e406e7806c1f7ef499b2365d2fcdab7",
+      "description": "cw-fs250000-2sec-1x.sigmf-meta;40;1792863900;test",
+      "receivers": [
+        "2026-10-24_eme/stockert_test_2026_10_24_17_44_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/stockert_test_2026_10_24_17_44_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta",
+        "2026-10-24_eme/wsrt_test_2026_10_24_17_44_59_1299.650MHz_0.25Msps_ci16_le.chan0.sigmf-meta",
+        "2026-10-24_eme/wsrt_test_2026_10_24_17_44_59_1299.650MHz_0.25Msps_ci16_le.chan1.sigmf-meta"
+      ]
+    }
+  ]
+}
