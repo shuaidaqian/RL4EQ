@@ -1,0 +1,70 @@
+{
+  "commit": "234b7f506802d32b8ad95d2b19827f3d9bba1dfc",
+  "environment": {
+    "python": "3.12.7",
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "os": "Windows-10-10.0.19045-SP0",
+    "cpu": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1"
+    },
+    "binaries": {
+      "kernel.dll": "9219784bb9d5a9422d339c821407e0aed6d0d8ca91c7da6658cffd1f31b63b54",
+      "six.dll": "862a415dd697d3821cd6c27ad093245937b31f0d06b9e1d0b25537f4030899ec",
+      "mkl_rt.2.dll": "c12e83ca5e325b15f75242cf1d72e4258a96af09fd178ca5d1bb8e6f43fe47b7",
+      "frame.dll": "c5a6a20213a635d713b75f28c15f996d615bd5963ef3a6cff752ef6d6f4057cd"
+    }
+  },
+  "inputs": {
+    "docs/protocols/eme_cpu01.json": "769dd3ad38366bf58376f3e5d242dbd8a6500c1e3dad404ad5d03023d0704e7c",
+    "docs/results/eme_transition_real01/summary.json": "96771666898175ca7c6d4f8384c8a94686a4d180d6b578a9f98d5a73e66c3506",
+    "docs/results/eme_transition_real01/run.json": "9e902dd7995db552d45c48244c67af737cdf51b5e9a3e3468c24c783127a84df",
+    "docs/results/eme_transition_train01/receiver.npz": "48fea169ce3372eff9f4e9c35c6d7fbe4438007e006f937c862567c895a76859",
+    "eme_native/kernel.cpp": "b38eef284df6db6d2b1681bdb2bd707fa1715358a7e27d9cfd7045bcc627bff3",
+    "lunar_fast/receiver.py": "2584b7f9f926f1cabda7a6faf7d62f0651852b3c53b16a00f7682e0c14a2032a",
+    "lunar_transition/model.py": "d48adf386f50d9f2a30f7bc1ed3a351a33d19e094ade14e8a014621a957904c1",
+    "eme_stream/benchmark.py": "15acc4c33d30f5bc03721b2f4260ddf24546b51a2736f2c1be3bf2c119d67507",
+    "eme_transition/receiver.py": "3b1c3327b2c1d0f0f944889f713e8f7c79ee5e80ae868f53e24e4b418e27ca73",
+    "eme_transition/gaussian.py": "627cf436e5194e9737638405a6ce51c2cca6ccc8ac7ef4869d60f04ed7e41944",
+    "lunar_cpu/__init__.py": "e499dabea81097978ca6e02ab1773526a9c8141bcc919102671c059965f36cae",
+    "lunar_cpu/build.py": "af78e19bc48a92b350f5f413c833fa9e29cbec940f7c1b44399fd6d8c398bf66",
+    "lunar_cpu/core.py": "14db30193e740c918b150e65e4b84070e986de345ac857716dc1fc8bee1b4a8e",
+    "lunar_cpu/measure.py": "639871f70c185c93e9affb7ef60ae2858ae99a1851d2647d25df1c60628c76cc",
+    "lunar_cpu/receiver.py": "6f4ab494dc6dcc5f547564713c881531fb34a9c533f3be7df782aeb3b9a51311",
+    "lunar_cpu/frame.cpp": "76e47662a5c9ad070a0b11814b30965409af47d5e30e7a8e890c7223ec7109b0"
+  },
+  "plan": {
+    "experiment": "eme_cpu01",
+    "purpose": "development",
+    "cases": {
+      "reference": null,
+      "native": {},
+      "three": {
+        "steps": 3,
+        "rounds": 2,
+        "tol": 0.01,
+        "spectral": true
+      },
+      "two": {
+        "steps": 2,
+        "rounds": 2,
+        "tol": 0.01,
+        "spectral": true
+      },
+      "one": {
+        "steps": 1,
+        "rounds": 2,
+        "tol": 0.01,
+        "spectral": true
+      }
+    },
+    "long": "11_30_02",
+    "repeat": 3,
+    "warmup": 8,
+    "rate": 50,
+    "scope": "先在六段已用的 50 千符号每秒原始 BPSK 上做连续状态数值与误码开发比较。计时另行运行，不与其他研究计算并发，仅长录波，单线程。轮转方法顺序，各方案预热八帧后清空在线状态。每帧收齐时刻开始计时，报告纯 step、排队后响应时间和 20.48 ms 超时。计时重复不增加独立 BER 样本。求解失败不替换输入。"
+  }
+}
