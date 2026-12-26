@@ -16731,6 +16731,38 @@
         "lock": "72909dc312638c6a4d17409b207623c929342d4e68fefbde0d3e7b8ae86ee422"
       },
       "completion_note": "9 条跨年复轨迹条件下的配对载荷已归档。"
+    },
+    {
+      "experiment": "eme_transition_train01",
+      "purpose": "training",
+      "seeds": [
+        669001,
+        669002,
+        669003,
+        669004,
+        669005,
+        669006,
+        669007,
+        669008,
+        669009,
+        669010,
+        669011
+      ],
+      "status": "completed",
+      "details": {
+        "commit": "d4d096f2fa1f995ae754da4b03a75bdd68c144e5",
+        "inputs": {
+          "docs/protocols/eme_transition_train01.json": "31d9bef366709fc074103fd50cb7f1d56dda7e69156eb4ae3708cb37ea0b1e52",
+          "docs/results/eme_learned01/rule.json": "6faa6145c3a9331a5183fc90102b9b36bde594db79f1408cc53de3966a973793",
+          "docs/results/eme_tracks_train01/summary.json": "84da6a82928a3bc8ced5c60c58a054626386fbd82b6b2008e7c8c51078426eda",
+          "docs/protocols/eme_validation01.lock.json": "9c81d92f2092cf73214b22d549f6b451854ce76205c40535ab51f4381c616b2b",
+          "eme_transition/__init__.py": "949f9deb21580c5041597ed70ab8c13d29125216489c4468c0d8356f14c8665a",
+          "eme_transition/gaussian.py": "627cf436e5194e9737638405a6ce51c2cca6ccc8ac7ef4869d60f04ed7e41944",
+          "eme_transition/receiver.py": "3b1c3327b2c1d0f0f944889f713e8f7c79ee5e80ae868f53e24e4b418e27ca73",
+          "eme_transition/train.py": "248936bdcc702ecd3f9b45c6de57a97f3c2d086af9dc35fb84e4c910dbbc7900"
+        }
+      },
+      "completion_note": "配对载荷与单位噪声已归档，另行评分。"
     }
   ],
   "historical_reserved_ranges": [
