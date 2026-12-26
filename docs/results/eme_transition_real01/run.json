@@ -1,0 +1,82 @@
+{
+  "inputs": {
+    "docs/protocols/eme_transition_dev01.json": "4535be8af7897a7e6f76c83bef92fee89a75b7f1d4ab937012f757460ef1c6a4",
+    "docs/results/eme_transition_train01/summary.json": "fc914c5c52fad3591023277eceb20f147e2096aa549b74aa35c5fc38c2958c20",
+    "docs/protocols/eme_transition_train01.lock.json": "1834130dc7079c37f13aa7c6833c9a0a4b985d013c0a19b1e673b2cd3f587db5",
+    "docs/results/eme_learned01/rule.json": "6faa6145c3a9331a5183fc90102b9b36bde594db79f1408cc53de3966a973793",
+    "data/eme/october/geometry.json": "f99ecaadd583f9f48196a15adb2ab62d656f863419ba2804bbe5471b582f9325",
+    "docs/results/eme_october01/bank.json": "06dc04aa2de4fe28b1147bbb702140c9511dd7355cf35eff5743ccda9a9092e6",
+    "docs/results/eme_tracks_eval01/summary.json": "ba2426c39e8a20eb8e543cb5fbf79c979b08b3ffc43e9b73a715022f0671e8c5",
+    "eme_transition/benchmark.py": "7226d438832b259a30cf188a05bc3f71860507d74f7f640cc2e7811479e2307e",
+    "eme_transition/real.py": "8b50a78d28f8bb77a78602bd3d1973fa2e11362a4fcfadcbf1d1bf9da6ec5333",
+    "eme_stream/replay.py": "1863c651dbaa1869267181e7d8f9cb23c07906ac1aa53f0375984830e2358a96",
+    "docs/results/eme_calibrated_real01/run.json": "2a23cd5d9543b2bdbba2bd11c9fa5c502a2d80a6af1ad8bc85526da2f8524175",
+    "docs/results/eme_calibrated_real01/summary.json": "294746dd85b1a6ca95d50341f371462b106f7b7e332b936f7a1c019b25cef5f1",
+    "data/eme/camras/stockert.json": "3726023459e17c9cc292b2c7f417a3f87874a49be86d925ae27dd33446fa0883"
+  },
+  "arms": [
+    [
+      "track",
+      "shared"
+    ],
+    [
+      "track",
+      "edge"
+    ],
+    [
+      "track",
+      "edge_shared"
+    ],
+    [
+      "track",
+      "half"
+    ],
+    [
+      "hand",
+      "shared"
+    ],
+    [
+      "hand",
+      "individual"
+    ],
+    [
+      "product",
+      "shared"
+    ],
+    [
+      "track",
+      "reset"
+    ]
+  ],
+  "span": 7.894410843044621,
+  "policy": {
+    "discount": {
+      "track": [
+        0.5,
+        0.75,
+        0.75,
+        0.75
+      ],
+      "hand": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "shared": [
+        0.5,
+        0.5,
+        0.75,
+        0.75
+      ]
+    },
+    "centers": [
+      0.056170206458160496,
+      0.1252489193723998,
+      0.3428996303760257,
+      1.0298837119211242
+    ]
+  },
+  "purpose": "retrospective",
+  "commit": "8b472abd3d6906c4a45a34508b200efa7d63e638"
+}
