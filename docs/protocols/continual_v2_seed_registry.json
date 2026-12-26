@@ -17036,6 +17036,47 @@
         }
       },
       "completion_note": "长段载荷、复噪声和干净波形已归档，接收和评分另行运行。"
+    },
+    {
+      "experiment": "eme_switching01",
+      "purpose": "development",
+      "seeds": [
+        675001,
+        675002,
+        675003,
+        675004,
+        675005,
+        675006,
+        675007,
+        675008,
+        675009,
+        675010,
+        675011,
+        675012,
+        675013,
+        675014,
+        675015,
+        675016,
+        675017,
+        675018,
+        675019,
+        675020,
+        675021
+      ],
+      "status": "completed",
+      "details": {
+        "commit": "9dac901a9376db37e07f746cb243584a1f2ed1a8",
+        "inputs": {
+          "docs/protocols/eme_switching01.json": "dc9eabf510ff3dcc8fcf494ddeb60b9ef0bc0847d081fe4ff77d7c9399ff821c",
+          "docs/protocols/eme_change01.lock.json": "fbe598eca73cdd00b1428687b551c17ed2511495afef8e373a7a69a37039656e",
+          "docs/protocols/eme_recovery01.lock.json": "8c24df1c53452d50b3ce3bd4a5a437522d33cf225e0210d7725ecf95526a8486",
+          "docs/results/eme_change01/summary.json": "6bcbd9329420a4bf73383a23a838c2c2009cd06e594bdeafef421c50714f10c3",
+          "docs/results/eme_transition_train01/summary.json": "fc914c5c52fad3591023277eceb20f147e2096aa549b74aa35c5fc38c2958c20",
+          "docs/results/eme_learned01/rule.json": "6faa6145c3a9331a5183fc90102b9b36bde594db79f1408cc53de3966a973793",
+          "eme_switching/run.py": "7635e8159814dcb22cffdf07fbda779f28945292bd22484bcbf1de153df735a2"
+        }
+      },
+      "completion_note": "配对载荷与单位噪声已归档，另行评分。"
     }
   ],
   "historical_reserved_ranges": [
