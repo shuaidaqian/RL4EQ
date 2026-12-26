@@ -1,0 +1,31 @@
+{
+  "experiment": "eme_cpu01",
+  "purpose": "development",
+  "cases": {
+    "reference": null,
+    "native": {},
+    "three": {
+      "steps": 3,
+      "rounds": 2,
+      "tol": 0.01,
+      "spectral": true
+    },
+    "two": {
+      "steps": 2,
+      "rounds": 2,
+      "tol": 0.01,
+      "spectral": true
+    },
+    "one": {
+      "steps": 1,
+      "rounds": 2,
+      "tol": 0.01,
+      "spectral": true
+    }
+  },
+  "long": "11_30_02",
+  "repeat": 3,
+  "warmup": 8,
+  "rate": 50,
+  "scope": "先在六段已用的 50 千符号每秒原始 BPSK 上做连续状态数值与误码开发比较。计时另行运行，不与其他研究计算并发，仅长录波，单线程。轮转方法顺序，各方案预热八帧后清空在线状态。每帧收齐时刻开始计时，报告纯 step、排队后响应时间和 20.48 ms 超时。计时重复不增加独立 BER 样本。求解失败不替换输入。"
+}
