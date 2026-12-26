@@ -77,3 +77,30 @@ def test_fifty_consistent_with_original():
         got = a.step(rx, p)[0]
         ref = b.step(rx, p)[0]
         np.testing.assert_allclose(got, ref, atol=1e-8, rtol=1e-8)
+
+
+def test_transfer_results():
+    rows = read(run.OUT/"summary.json")
+    assert len(rows) == 31
+    failed = [k for k, r in rows.items() if r["status"] != "captured"]
+    assert failed == ["21_36_54_00"]
+    checks = {rate: [] for rate in (10, 20, 40)}
+    for name, row in rows.items():
+        if name in failed:
+            continue
+        dest = run.OUT/(name+".npz")
+        assert run.digest(dest) == row["sha256"]
+        assert row["last_search"] <= row["header_stop"]
+        with np.load(dest, allow_pickle=False) as f:
+            a = f["data"]
+            run.validate(a)
+            assert f["receive_hash"].item() == row["receive_hash"]
+            assert f["pilot_hash"].item() == row["pilot_hash"]
+            assert a.shape == (8, row["frames"])
+            assert np.array_equal(a["errors"].sum(1), row["errors"])
+            for key in ("ref_only", "arm_only"):
+                assert not a[key][[0, 1, 2, 3, 7], 0].any()
+        checks[row["rate"]].append(row)
+    for rate, expected in [(10, (22, 470, 2545)), (20, (1, 47, 238)), (40, (7, 672, 25745))]:
+        v = checks[rate]
+        assert (len(v), sum(r["frames"] for r in v), sum(r["errors"][0] for r in v)) == expected
