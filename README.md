@@ -1,5 +1,7 @@
 # 实测统计约束下的宽带地月地持续均衡
 
+**2026-12-26 [双系数持续均衡](docs/eme_transition_method.md)** · [模型文件与调用](lunar_transition/README.md) · [同日六段原始 BPSK](docs/results/eme_transition_real01/README.md)从 6.1216% 降至 5.6208% · [五日复轨迹开发比较](docs/results/eme_transition_dev01/README.md)从 5.4593% 降至 5.1490%。
+
 **2026-12-22 [跨年九段回放](docs/results/eme_october01/README.md)** · 同波形逐帧重置 6.7579%，持续均衡 5.5742%，同校准手设先验 5.6270%。实测复轨迹，合成载荷与噪声。
 
 [第四阶段进度与结论](docs/eme_phase4_review.md) · [接收机调用](lunar_fast/README.md) · 早期材料 [最新判断与结果索引](docs/eme_phase3_review.md) · [新增实测回放](docs/results/eme_zenodo_holdout02/README.md) · [频率分辨率确认](docs/results/eme_grid_confirm01/README.md) · [原生实现计时](docs/results/eme_native_dev01/README.md)
