@@ -16891,6 +16891,48 @@
         }
       },
       "completion_note": "配对载荷与单位噪声已归档，另行评分。"
+    },
+    {
+      "experiment": "eme_recovery01",
+      "purpose": "development",
+      "seeds": [
+        671001,
+        671002,
+        671003,
+        671004,
+        671005,
+        671006,
+        671007,
+        671008,
+        671009,
+        671010,
+        671011,
+        671012,
+        671013,
+        671014,
+        671015,
+        671016,
+        671017,
+        671018,
+        671019,
+        671020,
+        671021
+      ],
+      "status": "completed",
+      "details": {
+        "commit": "0261fc3f1a4d6dd0205c4fe0e656acb383ee732d",
+        "inputs": {
+          "docs/protocols/eme_recovery01.json": "f6347649ec9fc5ffeeec72a159a97f5fe7ec64e0e2c7b1e31a71c8d456f39870",
+          "docs/protocols/eme_transition_dev01.lock.json": "8f22da1a28c200a3bb7ec49943d1c8eaecf10a7c23eeebbd8397b8759062b6c2",
+          "docs/results/eme_transition_train01/summary.json": "fc914c5c52fad3591023277eceb20f147e2096aa549b74aa35c5fc38c2958c20",
+          "docs/results/eme_learned01/rule.json": "6faa6145c3a9331a5183fc90102b9b36bde594db79f1408cc53de3966a973793",
+          "eme_validation/analysis.py": "7ed5870e20da8ce6a25e882704d53b929640543f4426c8e72ff444455bd07975",
+          "eme_recovery/__init__.py": "688f3a014d91f8e1cc0164ee8d147c48cfeab700de8fa5d841cbdc267f608984",
+          "eme_recovery/analysis.py": "a849ba9b8f2768b99190991b96e53dfc8de770b9c0962713b7cbe71429a000e6",
+          "eme_recovery/run.py": "2359583c1714ca9e06b4ad00295043d36c89830cdb2717a396206fe2e4780d42"
+        }
+      },
+      "completion_note": "配对载荷与单位噪声已归档，另行评分。"
     }
   ],
   "historical_reserved_ranges": [
