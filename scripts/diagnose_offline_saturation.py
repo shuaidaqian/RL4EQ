@@ -36,7 +36,7 @@ from training.pilot_transfer import (
     frame_to_device,
     make_episode,
 )
-from training.windowed_discrete_ppo import _adapt_receiver_view
+from training.receiver_utils import _adapt_receiver_view
 
 
 def sha256_file(path: Path) -> str:

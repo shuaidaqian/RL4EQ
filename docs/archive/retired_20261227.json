@@ -1,0 +1,118 @@
+{
+  "commit": "05ec916e5fed863aeff8a8fe51d0534215e4027b",
+  "removed": {
+    "子空间开发与导频候选": {
+      "agent/detection_subspace.py": "8fab59637db2830abaa538994199ce8da7071adf",
+      "configs/audits/adaptability_long_anchor_v1.json": "71c2226dcc0b8b6e8aef4bc837f74180e6155cc7",
+      "configs/audits/detection_subspace_dimension_sweep_v1.json": "66c59d69a0cb2ee7e7d78f0855c18b760ff250f6",
+      "configs/audits/detection_subspace_long_v1.json": "d03613514c40d68de3d4259c76575510f25ddbd2",
+      "configs/audits/detection_subspace_long_v10_context_update_v1.json": "fb9eecd46ac98c4570c4e4e8a31dba61053008f7",
+      "configs/audits/detection_subspace_long_v11_smooth_ber_outer_v1.json": "b272df9c9858f91f7a543b4d30047059cb435c52",
+      "configs/audits/detection_subspace_long_v12_paired_online_gain_v1.json": "539b23619931d25c5556e7721ff406f966200f46",
+      "configs/audits/detection_subspace_long_v13_frozen_error_outer_v1.json": "7edb5c171b0d8a410e8fad24b52a511806b49802",
+      "configs/audits/detection_subspace_long_v14_dimension16_audit_v1.json": "5b52c270c8b3b9080e8852c9ab564c63884a7749",
+      "configs/audits/detection_subspace_long_v16_dim12_frozen_error_v1.json": "70c6c5dec8c720a278850419539dac9e8d305c03",
+      "configs/audits/detection_subspace_long_v17_dim12_gradient_transport_v1.json": "046bdcfd8992dfc3281a92c54b509f4ed9011a5a",
+      "configs/audits/detection_subspace_long_v18_dilated127_v1.json": "b665597235483598f6fbe6945e6dcdc9b505201e",
+      "configs/audits/detection_subspace_long_v19_dilated127_residual_v1.json": "80561e636908857599f0dc34f811f4902727beb5",
+      "configs/audits/detection_subspace_long_v20_pilot_context_adapter_v1.json": "96dde7dd226e3751b7ba476ba675401265fdda8c",
+      "configs/audits/detection_subspace_long_v21_pilot_context_history1_v1.json": "9d013e6313d8e73bfc30ddb6422a4baa3ea883fa",
+      "configs/audits/detection_subspace_long_v22_pilot_context_history1_crossseed_v1.json": "5af2d47e8f8f85dd3cb462f854584d400f09865b",
+      "configs/audits/detection_subspace_long_v23_gauss_newton_numerical_v1.json": "5c2c8fa73fd80045ebd36e819399d11ac105a434",
+      "configs/audits/detection_subspace_long_v24_gauss_newton_meta_v1.json": "82ed6f4368ea6ed3de2afc3138fa784a58964693",
+      "configs/audits/detection_subspace_long_v25_gauss_newton_online_gain_v1.json": "b6afd7e867eb5f01ab4f0d1c44715aebe40d7d7f",
+      "configs/audits/detection_subspace_long_v26_gauss_newton_proximal_audit_v1.json": "db841ad84623ac408c7e20f3b24b47a3d3875b34",
+      "configs/audits/detection_subspace_long_v27_gauss_newton_online_gain_proximal001_v1.json": "9339e6f1bda8fe48273c496aa878cd2ceead8937",
+      "configs/audits/detection_subspace_long_v2_reset_v1.json": "a0df9baec8477191c7f6a241d0a243940a8b7d2f",
+      "configs/audits/detection_subspace_long_v3_decay_v1.json": "2efaf6d22c6111b8fd82d34450a70ee5ab9321eb",
+      "configs/audits/detection_subspace_long_v4_tempered_adapt_v1.json": "a4ab1907b59ce24556def129aae67a6865df58e8",
+      "configs/audits/detection_subspace_long_v5_temporal_basis_v1.json": "040a3b153a13aa47db5c2647424f9cda33cab5d1",
+      "configs/audits/detection_subspace_long_v6_adapt_history8_v1.json": "34535abc0dccf88eb4313df021ec6af53a829b06",
+      "configs/audits/detection_subspace_long_v7_adapt_temperature2_v1.json": "0e9a5a1a757890db42080b302f94417194331ade",
+      "configs/audits/detection_subspace_long_v8_surrogate_gate_v1.json": "b13667ba130e53456c176314033df012afad8fcb",
+      "configs/audits/detection_subspace_long_v9_gradient_transport_v1.json": "9f396899d98efde522a8b2f73adaaf494839ebb3",
+      "configs/audits/pilot_validation_risk_gate_replacement_v1.json": "af060b908a8d0ea2e2e53b0b57324ae7b76295f2",
+      "configs/audits/pilot_validation_risk_gate_v1.json": "7c963ea7dc598d7d50fa3f576010ae1da79f508e",
+      "configs/audits/subspace_v27_checkpoint_replay_v1.json": "e376c2a7531d75570ced019001faa07dbe61f70d",
+      "evaluation/adaptability_audit.py": "0e1e1cef8519b6c1b37879ea157d88e4331b4b1e",
+      "evaluation/joint_pilot_state.py": "19121e1e180a49cfd43f379a7041dccd12b0f48e",
+      "evaluation/pilot_replay_protocol.py": "e1b918da9c374daa637d42cb9a2a370569260554",
+      "evaluation/subspace_development.py": "ed1565980c32b6e8ee9de432b2060d731abc60ec",
+      "training/deterministic_adaptation.py": "91b8a5849893c307ffc8d47a5023e5800474787f",
+      "training/pilot_gauss_newton.py": "60454cacec2807fe187f3e1a4a1440497c47782a",
+      "training/pilot_risk_gate.py": "0e1e44c4392f9f0aa3d53bd0e6437f597df4d41a",
+      "training/rank1_online.py": "34dbf7b115bc9c3e1b0b1a51a0bcd15c0d6bb03c",
+      "training/subspace_adaptation.py": "7099e3578d19cacc7d73022a9092a69aa31d3faa"
+    },
+    "旧策略及微调实验": {
+      "agent/discrete_safe_policy.py": "cdec4186b1eb9d0b9a44a7471ad1c842cf2983ba",
+      "agent/rl_modulator.py": "987a3279fdcd21f6bfaeedcd77d3cb74c3c62197",
+      "agent/safe_contextual_bandit.py": "c9bf76971468e3af4a8a0b480a735cefce44d88f",
+      "configs/diagnostics/eme_long_memory_v2_cfo_phase_light.json": "e6d9dea0bd272aed2d03bb0a74c5fd2cfdf278e3",
+      "configs/diagnostics/eme_long_memory_v2_cfo_phase_light_pilot_multiscale.json": "fad1b60522cc695c6cbd8fec2f5d385ed875741d",
+      "configs/diagnostics/eme_long_memory_v2_cfo_phase_light_rl_peft.json": "49c0640f0ffceef87a2918eec4c70e9fe048dc0b",
+      "configs/diagnostics/eme_long_memory_v2_cfo_phase_light_rl_peft_identity_control.json": "198076163d3132632b1bf0fef33be003afd0860e",
+      "configs/diagnostics/eme_long_memory_v2_cfo_phase_mid_pilot_peft.json": "b687dafe8f458d197664985c53ecb1e7e6124b50",
+      "configs/diagnostics/eme_long_memory_v2_gap120_input_affine.json": "83c0d8fdf2e213246bd6288fcc2e8c26df49f4af",
+      "configs/diagnostics/eme_long_memory_v2_gap120_logit_affine.json": "f3460da75b85838ff78efd309f181aac8ea8666e",
+      "configs/diagnostics/eme_long_memory_v2_gap120_peft.json": "c284aa843f76e8c66e3579f06b9d76296cfbdd51",
+      "configs/diagnostics/eme_long_memory_v2_gap30_peft.json": "c8c05a67f5a6e3767647057cf3781c3d04112dd0",
+      "configs/diagnostics/eme_long_memory_v2_phase_light_sgd.json": "e4ae1d2abd0d2713567338cfc00db32f62e75398",
+      "training/online_adaptation.py": "0e0f7a89d2829a6bca4766b7dcdc89ee92a51ee6",
+      "training/rl_modulated_online.py": "b543ed9c393011584201ac56099e845df1b6c8a8",
+      "training/windowed_discrete_ppo.py": "ee5bb2b73530ca132d1748b5ece3cafc045fc5cb"
+    },
+    "一阶相邻抽头近似": {
+      "eme_pulse/__init__.py": "8676de25c20d7e207ecac9c181c3876b0ee81f7b",
+      "eme_pulse/develop.py": "3faec36486b0240aa514245d09286d4a5114b68e",
+      "eme_pulse/receiver.py": "f2e19896a594dc5f5d21b811976c021be24851a1",
+      "scripts/replay_eme_pulse.py": "2479b2dcd2688f74ed84a56e11eeb2f13d43691b",
+      "tests/test_eme_pulse.py": "439ca10a67187140ffe71d712484ce70fa6bbd50"
+    }
+  },
+  "edited": {
+    "pretrain.py": "69b88a021295056d3e33119fa716e85139692dd1",
+    "evaluation/long_episode_diagnostics.py": "e3c41822bea4e87c30a775776f3e949bd594b323",
+    "evaluation/pilot_transfer.py": "e62698166fa91b63261065cdbd8ffb0aa308f2bb",
+    "evaluation/research_diagnostics.py": "7f26879a55fb37bc181645c910e1389deb962916",
+    "scripts/diagnose_offline_saturation.py": "ba26e83eac4708b5f9f94180819d18c33374f0d9",
+    "scripts/train_continual_offline.py": "2e104f352795caff4a7ced54e31c056bb74391cd",
+    "training/curriculum.py": "ca3ba96dd5ae1beef3388b073e68b893cc3e7743",
+    "training/pilot_transfer.py": "cbe5a97f5d632b508af8fe126a22ad22f48b30c7",
+    "docs/results/eme_pulse_dev02/README.md": "0767055be51930c4aa7a9ab4a2cd7add0aa644b8"
+  },
+  "preserved": {
+    "_load_model_config": {
+      "path": "training/rl_modulated_online.py",
+      "sha256": "da6a1882f08da76fe94e40820d4140030cb03b36041f748c1d0a4848bdac2d8f"
+    },
+    "_build_equalizer": {
+      "path": "training/rl_modulated_online.py",
+      "sha256": "473069e96de293376fa7bb07ae0e3754f2e805b0bdeee1f2bd97fd3638cd27bd"
+    },
+    "refine_logits_with_tail": {
+      "path": "training/windowed_discrete_ppo.py",
+      "sha256": "c9c09b189f8693745cd18d07b29047f34f895feb020a351c343ae1afcca68d05"
+    },
+    "_forward_model": {
+      "path": "training/windowed_discrete_ppo.py",
+      "sha256": "746f7d51d2777e8025584eadfafe7e28d17cd73d9fb3f200f4ec46c368db5894"
+    },
+    "should_accept_reward_guard": {
+      "path": "training/windowed_discrete_ppo.py",
+      "sha256": "7e02fd2c517bdc9d320cebfe1add76d228fb3edffe2352259ffa4418742a4c31"
+    },
+    "_adapt_receiver_view": {
+      "path": "training/windowed_discrete_ppo.py",
+      "sha256": "091786b8ef8b003fdf633d30e519c2c4cf51a5df2fafa2dc9219d7cf58571621"
+    },
+    "_pilot_signal_reconstruction_loss": {
+      "path": "training/online_adaptation.py",
+      "sha256": "d8a7a35a242225736168ac07dc1f3d6688df4c9d312e0f5579551c46caad99e8"
+    },
+    "_frame_lookahead_model_kwargs": {
+      "path": "training/online_adaptation.py",
+      "sha256": "148b3a581d7343a3177308d5e880c9f2d3fba9050a6d3800cf7515e35c20f30e"
+    }
+  }
+}

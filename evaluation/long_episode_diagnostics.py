@@ -19,7 +19,7 @@ from agent.cir_estimator import HybridCIREstimator, condition_from_cir, decision
 from baseline.block_equalizers import bit_error_rate
 from env.comm_env import CommEnvConfig, CommunicationEnvironment, ReceiverState
 from training.meta_training import _estimate_cir_from_known_frame
-from training.rl_modulated_online import _build_equalizer, _load_model_config
+from training.receiver_utils import _build_equalizer, _load_model_config
 
 
 def run_long_episode_diagnostic(

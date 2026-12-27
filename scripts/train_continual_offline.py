@@ -30,7 +30,7 @@ from training.continual_receiver import (
     ContinualReceiver, acquisition_transition_intervals, estimate_acquisition, receiver_frame,
 )
 from training.pilot_transfer import frame_to_device
-from training.rl_modulated_online import _build_equalizer
+from training.receiver_utils import _build_equalizer
 
 
 def fingerprint(path):

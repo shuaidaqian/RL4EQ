@@ -20,8 +20,7 @@ from training.pilot_transfer import (
     receiver_tasks, task_context, channel_state_reward_loss, frame_to_device, tail_from_logits,
     tail_update_mode,
 )
-from training.rl_modulated_online import _build_equalizer
-from training.windowed_discrete_ppo import should_accept_reward_guard
+from training.receiver_utils import _build_equalizer, should_accept_reward_guard
 from agent.unfolded_equalizer import UnfoldedConfig
 from evaluation.receiver_protocol import audit_lookahead_rows
 

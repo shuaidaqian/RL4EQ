@@ -723,7 +723,7 @@ def _pilot_signal_reconstruction_loss_for_diagnostic(
 ) -> torch.Tensor:
     """计算 phase_trend Adapter 校正后的 Adapt Pilot 复数重构误差。"""
 
-    from training.online_adaptation import _pilot_signal_reconstruction_loss
+    from training.receiver_utils import _pilot_signal_reconstruction_loss
 
     receiver_view = frame.receiver_view()
     device = next(model.parameters()).device

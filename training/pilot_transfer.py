@@ -30,8 +30,7 @@ from env.comm_env import CommunicationEnvironment
 from env.experiment_config import build_comm_env_config, validate_model_dimensions
 from env.frame_structure import Frame
 from training.checkpointing import save_checkpoint
-from training.online_adaptation import _pilot_signal_reconstruction_loss, _frame_lookahead_model_kwargs
-from training.windowed_discrete_ppo import _adapt_receiver_view
+from training.receiver_utils import _pilot_signal_reconstruction_loss, _frame_lookahead_model_kwargs, _adapt_receiver_view
 
 
 @dataclass(frozen=True)
@@ -530,7 +529,7 @@ def differentiable_online_trajectory(model, contexts, *, learning_rate, steps,
             raise ValueError("初始Adapt历史必须来自同一acquisition CIR/CFO会话。")
     base_all_losses, frozen_data_losses, online_data_losses = [], [], []
     step_records = []
-    from training.windowed_discrete_ppo import should_accept_reward_guard
+    from training.receiver_utils import should_accept_reward_guard
 
     for index, raw_context in enumerate(contexts):
         context = make_context(raw_context.frame, cir, cfo, tail, float(snr_db))

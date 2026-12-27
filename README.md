@@ -1,5 +1,16 @@
 # 实测统计约束下的宽带地月地持续均衡
 
+**研究已暂停 · 2026 年 12 月 27 日**　[研究目标、证据和目录导航](docs/eme_pause_20261227.md) · [清理清单](docs/archive/retired_20261227.json)
+
+第一优先级是离线训练适应信道、在线持续均衡。实时性暂缓。当前以[双系数状态传递](docs/eme_transition_method.md)为研究候选，恢复研究前先对齐离线学习、在线适应和成功标准。
+
+- [本轮七段连续万帧](docs/results/eme_long01/README.md)的后五千帧 BER，双系数 5.3585%，旧端点 5.6754%，逐帧重置 6.9749%。实测信道轨迹配合合成数据。
+- [原始 BPSK 回溯](docs/results/eme_transition_real01/README.md)与[三日 55 段实测轨迹回放](docs/results/eme_holdout01/README.md)分开解读。
+- [同谱预测对照](docs/results/eme_linear_fit01/README.md)已完成训练。跨日复核仍待对齐。
+
+<details>
+<summary>较早阶段的研究记录、历史命令和原判据</summary>
+
 **2026-12-26 [双系数持续均衡](docs/eme_transition_method.md)** · [模型文件与调用](lunar_transition/README.md) · [同日六段原始 BPSK](docs/results/eme_transition_real01/README.md)从 6.1216% 降至 5.6208% · [五日复轨迹开发比较](docs/results/eme_transition_dev01/README.md)从 5.4593% 降至 5.1490%。
 
 **2026-12-22 [跨年九段回放](docs/results/eme_october01/README.md)** · 同波形逐帧重置 6.7579%，持续均衡 5.5742%，同校准手设先验 5.6270%。实测复轨迹，合成载荷与噪声。
@@ -69,3 +80,5 @@ python scripts/diagnose_bayesian_cir.py --config configs/eme_long_memory_v2_onli
 - 成本 profile：模型前向 ≈400 ms、tail 独立前向 ≈400 ms、后验 ≈30 ms；tail 复用逐位一致，总耗时 ≈830→≈435 ms（4.2× 预算）；模型前向是剩余瓶颈，当前不实时。
 - 传统基线公平比较为 3×16 开发；Frozen/Bayes 四 SNR 显著优于 CFO+DD-Phase LMMSE/DFE-RLS；`SC-FDE-MMSE` 无相位补偿，仅作弱对照。
 - 确认集只运行一次；不得重测或换 seed。
+
+</details>

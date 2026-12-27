@@ -355,7 +355,7 @@ class CurriculumTrainer:
 
     def _step_loss(self, phase: CurriculumPhase, batch_size: int) -> torch.Tensor:
         from training.meta_training import estimate_acquisition_cir_for_profile
-        from training.windowed_discrete_ppo import refine_logits_with_tail
+        from training.receiver_utils import refine_logits_with_tail
 
         rx_iq_items = []
         bit_items = []
@@ -545,7 +545,7 @@ class CurriculumTrainer:
             latent_residual=_phase_feature_latent([phase_features], self.device),
         )
         with torch.no_grad():
-            from training.windowed_discrete_ppo import refine_logits_with_tail
+            from training.receiver_utils import refine_logits_with_tail
 
             logits = refine_logits_with_tail(
                 self.model,
@@ -828,7 +828,7 @@ class CurriculumTrainer:
                             confidence=torch.ones(1, device=self.device),
                             latent_residual=_phase_feature_latent([phase_features], self.device),
                         )
-                        from training.windowed_discrete_ppo import refine_logits_with_tail
+                        from training.receiver_utils import refine_logits_with_tail
 
                         logits = refine_logits_with_tail(
                             self.model,
