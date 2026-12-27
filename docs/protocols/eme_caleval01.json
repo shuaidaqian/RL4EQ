@@ -1,0 +1,153 @@
+{
+  "experiment": "eme_caleval01",
+  "purpose": "development",
+  "seeds": [
+    679101,
+    679102,
+    679103,
+    679104,
+    679105,
+    679106,
+    679107,
+    679108,
+    679109,
+    679110,
+    679111,
+    679112,
+    679113,
+    679114,
+    679115,
+    679116,
+    679117,
+    679118,
+    679119,
+    679120,
+    679121
+  ],
+  "groups": [
+    "eme_tracks_eval01",
+    "eme_october01"
+  ],
+  "first": 50000,
+  "acquisition": 5,
+  "frames": 768,
+  "snrs": [
+    0,
+    5,
+    10,
+    15
+  ],
+  "arms": [
+    [
+      "measured",
+      "fixed"
+    ],
+    [
+      "measured",
+      "alpha"
+    ],
+    [
+      "measured",
+      "beta"
+    ],
+    [
+      "measured",
+      "both"
+    ],
+    [
+      "measured",
+      "shared"
+    ],
+    [
+      "measured",
+      "half"
+    ],
+    [
+      "measured",
+      "unit"
+    ],
+    [
+      "ring",
+      "fixed"
+    ],
+    [
+      "ring",
+      "alpha"
+    ],
+    [
+      "ring",
+      "beta"
+    ],
+    [
+      "ring",
+      "both"
+    ],
+    [
+      "ring",
+      "shared"
+    ],
+    [
+      "ring",
+      "half"
+    ],
+    [
+      "ring",
+      "unit"
+    ],
+    [
+      "measured",
+      "published"
+    ]
+  ],
+  "comparisons": {
+    "m_fixed": [
+      0,
+      3
+    ],
+    "ring_fixed": [
+      7,
+      10
+    ],
+    "m_alpha": [
+      1,
+      3
+    ],
+    "m_beta": [
+      2,
+      3
+    ],
+    "ring_alpha": [
+      8,
+      10
+    ],
+    "ring_beta": [
+      9,
+      10
+    ],
+    "prior_matched": [
+      10,
+      3
+    ],
+    "prior_shared": [
+      11,
+      4
+    ],
+    "m_half": [
+      5,
+      3
+    ],
+    "ring_half": [
+      12,
+      10
+    ],
+    "full_vs_none": [
+      12,
+      3
+    ],
+    "published": [
+      14,
+      3
+    ]
+  },
+  "statistics": "五日 21 条已研究轨迹上新登记合成输入。每项先合并每条轨迹四档的全程误码差，方向为前者减后者。严格正为胜，平局未胜。在各段对独立刺激的严格胜率均不超过一半的联合原假设下，取单侧二项上界做 12 项 Holm 校正，要求校正后小于 0.05、总体和五个日均差同时为正。原始六段实录仅描述，检查原始主方法对齐。另列分日、分档结果与规则恰好重合的情形。两种先验固定半权与全权均无此次分档学习，实测先验仍来自训练日；指数时延均匀环固定 (0,0.5) 也沿用同一末级检测架构。按捕获估噪选择表项，不提供真实信噪比。"
+}

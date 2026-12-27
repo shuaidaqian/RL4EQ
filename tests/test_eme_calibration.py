@@ -1,35 +1,55 @@
-"""检验共享噪声分档的拟合边界、目标和异常处理。"""
+"""从遍历常数组合与独立单元最小损失检查离线策略。"""
+from itertools import product
+
 import numpy as np
 import pytest
 
-from eme_learned.calibrate import PLAN, centers, index, learn, read
+from eme_calibration.policy import choose,grid,fit,work
+from eme_calibration.run import FIT,RULE,read
 
 
-def test_noise_threshold_and_bounds():
-    ref = [1., 4., 16., 64.]
-    assert index(2., ref) == 0
-    np.testing.assert_array_equal(index([.2, 2., 2.1, 17., 101.], ref), [0, 0, 1, 2, 3])
+def test_honest_grid():
+    opts = grid(read(FIT))
+    assert len(opts)==12
+    cost = (np.arange(48).reshape(4,12)*29+5)%19
+    for kind in ("fixed","alpha","beta","both"):
+        selected = choose(cost,opts,kind)
+        def legal(ids):
+            a,b = zip(*(opts[i] for i in ids),strict=True)
+            return ((kind in ("alpha","both") or len(set(a))==1) and
+                    (kind in ("beta","both") or len(set(b))==1))
+        def total(ids):
+            return sum(cost[i,j] for i,j in enumerate(ids))
+        assert legal(selected)
+        assert total(selected)==min(total(ids) for ids in product(range(12),repeat=4) if legal(ids))
+        assert [opts[k] for k in choose(cost*0,opts,kind)]==[(0,.5)]*4
     with pytest.raises(ValueError):
-        index(np.nan, ref)
-    with pytest.raises(ValueError):
-        centers(np.ones((8, 4)))
+        choose(cost,opts,"unknown")
 
 
-def test_policy_and_partition():
-    cfg = read(PLAN)
-    src = dict(fit_indexes=list(range(8)), check_indexes=[8, 9, 10])
-    n = np.tile([1., .32, .12, .06], (11, 1))
-    e = np.full((11, 4, 2, 3, 3), 36)
-    d = np.ones((11, 4, 2, 3, 6))
-    for j, v in enumerate((2, 1, 1, 0)):
-        e[:, j, :, v, 1] = 1
-    rule, rows = learn(cfg, src, e, n, d)
-    assert rule["alpha"] == [0., .5, .5, 1.] and rule["rounds"] == 1
-    assert rule["candidates"] == 45 and rule["training_errors"] == 64
-    assert np.sum(rows["check"]["selected_errors"]) == 24
-    e[8:] = 0
-    n[8:] *= 10
-    assert learn(cfg, src, e, n, d)[0] == rule
-    e[:] = 12
-    tie = learn(cfg, src, e, n, d)[0]
-    assert tie["alpha"] == [0.]*4 and tie["rounds"] == 0
+def test_validation_never_selects():
+    p = read(FIT)
+    counts = (np.arange(11*4*24).reshape(11,4,24)*13+2)%17
+    noise = np.tile([.1,.3,.6,1.],(11,1))
+    a = fit(p,counts,noise,noise[0])
+    counts[8:] = 10000-counts[8:]
+    b = fit(p,counts,noise,noise[0])
+    assert a["cells"]==b["cells"]
+    for k in p["priors"]:
+        for method,r in a["rules"][k].items():
+            other = b["rules"][k][method]
+            assert all(other[v]==r[v] for v in ("alpha","beta"))
+            assert r["losses"][:8]==other["losses"][:8]
+            assert r["losses"][8:]!=other["losses"][8:]
+        for v in ("alpha","beta"):
+            assert a["rules"][k]["shared"][v]==a["rules"]["measured"]["shared"][v]
+
+
+def test_pair_of_extremes():
+    rule = read(RULE)
+    pilots = np.ones((2,224))
+    y = np.exp(.007j*np.arange(2048)**2).reshape(2,-1)
+    for model in ("measured","ring"):
+        for alpha,beta in [(0.,1.),(1.,.25)]:
+            bits,d = work((model,(alpha,)*4),12.,rule,.6,(beta,)*4,y,pilots)
+            assert bits.shape==(2,96) and (d["beta"]==beta).all()
