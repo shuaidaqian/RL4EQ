@@ -1,12 +1,12 @@
 # 实测统计约束下的宽带地月地持续均衡
 
-**研究已暂停 · 2026 年 12 月 27 日**　[研究目标、证据和目录导航](docs/eme_pause_20261227.md) · [清理清单](docs/archive/retired_20261227.json)
+**[研究目标与判据](docs/eme_alignment_20261227.md)**　[研究目标、证据和目录导航](docs/eme_pause_20261227.md) · [清理清单](docs/archive/retired_20261227.json)
 
-第一优先级是离线训练适应信道、在线持续均衡。实时性暂缓。当前以[双系数状态传递](docs/eme_transition_method.md)为研究候选，恢复研究前先对齐离线学习、在线适应和成功标准。
+第一优先级是离线训练适应信道、在线持续均衡。实时性暂缓。当前以[双系数状态传递](docs/eme_transition_method.md)为研究候选，重点检验相对冻结接收的收益、恢复能力与离线训练的独立贡献。
 
 - [本轮七段连续万帧](docs/results/eme_long01/README.md)的后五千帧 BER，双系数 5.3585%，旧端点 5.6754%，逐帧重置 6.9749%。实测信道轨迹配合合成数据。
 - [原始 BPSK 回溯](docs/results/eme_transition_real01/README.md)与[三日 55 段实测轨迹回放](docs/results/eme_holdout01/README.md)分开解读。
-- [同谱预测对照](docs/results/eme_linear_fit01/README.md)已完成训练。跨日复核仍待对齐。
+- [同谱预测对照](docs/results/eme_linear_fit01/README.md)已完成训练，[跨日对照](docs/protocols/eme_linear_eval01.json)与[频率重选](docs/protocols/eme_switching01.json)按原方案复核。
 
 <details>
 <summary>较早阶段的研究记录、历史命令和原判据</summary>
