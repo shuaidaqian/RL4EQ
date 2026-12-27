@@ -1,0 +1,99 @@
+{
+  "inputs": {
+    "docs/protocols/eme_linear_fit01.json": "1baaca31a6fc28e1eca90d4b0289af5ccd7db241e61f53669816cab808780f66",
+    "docs/protocols/eme_linear_eval01.json": "a4b5c48de4a3f6445b3ae2a77937938777099d0e8a588f25950d42f59f1c6be5",
+    "docs/protocols/eme_change01.lock.json": "fbe598eca73cdd00b1428687b551c17ed2511495afef8e373a7a69a37039656e",
+    "docs/protocols/eme_long_tune01.lock.json": "567b5b94fa7edd806c327117dc8be764aee964dd23a970a5a67545331eed7ce2",
+    "docs/protocols/eme_transition_dev01.lock.json": "8f22da1a28c200a3bb7ec49943d1c8eaecf10a7c23eeebbd8397b8759062b6c2",
+    "docs/results/eme_learned01/rule.json": "6faa6145c3a9331a5183fc90102b9b36bde594db79f1408cc53de3966a973793",
+    "docs/results/eme_transition_train01/summary.json": "fc914c5c52fad3591023277eceb20f147e2096aa549b74aa35c5fc38c2958c20",
+    "eme_recovery/analysis.py": "a849ba9b8f2768b99190991b96e53dfc8de770b9c0962713b7cbe71429a000e6",
+    "eme_validation/analysis.py": "7ed5870e20da8ce6a25e882704d53b929640543f4426c8e72ff444455bd07975",
+    "eme_transition/real.py": "8b50a78d28f8bb77a78602bd3d1973fa2e11362a4fcfadcbf1d1bf9da6ec5333",
+    "eme_stream/replay.py": "1863c651dbaa1869267181e7d8f9cb23c07906ac1aa53f0375984830e2358a96",
+    "docs/results/eme_transition_real01/run.json": "9e902dd7995db552d45c48244c67af737cdf51b5e9a3e3468c24c783127a84df",
+    "docs/results/eme_transition_real01/summary.json": "96771666898175ca7c6d4f8384c8a94686a4d180d6b578a9f98d5a73e66c3506",
+    "eme_linear/__init__.py": "770aa7af26df5b250e175a144d6742a93465947c23fc6c9ad341163b473cd3c4",
+    "eme_linear/receiver.py": "040041e005ffded2b588d58874210611f16d3a991d34b161769e328d374c5727",
+    "eme_linear/run.py": "aed5ec387f94cdead2ab2a7f844169062b1b6ef093750896f622c2570f760b13",
+    "docs/protocols/eme_linear_fit01.lock.json": "3df9be91c29db10605b6baf362046e261ef4e36fa5d872099d855d2c3b59b7de",
+    "docs/results/eme_linear_fit01/summary.json": "3f039058c98e9655c54a7a9d7c8e5a2970f0627917385d02ff5b9c9de3df9e3e"
+  },
+  "commit": "5aa92142e274159c7e5bb6423dc1cf45bf24e75e",
+  "settings": [
+    [
+      "posterior",
+      [
+        "joint",
+        [
+          0.5,
+          0.5,
+          0.75,
+          0.75
+        ]
+      ]
+    ],
+    [
+      "fixed",
+      [
+        "stationary",
+        [
+          0.5,
+          0.5,
+          0.75,
+          0.75
+        ]
+      ]
+    ],
+    [
+      "posterior",
+      [
+        "joint",
+        1.0
+      ]
+    ],
+    [
+      "fixed",
+      [
+        "stationary",
+        1.0
+      ]
+    ],
+    [
+      "posterior",
+      [
+        "joint",
+        [
+          0.5,
+          0.75,
+          0.75,
+          0.75
+        ]
+      ]
+    ],
+    [
+      "fixed",
+      [
+        "stationary",
+        [
+          0.5,
+          0.75,
+          0.75,
+          0.75
+        ]
+      ]
+    ],
+    [
+      "posterior",
+      [
+        "switching",
+        [
+          0.5,
+          0.5,
+          0.75,
+          0.75
+        ]
+      ]
+    ]
+  ]
+}
