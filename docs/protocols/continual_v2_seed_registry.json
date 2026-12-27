@@ -17169,6 +17169,59 @@
         }
       },
       "completion_note": "配对载荷与单位噪声已归档，另行评分。"
+    },
+    {
+      "experiment": "eme_age01",
+      "purpose": "development",
+      "seeds": [
+        677001,
+        677002,
+        677003,
+        677004,
+        677005,
+        677006,
+        677007,
+        677008,
+        677009,
+        677010,
+        677011,
+        677012,
+        677013,
+        677014,
+        677015,
+        677016,
+        677017,
+        677018,
+        677019,
+        677020,
+        677021
+      ],
+      "status": "completed",
+      "details": {
+        "commit": "2842890b9318248dc99636b2d0e88b0da4b908ea",
+        "inputs": {
+          "docs/protocols/eme_age01.json": "eafc6a957c510c6370812f26b4805d29ba57bf920a430f152ea29c1f14a8f07e",
+          "docs/protocols/eme_transition_dev01.lock.json": "8f22da1a28c200a3bb7ec49943d1c8eaecf10a7c23eeebbd8397b8759062b6c2",
+          "docs/results/eme_transition_train01/receiver.npz": "48fea169ce3372eff9f4e9c35c6d7fbe4438007e006f937c862567c895a76859",
+          "docs/results/eme_transition_train01/summary.json": "fc914c5c52fad3591023277eceb20f147e2096aa549b74aa35c5fc38c2958c20",
+          "lunar_transition/model.py": "d48adf386f50d9f2a30f7bc1ed3a351a33d19e094ade14e8a014621a957904c1",
+          "eme_recovery/analysis.py": "a849ba9b8f2768b99190991b96e53dfc8de770b9c0962713b7cbe71429a000e6",
+          "eme_validation/analysis.py": "7ed5870e20da8ce6a25e882704d53b929640543f4426c8e72ff444455bd07975",
+          "eme_direct/run.py": "389ac76c01e18ec3fd7abe4ac2194304ca482e7bff99db57f3bdd6d14df9b469",
+          "eme_transition/train.py": "248936bdcc702ecd3f9b45c6de57a97f3c2d086af9dc35fb84e4c910dbbc7900",
+          "eme_bridge/receiver.py": "0834442f39229c3df949218c7b6aa47ad0f94528a21f474b932b9b433855a552",
+          "eme_moments/receiver.py": "8bb52a527b9affdef9ea7ce8c656ffed7de925d8db5e5fa0e09406e9011c77e9",
+          "eme_native/frequency.py": "3ceae47eff6038c4c8e3291b33402f3d03999cc6b751650bc5816f445507dcc2",
+          "eme_predict/pilot.py": "efc12ef34076ba6a938eef0f13c5ff3590469184e7f9d216190db7f5391a3a16",
+          "measured_eme/calibrate.py": "7096e60b039279f811ad73645065e97e350b14b5b169cb07feb3f9e6bd9a8ffc",
+          "eme_soft/online.py": "5e2cbae0b6795d264c9a20cd715274ff2d473f394a251d26309edf6b71847263",
+          "eme_age/__init__.py": "6a0456ba288373fe622bcdec9168604fa44fd279e8fadc498bbf16c4070854c8",
+          "eme_age/run.py": "40e4285b2fb5d9901fc25f91e425af225796aec65bb6ce355a0b7b78b9b7c6f9",
+          "eme_age/analysis.py": "6a9f0ab995fee482635ee1d2438a41a2ed12f443890f9e296a3cf2f82341cc42",
+          "eme_age/receiver.py": "82eb24abefe362d38532ca4d854a2be3e5137e43d410f6c246920084879e537e"
+        }
+      },
+      "completion_note": "配对载荷与单位噪声已归档，另行评分。"
     }
   ],
   "historical_reserved_ranges": [
