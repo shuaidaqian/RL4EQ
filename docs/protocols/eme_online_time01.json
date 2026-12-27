@@ -1,0 +1,63 @@
+{
+  "experiment": "eme_online_time01",
+  "purpose": "engineering",
+  "rate_ksym_s": 50,
+  "frame": 1024,
+  "warmup": 16,
+  "recording": "11_30_02",
+  "frames": 1459,
+  "release": "lunar_online_20261227",
+  "settings": {
+    "two": [
+      "joint",
+      "two"
+    ],
+    "two_independent": [
+      "switching",
+      "two"
+    ],
+    "native": [
+      "joint",
+      "native"
+    ],
+    "native_independent": [
+      "switching",
+      "native"
+    ]
+  },
+  "order": [
+    [
+      "two",
+      "two_independent",
+      "native_independent",
+      "native"
+    ],
+    [
+      "two_independent",
+      "native",
+      "two",
+      "native_independent"
+    ],
+    [
+      "native",
+      "native_independent",
+      "two_independent",
+      "two"
+    ],
+    [
+      "native_independent",
+      "two",
+      "native",
+      "two_independent"
+    ]
+  ],
+  "long_stream": {
+    "name": "20261024T180434",
+    "snr": 5,
+    "arm": 9,
+    "mode": "two",
+    "frames": 10000
+  },
+  "scope": "比较固定接收包对应的仓库 Stream 接口。对最长一段已用 50 千符号每秒原始 BPSK 录波，四轮交错四配置。各配置在四个顺序位置各出现一次，每对不同配置以前后次序各相邻一次。另对万帧第一条 5 dB 实测轨迹合成回放运行一次主方法两步版。复用已登记输入，逐流核对打包测试和万帧已存判决摘要，不生成新随机刺激。每次先用同一输入前 16 帧预热，再清空接收状态，全部帧从头计入。",
+  "timing": "固定 OMP、MKL、OpenBLAS 单线程，无并行实验。波形和导频驻内存，逐帧计时覆盖 Stream.step，排除导入、粗同步、捕获、会话构造、预热和外部文件读写。计时用单调高分辨率时钟。帧间隔 20.48 毫秒，以先到先服务递推上帧积压，汇报单帧计算超期、排队后完成超期，另列允许多一、两帧缓冲时的超期数。所有轮次保留，不将串行回放推断为射频链路的硬实时保证。"
+}
