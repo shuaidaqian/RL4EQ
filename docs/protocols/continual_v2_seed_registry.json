@@ -17378,6 +17378,54 @@
         }
       },
       "completion_note": "配对载荷与单位噪声已归档，另行评分。"
+    },
+    {
+      "experiment": "eme_caleval01",
+      "purpose": "development",
+      "seeds": [
+        679101,
+        679102,
+        679103,
+        679104,
+        679105,
+        679106,
+        679107,
+        679108,
+        679109,
+        679110,
+        679111,
+        679112,
+        679113,
+        679114,
+        679115,
+        679116,
+        679117,
+        679118,
+        679119,
+        679120,
+        679121
+      ],
+      "status": "completed",
+      "details": {
+        "commit": "6876aed3542fd12c069f8b327a3c660472c84c90",
+        "inputs": {
+          "docs/protocols/eme_calfit01.json": "2b11c6b96086057b46cc2975188af1aa8f544778e1c43f6b7ab133d7befe65f4",
+          "docs/protocols/eme_caleval01.json": "8b55fd435eb0c07c40291a0532598053cfcf6c2d940ebb55f2ab6c9b73b9c0ee",
+          "docs/protocols/eme_age01.lock.json": "6712a1a86fe23c0c4659b082f836760d3819f7a68ef756ef53ec5e7ca5fb331c",
+          "docs/protocols/eme_long_tune01.lock.json": "567b5b94fa7edd806c327117dc8be764aee964dd23a970a5a67545331eed7ce2",
+          "docs/results/eme_learned01/rule.json": "6faa6145c3a9331a5183fc90102b9b36bde594db79f1408cc53de3966a973793",
+          "eme_holdout/controls.py": "9f567aaa71fdbb8c92a67e0ceee9ce2ebd25d96106b49a58a8e577c4789c5cc7",
+          "eme_transition/real.py": "8b50a78d28f8bb77a78602bd3d1973fa2e11362a4fcfadcbf1d1bf9da6ec5333",
+          "docs/results/eme_transition_real01/summary.json": "96771666898175ca7c6d4f8384c8a94686a4d180d6b578a9f98d5a73e66c3506",
+          "docs/results/eme_transition_real01/run.json": "9e902dd7995db552d45c48244c67af737cdf51b5e9a3e3468c24c783127a84df",
+          "eme_calibration/__init__.py": "4afc3ac526458d3a7425770215f551d5d0a6fdff426c24adb7b011129d10000a",
+          "eme_calibration/policy.py": "d1d0cbf6fee17857972fb6adff5209a76f3017d4b57e9b0d9fb5623bdade0d85",
+          "eme_calibration/run.py": "fb05d8697d5c6631d29c653c3aed797d00e338ecda011ea0f2079b846879be55",
+          "docs/protocols/eme_calfit01.lock.json": "4ffb534355bdf08178a82601a6cecca2f941bb87388e4a9d968bd8c04d384969",
+          "docs/results/eme_calfit01/summary.json": "ba4d2b3c353cdd8b8b8a5889037fa9422dc4d37424167a27a01476c3fae0de06"
+        }
+      },
+      "completion_note": "配对载荷与单位噪声已归档，另行评分。"
     }
   ],
   "historical_reserved_ranges": [
