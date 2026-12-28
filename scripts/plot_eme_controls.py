@@ -89,10 +89,10 @@ def linear():
 
 if __name__=="__main__":
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("folder",choices=("eme_age01","eme_age55","eme_linear_eval01","eme_switching01"))
+    cli.add_argument("folder",choices=("eme_age01","eme_age55","eme_integrated01","eme_linear_eval01","eme_switching01"))
     setup()
     name = cli.parse_args().folder
-    if name.startswith("eme_age"):
+    if name.startswith("eme_age") or name=="eme_integrated01":
         ages(name)
     elif name=="eme_linear_eval01":
         linear()

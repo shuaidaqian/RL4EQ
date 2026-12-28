@@ -77,13 +77,13 @@ def table(path,s):
                 ok = "是" if r["supported"] else "否"
                 md.append(f'| {label} · {db} | {r["mean_bits"]:+.5f} | {r["mean_abs_bits"]:.5f} | '
                           f'{r["sensitivity"]["0.5"]} | {r["hits"]} | {r["sensitivity"]["2"]} | {r["holm"]:.6g} | {ok} |')
-        md.extend(["","命中数分母均为 55。只检验少于一位的主尺度，其余阈值作描述。"
+        md.extend(["",f"命中数分母均为 {n}。只检验少于一位的主尺度，其余阈值作描述。"
                    "分日期的均差和命中数可在统计汇总的 secondary 中核对。"])
     (path/"tables.md").write_text("\n".join(md)+"\n",encoding="utf8")
 
 
 if __name__=="__main__":
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("folder",choices=["eme_age01","eme_age55"])
+    p.add_argument("folder",choices=["eme_age01","eme_age55","eme_integrated01"])
     path = ROOT/p.parse_args().folder
     table(path,read(path))
