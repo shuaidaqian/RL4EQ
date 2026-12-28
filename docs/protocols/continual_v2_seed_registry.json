@@ -17688,6 +17688,33 @@
         }
       },
       "completion_note": "配对载荷与单位噪声已归档，另行评分。"
+    },
+    {
+      "experiment": "eme_integrated_long01",
+      "purpose": "development",
+      "seeds": [
+        681101,
+        681102,
+        681103,
+        681104,
+        681105,
+        681106,
+        681107
+      ],
+      "status": "completed",
+      "details": {
+        "commit": "69a35ce3a5c4c3e1e307e9f686094ccb5efed26c",
+        "inputs": {
+          "docs/protocols/eme_integrated_long01.json": "05ead886d761028f6d1340009a51186d396e3c8f95428c406c4779965b6b0697",
+          "docs/protocols/eme_integrated01.lock.json": "f57939721c5faa96ba51c726237cdc46ade33f0f2bf0e35b7a66ea6b9734c941",
+          "docs/protocols/eme_long01.score.lock.json": "334df8f4a8dff570536dab104dd141887bdd52087648367951efcb4cce0643b3",
+          "docs/results/eme_long01/bank.json": "89d35617cdef0790b7c74094fc97ab1bcd33d924e4216aa78667ea3d45644e29",
+          "eme_integrated/long_run.py": "7089f2a8446f2b9a8145e7eead247a44423dc97c24358f069fa37f49ca770499",
+          "eme_chirp/replay.py": "6451f09e801a2ec4d648bc85a26d62e33623b32dde9f07e516477629ba666721",
+          "eme_recovery/analysis.py": "a849ba9b8f2768b99190991b96e53dfc8de770b9c0962713b7cbe71429a000e6"
+        }
+      },
+      "completion_note": "七段连续接收的输入摘要已固定"
     }
   ],
   "historical_reserved_ranges": [
