@@ -42,16 +42,16 @@ def records(name):
     return p,s,np.stack(data)
 
 
-def verify(s,diffs):
-    dates = np.array([k[:8] for k in s["rows"]])
-    assert len(set(dates))==5 and set(diffs)==set(s["tests"])
+def verify(s,diffs,groups=None,key="by_date",count=5):
+    dates = np.array([k[:8] for k in s["rows"]] if groups is None else groups)
+    assert len(set(dates))==count and set(diffs)==set(s["tests"])
     raw = {}
     for k,delta in diffs.items():
         r = s["tests"][k]
         equal(r["per_track"],delta)
         equal(r["difference"],np.mean(delta))
         for day in set(dates):
-            equal(r["by_date"][day],np.mean(delta[dates==day]))
+            equal(r[key][day],np.mean(delta[dates==day]))
         w = int((delta>0).sum())
         assert r["wins"]==w and r["ties"]==int((delta==0).sum())
         raw[k] = sum(comb(len(delta),j) for j in range(w,len(delta)+1))/2**len(delta)
@@ -61,7 +61,7 @@ def verify(s,diffs):
         bound = min(1.,max(bound,(len(raw)-j)*raw[k]))
         r = s["tests"][k]
         assert r["holm"]==bound
-        assert r["supported"]==(bound<.05 and r["difference"]>0 and min(r["by_date"].values())>0)
+        assert r["supported"]==(bound<.05 and r["difference"]>0 and min(r[key].values())>0)
 
 
 def test_linear_eval():

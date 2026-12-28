@@ -2,7 +2,7 @@
 
 **在与原时延功率结构匹配的仿真中，保留训练日的条件频谱而给接收器提供 100 径的时延功率先验，BER 从 7.22832% 降到 4.67759%。** 四种展宽各六次独立会话。所有六组接收器的校准、历史折扣与末级检测相同。
 
-[第一研究点的论文](https://jeit.ac.cn/en/article/doi/10.11999/JEIT251028) · [已有表格](../continual_v2_physical_mapping_20261119/audit.json) · [本实验协议](../../protocols/eme_modelcase01.json) · [逐会话摘要](summary.json) · [实现](../../../eme_modelcase/channel.py)
+[第一研究点的论文](https://jeit.ac.cn/en/article/doi/10.11999/JEIT251028) · [已有表格](../continual_v2_physical_mapping_20261119/audit.json) · [本实验协议](../../protocols/eme_modelcase01.json) · [分组表](tables.md) · [逐会话摘要](summary.json) · [实现](../../../eme_modelcase/channel.py)
 
 | 接收版本 | 全程 BER |
 |---|---:|
@@ -27,5 +27,6 @@
 
 ```powershell
 python -m eme_modelcase.run audit
-python -m pytest -q -p no:cacheprovider tests/test_eme_modelcase.py
+python scripts/report_eme_modelcase.py
+python -m pytest -q -p no:cacheprovider tests/test_eme_modelcase.py tests/test_eme_modelcase_archive.py
 ```

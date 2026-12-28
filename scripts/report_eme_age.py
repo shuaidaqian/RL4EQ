@@ -9,7 +9,7 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[1]/"docs/results"
 LEVELS = [0,5,10,15]
 NAMES = dict(own="同刻自身改善",growth="冻结优势增长",late="长历史冻结优势",
-             channel="长历史信道历史增量",natural="自然首尾改善")
+             channel="长历史相对每帧重估的增量",natural="自然首尾改善")
 
 
 def read(folder):
