@@ -34,7 +34,7 @@ def recording(base, session, arms):
     np.save(base/"known.npy",known,allow_pickle=False)
     digests = {}
     for mode in arms:
-        rows = predict(base,base,mode,span,meta["noise"],f"obs_{mode}.npy")
+        rows = predict(base,base,mode,span,meta["noise"],f"obs_{session}_{mode}.npy")
         if (len(rows)!=len(waves) or not np.array_equal(rows["bits"],rows["soft"]>0)
                 or not np.isfinite(rows["soft"]).all() or not np.isfinite(rows["residual"]).all()
                 or rows["residual"].max()>1.05e-5):
