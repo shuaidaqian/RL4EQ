@@ -1,6 +1,6 @@
 # 实测约束下的宽带 EME 离线学习与在线持续均衡
 
-**当前入口**　[目标与判据](eme_alignment_20261227.md) ·　[暂停记录与目录导航](eme_pause_20261227.md) · [万帧结果](results/eme_long01/README.md)
+**当前入口**　[论文主线与证据边界](eme_phase5_review.md) · [离线与在线复现](eme_pr_reproduction.md) · [判据](eme_alignment_20261227.md) · [目录导航](eme_pause_20261227.md) · [校准百径万帧](results/eme_integrated_long01/README.md)
 
 [第三阶段判断与结果索引](eme_phase3_review.md) · [双站统计约束评测](results/eme_sep16_confirm01/README.md) · [12 月 16 日历史交接](eme_pause_20261216.md)
 

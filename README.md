@@ -1,15 +1,22 @@
 # 实测统计约束下的宽带地月地持续均衡
 
-**[研究目标与判据](docs/eme_alignment_20261227.md)**　[研究目标、证据和目录导航](docs/eme_pause_20261227.md) · [清理清单](docs/archive/retired_20261227.json)
+[研究点二结论与论文主线](docs/eme_phase5_review.md) · [离线复建与结果复算](docs/eme_pr_reproduction.md) · [独立接收包](releases/README.md) · [在线用法](lunar_pr/README.md) · [数据来源与路线](docs/eme_measured_route.md)
 
-第一优先级是离线训练适应信道、在线持续均衡。实时性暂缓。当前以[双系数状态传递](docs/eme_transition_method.md)为研究候选，重点检验相对冻结接收的收益、恢复能力与离线训练的独立贡献。
+研究目标是**离线训练适应信道，在线持续均衡**。已有月面反射模型提供百径功率参考，公开实测统计用于接收端校准。在线按帧更新公共频率、复信道后验、均衡参数和软尾部。主场景为 50 千符号每秒单载波 BPSK。实时性单列。
 
-- [本轮七段连续万帧](docs/results/eme_long01/README.md)的后五千帧 BER，双系数 5.3585%，旧端点 5.6754%，逐帧重置 6.9749%。实测信道轨迹配合合成数据。
-- [原始 BPSK 回溯](docs/results/eme_transition_real01/README.md)与[三日 55 段实测轨迹回放](docs/results/eme_holdout01/README.md)分开解读。
-- [同谱预测对照](docs/results/eme_linear_fit01/README.md)已完成训练，[跨日对照](docs/protocols/eme_linear_eval01.json)与[频率重选](docs/protocols/eme_switching01.json)按原方案复核。
+- [离线归因](docs/results/eme_projection01/README.md)在同样的更新规则下，校准百径 PR 相对等矩指数 UR 在 76 个实测复轨迹时段均改善。轨迹回放的 BPSK 与噪声为合成。
+- [六段原始发射](docs/results/eme_integrated_real01/README.md)的按位 BER 分别为持续 5.61972%、冻结 9.20075%、逐帧重估 9.09898%。六段来自同一天。
+- [相同目标帧](docs/results/eme_integrated01/README.md)四档的相对冻结优势随历史增长。[七段连续万帧](docs/results/eme_integrated_long01/README.md)后半维持优势，绝对误码的自然早晚改善未获七段支持。
+- [变化与恢复](docs/results/eme_integrated_change01/README.md)分开评价频率、相位、幅度与路径变化。[集中误码诊断](docs/results/eme_event_replay01/README.md)保留了导致日期反向的尾段。
+
+[目标与判据](docs/eme_alignment_20261227.md) · [阶段目录导航](docs/eme_pause_20261227.md) · [清理清单](docs/archive/retired_20261227.json)
 
 <details>
 <summary>较早阶段的研究记录、历史命令和原判据</summary>
+
+- [完整实测谱七段连续万帧](docs/results/eme_long01/README.md)的后五千帧 BER，双系数 5.3585%，旧端点 5.6754%，逐帧重置 6.9749%。实测信道轨迹配合合成数据。
+- [原始 BPSK 回溯](docs/results/eme_transition_real01/README.md)与[三日 55 段实测轨迹回放](docs/results/eme_holdout01/README.md)分开解读。
+- [同谱预测对照](docs/results/eme_linear_fit01/README.md)已完成训练，[跨日对照](docs/protocols/eme_linear_eval01.json)与[频率重选](docs/protocols/eme_switching01.json)按原方案复核。
 
 **2026-12-26 [双系数持续均衡](docs/eme_transition_method.md)** · [模型文件与调用](lunar_transition/README.md) · [同日六段原始 BPSK](docs/results/eme_transition_real01/README.md)从 6.1216% 降至 5.6208% · [五日复轨迹开发比较](docs/results/eme_transition_dev01/README.md)从 5.4593% 降至 5.1490%。
 
