@@ -80,7 +80,7 @@ class Unit:
         return "\n\n".join(pieces)+"\n"
 
 
-def collect():
+def collect(entries=WHOLE):
     units = {}
     def unit(name):
         if name not in units:
@@ -124,7 +124,7 @@ def collect():
             if isinstance(inner,(ast.Import,ast.ImportFrom)):
                 follow(u,inner)
 
-    for mod in WHOLE:
+    for mod in entries:
         m = unit(mod)
         for n in m.nodes:
             if isinstance(n,(ast.Import,ast.ImportFrom)):
@@ -132,31 +132,32 @@ def collect():
     return units
 
 
-def contents():
+def contents(entries=WHOLE, sources=SOURCES, receiver="lunar_online", weights=WEIGHTS, model="receiver.npz"):
     files,inputs = {},{}
-    for mod,u in sorted(collect().items()):
+    for mod,u in sorted(collect(entries).items()):
         rel = u.path.relative_to(ROOT).as_posix()
         inputs[rel] = sha256(u.source.encode()).hexdigest()
-        text = u.source if mod in WHOLE else u.text()
+        text = u.source if mod in entries else u.text()
         compile(text,rel,"exec")
         files[rel] = text.encode()
         files.setdefault(mod.split(".")[0]+"/__init__.py",b"")
-    for rel in SOURCES:
+    for rel in sources:
         files[rel] = (ROOT/rel).read_text(encoding="utf8").encode()
-    files["lunar_online/receiver.npz"] = WEIGHTS.read_bytes()
-    files["README.md"] = (ROOT/"lunar_online/README.md").read_text(encoding="utf8").encode()
+    files[f"{receiver}/{model}"] = weights.read_bytes()
+    files["README.md"] = (ROOT/receiver/"README.md").read_text(encoding="utf8").encode()
     files["requirements.txt"] = b"numpy==2.1.3\nscipy==1.15.3\n"
     contents = {n:sha256(v).hexdigest() for n,v in sorted(files.items())}
     files["manifest.json"] = (json.dumps(dict(inputs=inputs,files=contents),indent=2)+"\n").encode()
     return files
 
 
-def package(dest):
-    files = contents()
+def package(dest, files=None, date=(2026,12,27)):
+    if files is None:
+        files = contents()
     dest.parent.mkdir(parents=True,exist_ok=True)
     with ZipFile(dest,"x",compression=ZIP_DEFLATED) as arc:
         for name,body in sorted(files.items()):
-            info = ZipInfo(name,date_time=(2026,12,27,0,0,0))
+            info = ZipInfo(name,date_time=(*date,0,0,0))
             info.external_attr = 0o100644<<16
             arc.writestr(info,body,compress_type=ZIP_DEFLATED,compresslevel=9)
     print(len(files),dest.stat().st_size,sha256(dest.read_bytes()).hexdigest())
