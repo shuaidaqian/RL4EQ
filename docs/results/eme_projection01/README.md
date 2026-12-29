@@ -4,6 +4,8 @@
 
 [两项统计量和八种先验](../eme_projection_fit01/README.md) · [全部分组与比较](tables.md) · [原始 BPSK](../eme_projection_real01/README.md) · [预设问题](../../protocols/eme_projection01.json) · [计数复核](../../../tests/test_eme_projection_archive.py)
 
+![三种接收先验的功率分配与同段误码差](paired.png)
+
 ## 分清物理形状和接收侧学习的作用
 
 | 先验 | A 组 21 段 BER | B 组 55 段 BER | 六段原始 BPSK 按位 BER |
