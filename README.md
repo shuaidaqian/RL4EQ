@@ -8,6 +8,7 @@
 - [六段原始发射](docs/results/eme_integrated_real01/README.md)的按位 BER 分别为持续 5.61972%、冻结 9.20075%、逐帧重估 9.09898%。六段来自同一天。
 - [相同目标帧](docs/results/eme_integrated01/README.md)四档的相对冻结优势随历史增长。[七段连续万帧](docs/results/eme_integrated_long01/README.md)后半维持优势，绝对误码的自然早晚改善未获七段支持。
 - [变化与恢复](docs/results/eme_integrated_change01/README.md)分开评价频率、相位、幅度与路径变化。[集中误码诊断](docs/results/eme_event_replay01/README.md)保留了导致日期反向的尾段。
+- [按需幅度校正](docs/results/eme_gain_guard01/README.md)记录原始实发代价。[连续 32 次变化](docs/results/eme_gain_stream01/README.md)在七段不重启的接收中对照净误码差与恢复后的判决差异。
 
 [目标与判据](docs/eme_alignment_20261227.md) · [阶段目录导航](docs/eme_pause_20261227.md) · [清理清单](docs/archive/retired_20261227.json)
 

@@ -28,6 +28,29 @@ python -m pytest -q -p no:cacheprovider tests/test_lunar_pr.py tests/test_eme_pr
 3. 当前帧到齐后用导频更新频率分布，在双系数近似下预测复信道和不确定度，再结合软判决做当帧回归与检测。成功后才向下一帧传递状态。见[条件回归](eme_transition_method.md)和[接收端调用示例](../lunar_pr/README.md)。
 4. 主方法 J 采用相邻帧联合模型。S 允许前后两帧频率不同。SP 在 S 上增加预测证据判别。比较三种方法时保持 PR、输入和捕获估噪相同。文件接口按帧保存 768 位硬判决、软值和当前诊断，供外部评分。每帧信号时长 20.48 毫秒，算法的帧内观察延迟与实际处理耗时分开衡量。
 
+### 可选的幅度校正对照
+
+独立发布包提供 J、S、SP。复现[按需导频分支](results/eme_gain_guard01/README.md)需在完整研究仓库根目录运行。以下用 `span_hz` 表示几何全宽，`noise` 表示归一化后的复噪声线性功率，`frames` 依次给出本段每帧的复样本与 224 个实数正负一导频。
+
+```python
+from eme_gain.guard import Guarded
+from eme_gain.guard_input import FIT, PARAM
+from eme_gain.receiver import projection
+from eme_integrated.run import PR
+from eme_transition.train import read
+
+rx = Guarded(projection(PR, span_hz), noise, read(PARAM)["log_rms"], read(FIT)["limits"])
+for samples, pilots in frames:
+    z, info = rx.step(samples, pilots)
+    used_correction = info["active"]
+```
+
+同一段内只构造一次接收机。每帧都推进两路历史，开关只选择输出。`used_correction` 为真表示此帧使用了导频校正分支。更换独立发射时按新段的捕获参数重新构造。仅核验已有开关记录及[混合变化逐位结果](results/eme_gain_stream01/README.md)时可执行
+
+```powershell
+python -m pytest -q -p no:cacheprovider tests/test_eme_gain_guard_archive.py tests/test_eme_gain_stream_archive.py
+```
+
 ## 3　从保存的判决复算已有证据
 
 归档的 `wrong` 是按位异或后每 8 个数据位打包成一字节的记录，一帧 96 字节。测试先核对来源与摘要，再独立解包、按方案合并和核对方向。以下步骤不会重抽载荷或噪声。完整的 `audit` 和 `check-real` 还会核对版本或来源，需要保留相应研究工作区。轻量部署包可以单独接收，不能代替研究归档。
