@@ -1,5 +1,9 @@
 # 实测统计约束下的宽带地月地持续均衡
 
+**分支 `eme-neural-prior-abc`**　[五轮 A、B、C 对照与结论](docs/eme_abc/README.md) · [离线交互页](docs/eme_abc/compare.html) · [可读总图](docs/eme_abc/summary.png) · [计数和 BER](docs/eme_abc/summary.csv) · [按帧调用与归档复核](docs/eme_abc/reproduce.md)
+
+在原有 PR-J 持续跟踪上，按帧使用邻近复抽头做校正比单次修正捕获功率更值得研究。仿射校正可获得大部分收益。仿真预训练尚未稳定超过同样预算的实测直训。以上是本分支的实验结论，下面保留原分支的历史研究入口。
+
 [论文创新点与章节方案（待对齐）](docs/eme_paper/README.md) · [研究点二结论与论文主线](docs/eme_phase5_review.md) · [离线复建与结果复算](docs/eme_pr_reproduction.md) · [独立接收包](releases/README.md) · [在线用法](lunar_pr/README.md) · [数据来源与路线](docs/eme_measured_route.md)
 
 研究目标是**离线训练适应信道，在线持续均衡**。已有月面反射模型提供百径功率参考，公开实测统计用于接收端校准。在线按帧更新公共频率、复信道后验、均衡参数和软尾部。主场景为 50 千符号每秒单载波 BPSK。实时性单列。
