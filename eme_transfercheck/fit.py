@@ -78,9 +78,9 @@ def fit_all():
            ROOT/"eme_neural/fit.py", ROOT/"eme_neural/feature.py",
            ROOT/"eme_transfercheck/fit.py",ROOT/"eme_transfercheck/common.py"]
     hs=hashes(files)
-    for path in files:
-        if path.name in source:
-            check(hs[path.relative_to(ROOT).as_posix()]==source[path.name],"第二轮参数改变")
+    for path in (STUDY,FIT,SECOND/"training.json",ROOT/"eme_neural/fit.py",
+                 ROOT/"eme_neural/feature.py"):
+        check(hs[path.relative_to(ROOT).as_posix()]==source[path.name],"第二轮参数改变")
     check((dev,str(torch.__version__))==(source["device"],source["torch"]),"训练设备改变")
     lock=OUT/"fit.lock.json"
     if lock.exists():
