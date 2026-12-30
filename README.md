@@ -1,6 +1,6 @@
 # 实测统计约束下的宽带地月地持续均衡
 
-[研究点二结论与论文主线](docs/eme_phase5_review.md) · [离线复建与结果复算](docs/eme_pr_reproduction.md) · [独立接收包](releases/README.md) · [在线用法](lunar_pr/README.md) · [数据来源与路线](docs/eme_measured_route.md)
+[论文创新点与章节方案（待对齐）](docs/eme_paper/README.md) · [研究点二结论与论文主线](docs/eme_phase5_review.md) · [离线复建与结果复算](docs/eme_pr_reproduction.md) · [独立接收包](releases/README.md) · [在线用法](lunar_pr/README.md) · [数据来源与路线](docs/eme_measured_route.md)
 
 研究目标是**离线训练适应信道，在线持续均衡**。已有月面反射模型提供百径功率参考，公开实测统计用于接收端校准。在线按帧更新公共频率、复信道后验、均衡参数和软尾部。主场景为 50 千符号每秒单载波 BPSK。实时性单列。
 
