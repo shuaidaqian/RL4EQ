@@ -19023,6 +19023,67 @@
         }
       },
       "completion_note": "76 条新刺激和 6 段真实 BPSK 已完成七种读出。"
+    },
+    {
+      "experiment": "eme_abc04_training",
+      "purpose": "training",
+      "seeds": [
+        730001,
+        730002,
+        730003,
+        730004,
+        730005,
+        730006,
+        730007,
+        730008,
+        730009,
+        730010,
+        730011,
+        730012,
+        730013,
+        730014,
+        730015,
+        730016,
+        730017,
+        730018,
+        730019,
+        730020,
+        730021,
+        730022,
+        730023,
+        730024,
+        730025,
+        730026,
+        730027,
+        730028,
+        730029,
+        730030,
+        730031,
+        730032
+      ],
+      "status": "completed",
+      "details": {
+        "commit": "1aad61438e6796fc0831d56149683f0d271c5ee8",
+        "files": {
+          "docs/protocols/eme_abc04.json": "09e972de2aef1b752692d43ba2c4a497ffb3c6137124ea5a50626a0694e1e1bb",
+          "docs/protocols/eme_abc02.json": "2b71785563883654205653de3f2dc5254fab7b74cf53004dc2ecf49872ef0e48",
+          "docs/results/continual_v2_physical_mapping_20261119/audit.json": "b6a1b3fa155d081c1d75bab245b8dc4f5cb25d1420371cfa9c61a4085c005a60",
+          "docs/results/eme_projection_fit01/summary.json": "de6f2fa2821ce3a3c0c5d9785ab43fd79bb1fe54d796b906a5ee3ac288b75b16",
+          "docs/results/eme_tracks_train01/training.json": "b15c64177551d42081dd7e5fdb17b4269f0a9dff8783830e0129abc24b295ce6",
+          "docs/results/eme_abc02/training.json": "e520c1d79de9fb64dac1764fdda911f7cd44db56afe2c01218bea418ab715545",
+          "eme_calibrated_prior/common.py": "dd7c8b6262b7fb60dc2a01a0addd945ba2b912dce1aa81ba6c25aad5346760ec",
+          "eme_calibrated_prior/channel.py": "8cb4d4a96d4a8b2d13b5d0e55a7fe9a272579c5058cb9cdee4ffcf5bfaec0136",
+          "eme_calibrated_prior/teacher.py": "67a49b3ae95382f9c8b356548bdc894bff72db57130c18ac1f3c213599b55813",
+          "eme_modelcase/channel.py": "bdde534fe1eb6c0a3caefa1a91848744f847cd4eefdfe529ce623e714cd86fed",
+          "eme_projection/prior.py": "88daeaa54849ec4a8d7bfe283c849976bc89be580ad96b7b28127cdc09755866",
+          "eme_neural/data.py": "4186daeed1ae882c22c1814baef0a97b0cfc234df42c864dc1dd07ead2e4dee1",
+          "eme_neural/teacher.py": "9020b6dcb053eef75c26242f7c7da42cedd820c1fe60cb5bb3af02ac71054dfb",
+          "eme_chirp/replay.py": "6451f09e801a2ec4d648bc85a26d62e33623b32dde9f07e516477629ba666721",
+          "eme_holdout/controls.py": "9f567aaa71fdbb8c92a67e0ceee9ce2ebd25d96106b49a58a8e577c4789c5cc7",
+          "PR": "5cb06c6bee491affec5cfc80a3d60407c5524bb83ec4977c51b92e938660d3c0"
+        }
+      },
+      "completion_note": "相同散射与激励的两种接收投影训练，按配对复用第二轮初始化。"
     }
   ],
   "historical_reserved_ranges": [
