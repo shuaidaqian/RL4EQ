@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>地月地连续均衡 · 配对误码对照</title>
+<style>
+:root{--ink:#132c3c;--light:#526877;--muted:#687f89;--bg:#f1f5f6;--accent:#087569;--loss:#b84d28;--rule:#dce5e8;--blue:#305c9b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI","Microsoft YaHei",system-ui,sans-serif;font-size:15px;line-height:1.6;font-variant-numeric:tabular-nums}
+main,header>div{width:min(1160px,94vw);margin:auto}main{padding-bottom:42px}
+header{background:#102b3c;color:white;overflow:hidden}header>div{position:relative;padding:36px 4px 48px}header svg{position:absolute;height:240px;right:0;top:-16px;pointer-events:none}header h1{line-height:1.25;margin:7px 0;font-size:clamp(25px,3.3vw,38px);letter-spacing:.02em}
+header p{font-size:14px;max-width:69%;color:#c2dade;margin:9px 0 0}
+.tag{font-size:12px;letter-spacing:.14em;font-weight:650;color:#80ded0}header h1,header p,.tag{position:relative}
+h2{font-size:18px;line-height:1.45;margin:0 0 8px}p{margin:0}section,details{background:white;border:1px solid var(--rule);border-radius:16px;padding:22px 24px;margin-top:16px}
+.controls{position:relative;margin-top:-23px;box-shadow:0 4px 10px #142a3510}
+.row,.pair,.charts{display:grid;gap:18px}.row{grid-template-columns:1.55fr 1fr 1fr}.pair{grid-template-columns:1fr 36px 1fr;align-items:end;margin-top:17px}
+label{display:block;font-size:13px;color:var(--light);font-weight:600}select,button{font:inherit;background:white;color:var(--ink);padding:9px 11px;border:1px solid #b9cbd2;border-radius:8px;cursor:pointer}
+select{display:block;width:100%;height:44px;font-size:15px;font-weight:500;margin-top:4px}select:disabled{background:#f3f6f7;cursor:auto;opacity:.85}
+button:hover{background:#e9f3f3}select:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #3ca798;outline-offset:3px}
+#swap{border:0;color:var(--accent);font-size:24px;line-height:1;padding:8px 0;height:44px} .description,.foot,.caption{font-size:13px;color:var(--light)}
+.description{padding-top:14px} .chips{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:15px}
+.chips button{font-size:13px;color:#234852;padding:5px 11px;background:#f5f9fa;border-color:#d9e4e8}
+.chips button[aria-pressed=true]{background:#daf2ed;color:#045c51;border-color:#acd9ce}.chips button:hover{border-color:#3ca798}
+.cards{display:grid;grid-template-columns:1fr 1fr 1.14fr 1.14fr;gap:12px;margin-top:16px}
+.card{border:1px solid var(--rule);border-radius:14px;background:#fff;padding:16px 20px}.card small{color:var(--light);font-size:13px;display:block}.card b{font-size:clamp(20px,2.3vw,29px);display:block;margin:5px 0;line-height:1.35;letter-spacing:-.015em;overflow-wrap:anywhere}
+.good{color:var(--accent)}.bad{color:var(--loss)}.flat{color:var(--muted)}.card.best{background:#e8f6f2;border-color:#b9ded6}.card.worse{background:#fff3ed;border-color:#efc9b7}
+.charts{grid-template-columns:minmax(0,1.53fr) minmax(0,1fr);gap:15px}.charts section{min-width:0}.bars{padding:15px 0 0}
+.bar{display:grid;align-items:center;grid-template-columns:82px minmax(30px,1fr) 77px;gap:10px;font-size:13px;min-height:35px}
+.track{position:relative;height:16px;background:#f0f4f6;border-radius:3px}.track:after{position:absolute;height:calc(100% + 8px);top:-4px;left:var(--zero);width:1px;content:"";background:#899ea7}.fill{height:100%;position:absolute;top:0;left:var(--start);width:var(--w);background:var(--accent);border-radius:2px}.fill.minus{background:#c05d35}
+.bar b{text-align:right}.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12px;color:var(--light);margin-top:14px}.legend i{display:inline-block;background:var(--accent);width:11px;height:9px;border-radius:2px;margin-right:5px}.legend i.orange{background:#c05d35}
+.badge{display:inline-block;background:#e8f0f9;color:var(--blue);font-size:13px;padding:3px 10px;border-radius:7px;font-weight:bold}
+#test{margin-top:12px;font-size:14px;line-height:1.85}.stats{padding:0;list-style:none;margin:12px 0}.stats li{border-bottom:1px solid var(--rule);display:flex;gap:16px;justify-content:space-between;padding:8px 0;color:var(--light);font-size:14px}.stats strong{color:var(--ink)}
+.sub{margin-top:9px;line-height:1.75}.scroller{overflow:auto;margin-top:13px}table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:14px}th{color:var(--light);font-size:13px;text-align:right;background:#f4f7f8;font-weight:600}td{text-align:right}td,th{border-bottom:1px solid #e3ebee;padding:10px 12px}th:first-child,td:first-child{text-align:left}tbody tr:hover{background:#f6f9fa}
+tr.selected{background:#e6f5ef}tr.base{background:#edf4fa}.note{color:var(--light);font-size:13px;padding-top:13px}summary{cursor:pointer;font-weight:600}.foot{padding:24px 4px 0;line-height:1.9}
+[hidden]{display:none!important}@media(max-width:850px){.cards{grid-template-columns:1fr 1fr}.charts{grid-template-columns:1fr;gap:0}.row{grid-template-columns:1fr 1fr}.row label:first-child{grid-column:1/-1}header svg{opacity:.42;right:-50px}header p{max-width:85%}section,details{padding:18px}}
+@media(max-width:560px){main,header>div{width:94%}.row{gap:10px}.pair{grid-template-columns:1fr;gap:4px;align-items:center}#swap{height:26px;font-size:19px;width:36px;padding:0;justify-self:center;transform:rotate(90deg)}
+header svg{opacity:.18}header p{max-width:100%}header>div{padding:28px 2px 40px}section,details{padding:15px}.bar{grid-template-columns:70px minmax(10px,1fr) 65px;gap:6px}.card{padding:11px}.card b{font-size:20px}.card small{font-size:12px}.cards{gap:9px}.chips button{font-size:12px}.stats li{font-size:13px}select{font-size:14px;padding:8px} .row label,.pair label{min-width:0}}
+@media print{body{background:white}header svg,.chips,#swap{display:none}header{background:none;color:var(--ink)}header p,.tag{color:var(--light)}.pair{grid-template-columns:1fr 1fr}section,.cards,.charts{break-inside:avoid}td,th{font-size:11px;padding:5px}.scroller{overflow:visible}*{print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header><div>
+<svg viewBox="0 0 340 240" aria-hidden="true">
+ <defs><radialGradient id="l" cx=".23" cy=".3" r=".75"><stop stop-color="#9dc6cb"/><stop offset="1" stop-color="#376176"/></radialGradient>
+ <clipPath id="disc"><circle cx="240" cy="118" r="78"/></clipPath></defs>
+ <g fill="none" stroke="#5690a0" opacity=".37"><circle cx="240" cy="118" r="92"/><circle cx="240" cy="118" r="111"/><circle cx="240" cy="118" r="132"/></g>
+ <circle cx="240" cy="118" r="78" fill="url(#l)"/>
+ <g clip-path="url(#disc)" fill="#264e63" opacity=".36"><circle cx="214" cy="78" r="19"/><circle cx="249" cy="71" r="8"/><circle cx="203" cy="133" r="28"/><circle cx="226" cy="154" r="16"/><circle cx="273" cy="112" r="28"/><circle cx="210" cy="177" r="6"/><circle cx="176" cy="98" r="9"/></g>
+ <g fill="none" stroke="#8ae4d8"><path d="M19 179L166 104L42 158" opacity=".7"/><path d="M110 99Q123 117 119 134M98 97Q117 119 111 142M85 96Q106 121 101 150" stroke-width="1.6"/></g><circle cx="166" cy="104" r="4" fill="#bef9e7"/>
+</svg>
+<div class="tag">地月地通信　 /　研究点二　 01–05</div>
+<h1>离线学习与连续均衡</h1><p>在同一条接收波形上比较判决。选择两种方法，查看每百万信息位能少错多少。</p>
+</div></header>
+<main>
+<section class="controls">
+<div class="row">
+<label>数据范围<select id="source"></select></label>
+<label>观测范围<select id="subset"></select></label>
+<label>信噪比<select id="level"></select></label>
+</div>
+<div class="pair">
+<label>比较基准<select id="baseline"></select></label>
+<button id="swap" title="交换基准和候选" aria-label="交换基准和候选">⇄</button>
+<label>候选方法<select id="candidate"></select></label>
+</div>
+<div class="chips" id="presets" aria-label="常用比较"></div>
+<p id="description" class="description"></p>
+</section>
+<div id="cards" class="cards" aria-live="polite"></div>
+<div class="charts">
+<section><h2 id="chartTitle"></h2>
+<p class="caption">按基准错误数减去候选错误数，折算到每百万个计分位。</p>
+<div id="bars" class="bars"></div>
+<div class="legend"><span><i></i>候选少错</span><span><i class="orange"></i>候选多错</span><span id="levelNote">四档合并不含 6.5、7.5、8.5 dB</span></div>
+</section>
+<section><h2>配对结果</h2><ul id="stats" class="stats"></ul><div id="status"></div><p id="test"></p></section>
+</div>
+<section><h2>同一批数据上的全部方法</h2>
+<p class="caption">按实验中的方法顺序排列。蓝色行为基准，浅绿色行为候选。可在上方更换方法。</p>
+<div class="scroller"><table><thead><tr><th>方法与训练方式</th><th>错误位数</th><th>总 BER</th><th>相对基准净减</th><th>每百万位净减</th></tr></thead><tbody id="methods"></tbody></table></div>
+<p id="note" class="note"></p></section>
+<details><summary>逐时段结果与计分量</summary><div class="scroller"><table><thead><tr><th>记录时刻 UTC</th><th>计分位数</th><th>基准错误</th><th>候选错误</th><th>净减</th><th>每百万位净减</th></tr></thead><tbody id="segments"></tbody></table></div></details>
+<div class="foot">真实 BPSK 来自同一天的六次发射。其余回放在实测复信道轨迹上合成载荷和噪声。不同范围可能复用时段，不能相加获得更多独立样本。<br>
+各对照使用相同导频与评分掩码。按位合并 BER 与按日期等权的结果可不同。预设检验以时段为单位，四档同源噪声只算一票。<br>
+页面内置五轮计数，可断网浏览。数据来源为 CAMRAS、Dwingeloo、Astropeiler Stockert、WSRT，按非商业研究用途处理。</div>
+</main>
+<script id="evidence" type="application/json">__EVIDENCE__</script>
+<script>
+"use strict";
+const DATA=JSON.parse(document.getElementById("evidence").textContent);
+const el=id=>document.getElementById(id);
+const fmt=(n,d=0)=>n.toLocaleString("zh-CN",{minimumFractionDigits:d,maximumFractionDigits:d});
+const signed=(n,d=0)=>(n>0?"+":n<0?"−":"")+fmt(Math.abs(n),d);
+const cls=n=>n>0?"good":n<0?"bad":"flat";
+const pct=(n,total)=>fmt(100*n/total,5)+"%";
+const sum=arr=>arr.reduce((v,k)=>v+k,0);
+function fill(id,options,wanted){
+ const s=el(id);s.replaceChildren();
+ for(const [v,t] of options)s.add(new Option(t,v));
+ if(options.some(([k])=>k===wanted))s.value=wanted;
+ s.disabled=options.length<2;
+}
+function time(k){return k.includes("T")?k.slice(0,4)+"-"+k.slice(4,6)+"-"+k.slice(6,8)+" "+k.slice(9,11)+":"+k.slice(11,13)+":"+k.slice(13):"2025-06-21 "+k.replaceAll("_",":")}
+function changeStudy(){
+ const id=el("source").value,d=DATA.studies[id],real=d.levels.length===1;
+ el("levelNote").hidden=d.levels.length!==7;
+ const options=[["all",real?"六段实发":"全部时段"]];
+ if(d.shared.length)options.push(["match","同发 9 段"],["extra","新增 7 段"]);
+ if(real)options.push(["short","去掉最长段"],["longest","仅最长段"]);
+ else for(const k of new Set(d.keys.map(x=>x.slice(0,8))))options.push([k,k.slice(0,4)+"-"+k.slice(4,6)+"-"+k.slice(6)]);
+ fill("subset",options,"all");
+ fill("level",real?[["main","原始录波"]]:[["main","四档合并"],...d.levels.map((n,i)=>[String(i),n+" dB"])],"main");
+ const labels=d.first?DATA.priors:DATA.methods;
+ const methods=d.arms.map(k=>[k,k+"　"+labels[k]]);
+ fill("baseline",methods,"A");
+ fill("candidate",methods,id==="wsrt"||id==="fresh"?"CM":"C");
+ el("description").textContent=d.subtitle;
+ render();
+}
+function chart(items){
+ const peak=Math.max(1,...items.map(v=>Math.abs(v[1])));
+ const min=items.some(v=>v[1]<0)?-peak:0,max=items.some(v=>v[1]>0)||min===0?peak:0;
+ const scale=100/(max-min),origin=-min*scale;
+ el("bars").innerHTML=items.map(([label,n])=>'<div class="bar"><span>'+label+'</span><div class="track" style="--zero:'+origin+'%;--start:'+(origin+Math.min(0,n)*scale)+'%;--w:'+Math.abs(n)*scale+'%"><div class="fill '+(n<0?"minus":"")+'"></div></div><b class="'+cls(n)+'">'+signed(n,1)+'</b></div>').join("");
+}
+function render(){
+ const id=el("source").value,d=DATA.studies[id],a=d.arms,real=d.levels.length===1;
+ const base=el("baseline").value,cand=el("candidate").value;
+ const i=a.indexOf(base),j=a.indexOf(cand),sub=el("subset").value,level=el("level").value;
+ const ix=d.keys.map((x,k)=>k).filter(k=>sub==="all"||(
+  real?((d.bits[k]===Math.max(...d.bits))===(sub==="longest")):
+  sub==="extra"?!d.shared[k]:sub==="match"?d.shared[k]:d.keys[k].slice(0,8)===sub));
+ const L=level==="main"?d.main:[Number(level)];
+ const counts=(k,w,ls=L)=>sum(ls.map(l=>d.rows[k][l][w]));
+ const weight=(k,ls=L)=>d.bits[k]*ls.length;
+ const focus=(k,ls=L)=>counts(k,i,ls)-counts(k,j,ls);
+ const total=arr=>sum(arr.map(k=>weight(k)));
+ const selected=total(ix);
+ const errors=a.map((_,q)=>sum(ix.map(k=>counts(k,q))));
+ const net=errors[i]-errors[j],million=1e6*net/selected;
+ const wins=ix.filter(k=>focus(k)>0).length,ties=ix.filter(k=>focus(k)===0).length;
+ const dayGroups={};
+ ix.forEach(k=>{const key=real?"20250621":d.keys[k].slice(0,8);(dayGroups[key]??=[]).push(k)});
+ const daily=Object.values(dayGroups).map(ks=>sum(ks.map(k=>focus(k)))*1e6/total(ks));
+ const highlight=net>0?"best":net<0?"worse":"";
+ const card=(label,key,caption,paint=false)=>'<div class="card '+(paint?highlight:"")+'"><small>'+label+'</small><b class="'+(paint?cls(net):"")+'">'+key+'</b><small>'+caption+'</small></div>';
+ el("cards").innerHTML=card("基准 "+base+" · BER",pct(errors[i],selected),fmt(errors[i])+" 个错误位")+
+ card("候选 "+cand+" · BER",pct(errors[j],selected),fmt(errors[j])+" 个错误位")+
+ card("每百万位净减",signed(million,1),net>0?"候选错误更少":net<0?"候选错误更多":"两者误码数相同",true)+
+ card("净减少的错误位",signed(net),"共 "+fmt(selected)+" 位",true);
+ const items=real||level!=="main"&&ix.length<=9?ix.map(k=>[time(d.keys[k]).slice(-8),focus(k)*1e6/weight(k)]):
+ level==="main"?d.levels.map((v,l)=>[v+" dB",sum(ix.map(k=>focus(k,[l])))*1e6/sum(ix.map(k=>d.bits[k]))]):
+ Object.keys(dayGroups).map((key,k)=>[key.slice(2,4)+"-"+key.slice(4,6)+"-"+key.slice(6),daily[k]]);
+ el("chartTitle").textContent=base+" 与 "+cand+(real||level!=="main"&&ix.length<=9?" · 逐段差异":level==="main"?" · 各档差异":" · 各日差异");
+ chart(items);
+ const stat=(label,t)=>'<li><span>'+label+'</span><strong>'+t+'</strong></li>';
+ el("stats").innerHTML=stat("全程胜 / 平 / 负",wins+" / "+ties+" / "+(ix.length-wins-ties))+
+ stat("时段等权净减 / 百万位",signed(sum(ix.map(k=>focus(k)*1e6/weight(k)))/ix.length,1))+
+ stat("日期等权净减 / 百万位",signed(sum(daily)/daily.length,1))+
+ stat("相对基准的误码降幅",errors[i]?signed(100*net/errors[i],3)+"%":"未定义");
+ const test=level==="main"&&sub==="all"?d.tests.find(q=>q.before===base&&q.after===cand):null;
+ el("status").innerHTML='<span class="badge">'+(test?(test.support?"达到本轮方向判据":"未达到本轮方向判据"):"描述性比较")+'</span>';
+ el("test").textContent=test?("族内 Holm 调整后 p 为 "+Number(test.adjusted.toPrecision(4))+"。"+
+ (test.joint?"全程与后半程均少错才算胜，联合胜段 "+test.wins+"/7。":
+ "还要求各观测日均少错。"+(id==="wsrt"?"WSRT 另要求七段新增时刻合计少错。":""))):
+ "此筛选范围或方向没有单列预设检验。这里只显示配对计数，不能据此认定统计显著或等效。";
+ const td=(n,k=0)=>'<td class="'+cls(n)+'">'+signed(n,k)+'</td>';
+ const labels=d.first?DATA.priors:DATA.methods;
+ el("methods").innerHTML=a.map((arm,k)=>'<tr class="'+(i===k?"base":j===k?"selected":"")+'"><td><b>'+arm+'</b>　'+labels[arm]+'</td><td>'+fmt(errors[k])+'</td><td>'+pct(errors[k],selected)+'</td>'+td(errors[i]-errors[k])+td((errors[i]-errors[k])*1e6/selected,1)+'</tr>').join("");
+ el("segments").innerHTML=ix.map(k=>'<tr><td>'+time(d.keys[k])+'</td><td>'+fmt(weight(k))+'</td><td>'+fmt(counts(k,i))+'</td><td>'+fmt(counts(k,j))+'</td>'+td(focus(k))+td(focus(k)*1e6/weight(k),1)+'</tr>').join("");
+ el("note").textContent=d.first?"本轮各方法只调整会话开始的时延功率。":
+ "网络冻结，共用 PR-J 跟踪器。F 用最小二乘拟合基于相同特征的仿射权重。"+(a.includes("GCM")?"带 G 的方法仅根据捕获估噪决定是否采用校正。所有单窗组仍使用完整训练日的接收先验。":"");
+ const combos=[["A","C","物理残差"],["B","C","直接与残差"],["F","C","网络与仿射"],["CR","C","相同更新步数"],["A","CM","匹配后残差"],["CR","CM","匹配后预训练"],["C01","CM1","单窗迁移"],["CM","GCM","分档保护"]];
+ if(d.first){combos[0][2]="功率先验";combos[1][2]="直接与偏置"}
+ el("presets").replaceChildren();
+ for(const [x,y,label] of combos){
+  if(!a.includes(x)||!a.includes(y))continue;
+  const b=document.createElement("button");
+  b.textContent=label+"　"+x+" → "+y;
+  b.setAttribute("aria-pressed",String(x===base&&y===cand));
+  b.onclick=()=>{el("baseline").value=x;el("candidate").value=y;render()};
+  el("presets").append(b);
+ }
+}
+fill("source",Object.entries(DATA.studies).map(([k,d])=>[k,d.title]),"short");
+el("source").onchange=changeStudy;
+for(const key of ["subset","level","baseline","candidate"])el(key).onchange=render;
+el("swap").onclick=()=>{const b=el("baseline"),c=el("candidate");[b.value,c.value]=[c.value,b.value];render()};
+changeStudy();
+</script>
+</body></html>
