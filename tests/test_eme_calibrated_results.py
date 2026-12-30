@@ -36,7 +36,9 @@ def test_masks_and_summary():
     assert result==read(OUT/"stats.json")
     assert render(result)==(OUT/"tables.md").read_text(encoding="utf-8")
     t,r=result["trace"],result["real"]
-    assert r["bits"]==1512192 and r["errors"][:8]==read(THIRD/"stats.json")["short"]["real"][:8]
+    previous=read(THIRD/"stats.json")["short"]
+    shared=[previous["arms"].index(name) for name in result["arms"][:8]]
+    assert r["bits"]==1512192 and r["errors"][:8]==[previous["real"][i] for i in shared]
     assert t["bits"]==76*4*96*768 and t["per_snr"]*4==t["bits"]
     assert np.asarray(t["by_snr"])[p["primary"]].sum(0).tolist()==t["errors"]
     np.testing.assert_allclose(np.asarray(t["mse_snr"])[p["primary"]].mean(0),t["mse"])
