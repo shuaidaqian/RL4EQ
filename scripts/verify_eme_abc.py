@@ -1,4 +1,4 @@
-"""离线核对七轮归档。仅读仓库内数据，不申请种子、不读取外部缓存、不重跑接收。"""
+"""离线核对八轮归档。仅读仓库内数据，不申请种子、不读取外部缓存、不重跑接收。"""
 from pathlib import Path
 import os
 import subprocess
@@ -30,7 +30,13 @@ def verify():
                     "check(all(analyze(g)==read(OUT/(g+'.stats.json')) for g in ['real','long']),"
                     "'两种历史的复核不一致')"],
                    cwd=ROOT,env=env,check=True)
-    print("七轮归档均通过逐位记录核验。")
+    print("核对第 8 轮归档",flush=True)
+    subprocess.run([sys.executable,"-B","-c",
+                    "from eme_scorecal.analysis import all_stats,read,OUT,check; "
+                    "from eme_scorecal.diagnosis import diagnose; "
+                    "check(all_stats()==read(OUT/'stats.json') and diagnose()==read(OUT/'diagnosis.json'),"
+                    "'软判决标定复核不一致')"], cwd=ROOT,env=env,check=True)
+    print("八轮归档均通过逐位记录核验。")
 
 
 if __name__=="__main__":

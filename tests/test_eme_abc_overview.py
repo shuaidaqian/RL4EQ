@@ -10,10 +10,11 @@ from scripts.eme_abc_overview import DEST, data, get, page, csv_report, primary
 def test_linked_counts():
     info=data()
     sets=info["studies"]
-    assert set(sets)=={"short","real","long","fresh","wsrt","prior","prior_real","rate10","rate20","rate40"}
+    assert set(sets)=={"short","real","long","fresh","wsrt","prior","prior_real","rate10","rate20","rate40","score_stockert","score_wsrt"}
     for k,n in (("short",44826624),("real",1512192),("long",215040000),
                 ("fresh",22413312),("wsrt",12582912),("prior",44826624),("prior_real",1512192),
-                ("rate10",470*768),("rate20",47*768),("rate40",672*768)):
+                ("rate10",470*768),("rate20",47*768),("rate40",672*768),
+                ("score_stockert",44826624),("score_wsrt",9437184)):
         d=sets[k]
         x,bits=primary(d)
         assert bits.sum()==n and np.min(x)>=0 and np.all(x<=bits[:,None])
@@ -24,7 +25,12 @@ def test_linked_counts():
         assert group["rate"]==r and len(group["keys"])==files
         assert all(k.startswith("20211216T") for k in group["keys"])
         assert not group["tests"]
-    assert len(sets["real"]["arms"])==33
+    assert len(sets["real"]["arms"])==41
+    for site in ("stockert","wsrt"):
+        q=sets["score_"+site]
+        assert q["calibrated"] and len(q["tests"])==11
+        assert next(v["support"] for v in q["tests"] if (v["before"],v["after"])==("TF","TCR"))
+    assert primary(sets["real"])[0][:,sets["real"]["arms"].index("TC")].sum()==84056
     for field in ("real","long"):
         d=sets[field]
         assert d["history"]==["A","B","C","C0","CR","F"]

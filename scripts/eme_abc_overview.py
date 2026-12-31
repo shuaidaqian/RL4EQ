@@ -47,6 +47,10 @@ for k in ("A","B","C","C0","CR","F"):
     NAMES["P"+k]=k+"，仅首帧写入跨帧信道证据"
 
 
+for k in ("B","C","B0","C0","BR","CR","F","CM"):
+    NAMES["T"+k]=k+" 与 A 的软判决，按训练日数据位校准"
+
+
 def get(j,name):
     return read(ROOT/f"docs/results/eme_abc0{j}/{name}.json")
 
@@ -145,6 +149,34 @@ def data():
         check(np.array(primary(d)[0][:,-len(loc):]).sum(0).tolist()==
               [get(7,field+".stats")["all"]["all"]["errors"]["anchor"][k] for k in ref["arms"]],
               "预测路径的累计计数错误")
+    # 第八轮在两个接收站改用独立载荷和新窗口。实发六段按键对齐，不多计位数。
+    score=get(8,"stats")
+    for label,place in (("stockert","Stockert"),("wsrt","WSRT")):
+        src=get(8,label)
+        ref=score[label]
+        target=ref["all"]
+        tests=[]
+        for name,rule in ref["tests"].items():
+            u,v=name.split("_")
+            tests.append(dict(before=u,after=v,net=target["changes"][name]["net"],wins=rule["wins"],
+                              adjusted=rule["holm"],support=rule["supported"]))
+        totals=dict(bits=target["bits"],errors=[target["errors"][k] for k in src["arms"]])
+        d=study(place+" · 软判决校准","第八轮。独立载荷与新窗口，各 192 帧。用训练日四个主档拟合软判决权重，中间三档单独检查。",
+                src["arms"],src["rows"],192,totals,tests=tests,snr=levels,site=label=="wsrt")
+        studies["score_"+label]=dict(d,calibrated=True)
+    extra=get(8,"real")
+    r=studies["real"]
+    for i,k in enumerate(r["keys"]):
+        raw=extra["rows"][k]["errors"][0]
+        v=r["rows"][i][0]
+        for j,name in enumerate(extra["arms"]):
+            if name in r["arms"]:
+                check(v[r["arms"].index(name)]==raw[j],"第八轮实发原有计数不符")
+            else:
+                v.append(raw[j])
+    r["arms"].extend([k for k in extra["arms"] if k not in r["arms"]])
+    check(all(len(v[0])==len(r["arms"]) for v in r["rows"]),"实发接入标定读出失败")
+    r["calibrated"]=True
     # 每种速率单列，先合并同一文件里的多次发射。捕获失败只在研究记录中计数。
     r6=get(6,"stats")
     arms6=get(6,"summary")["arms"]
