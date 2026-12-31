@@ -2,7 +2,7 @@
 
 **在两个接收站的主档回放中，实测直训的神经残差方法 TCR 都优于相同校准方式下的仿射方法 TF。仿真预训练后的 TC 也都优于 A，但没有稳定胜过原始 C 或实测直训 TCR。** 不能由此断言任何神经网络都优于仿射方法。两站的测量已使用过，结果描述新窗口和新刺激下的表现。
 
-[为何校准判决](motivation.md) · [事前协议](../../protocols/eme_abc08.json) · [训练参数](fit.json) · [逐位统计](stats.json) · [部署接口](../../../eme_scorecal/receiver.py)
+[为何校准判决](motivation.md) · [事前协议](../../protocols/eme_abc08.json) · [训练参数](fit.json) · [逐位统计](stats.json) · [分日、分档与检验表](tables.md) · [部署接口](../../../eme_scorecal/receiver.py)
 
 ## 配对结果
 
