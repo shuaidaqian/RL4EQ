@@ -37,6 +37,12 @@ for k in ("B","C","BM","CM","CR","F","CM1","CR1"):
     NAMES["G"+k]=NAMES[k]+"，捕获分档保护"
 
 
+for k in ("B","C","F","CM"):
+    NAMES[k+"N"]=NAMES[k]+"，使用原生特征网格"
+for k in ("A","B","C","F"):
+    NAMES["R"+k]=NAMES[k]+"，逐帧清空跟踪状态"
+
+
 def get(j,name):
     return read(ROOT/f"docs/results/eme_abc0{j}/{name}.json")
 
@@ -116,6 +122,21 @@ def data():
                            s1["arms"],f1["real"],[by_name[k] for k in f1["real"]],s1["real"],
                            first=True,snr=["实发"])
     }
+    # 每种速率单列，先合并同一文件里的多次发射。捕获失败只在研究记录中计数。
+    r6=get(6,"stats")
+    arms6=get(6,"summary")["arms"]
+    for rate in (40,20,10):
+        r=r6[str(rate)+"/all"]
+        files=r["by_file"]
+        rows={"20211216T"+k.replace("_",""):dict(errors=[[v["errors"][a] for a in arms6]])
+              for k,v in files.items()}
+        summary=dict(bits=r["bits"],errors=[r["errors"][a] for a in arms6])
+        d=study(f"Dwingeloo · 实发 {rate} 千符号/秒",
+                f"第六轮。2021-12-16 同夜回溯，{r['slots']} 次有效发射合并为 {r['files']} 份原始文件。"
+                +("另有一次捕获失败，没有计入 BER。" if rate==10 else "")
+                +"日期、速率、设备与 2025 年实发均不同。",arms6,rows,
+                [v["frames"] for v in files.values()],summary,snr=["实发"])
+        studies["rate"+str(rate)]=dict(d,rate=rate)
     # 万帧的预设胜段同时要求第二个五千帧改善，不能沿用短流的普通胜段定义。
     for pair in l["tests"]:
         all_wins=sum(d>0 for d in pair["segments"])
@@ -136,7 +157,7 @@ def csv_report(info):
     for d in info["studies"].values():
         x,bits=primary(d)
         n=int(bits.sum())
-        days=np.array([k[:8] if len(d["levels"])>1 else "20250621" for k in d["keys"]])
+        days=np.array([k[:8] if "T" in k else "20250621" for k in d["keys"]])
         for i,key in enumerate(d["arms"]):
             e=int(x[:,i].sum())
             delta=x[:,0]-x[:,i]

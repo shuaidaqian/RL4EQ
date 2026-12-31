@@ -79,10 +79,10 @@ header svg{opacity:.18}header p{max-width:100%}header>div{padding:28px 2px 40px}
 <p class="caption">按实验中的方法顺序排列。蓝色行为基准，浅绿色行为候选。可在上方更换方法。</p>
 <div class="scroller"><table><thead><tr><th>方法与训练方式</th><th>错误位数</th><th>总 BER</th><th>相对基准净减</th><th>每百万位净减</th></tr></thead><tbody id="methods"></tbody></table></div>
 <p id="note" class="note"></p></section>
-<details><summary>逐时段结果与计分量</summary><div class="scroller"><table><thead><tr><th>记录时刻 UTC</th><th>计分位数</th><th>基准错误</th><th>候选错误</th><th>净减</th><th>每百万位净减</th></tr></thead><tbody id="segments"></tbody></table></div></details>
-<div class="foot">真实 BPSK 来自同一天的六次发射。其余回放在实测复信道轨迹上合成载荷和噪声。不同范围可能复用时段，不能相加获得更多独立样本。<br>
+<details><summary>逐时段结果与计分量</summary><div class="scroller"><table><thead><tr><th id="stamp">记录时刻 UTC</th><th>计分位数</th><th>基准错误</th><th>候选错误</th><th>净减</th><th>每百万位净减</th></tr></thead><tbody id="segments"></tbody></table></div></details>
+<div class="foot">真实 BPSK 分为 2025 年 Stockert 同日六次发射与 2021 年 Dwingeloo 同日三种速率。异速率逐文件汇总。其余回放在实测复信道轨迹上合成载荷和噪声。不同范围可能复用时段，不能相加获得更多独立样本。<br>
 各对照使用相同导频与评分掩码。按位合并 BER 与按日期等权的结果可不同。预设检验以时段为单位，四档同源噪声只算一票。<br>
-页面内置五轮计数，可断网浏览。数据来源为 CAMRAS、Dwingeloo、Astropeiler Stockert、WSRT，按非商业研究用途处理。</div>
+页面内置六轮计数，可断网浏览。数据来源为 CAMRAS、Dwingeloo、Astropeiler Stockert、WSRT，按非商业研究用途处理。</div>
 </main>
 <script id="evidence" type="application/json">__EVIDENCE__</script>
 <script>
@@ -104,9 +104,10 @@ function time(k){return k.includes("T")?k.slice(0,4)+"-"+k.slice(4,6)+"-"+k.slic
 function changeStudy(){
  const id=el("source").value,d=DATA.studies[id],real=d.levels.length===1;
  el("levelNote").hidden=d.levels.length!==7;
- const options=[["all",real?"六段实发":"全部时段"]];
+ const options=[["all",d.rate?"全部录音文件":real?"六段实发":"全部时段"]];
  if(d.shared.length)options.push(["match","同发 9 段"],["extra","新增 7 段"]);
- if(real)options.push(["short","去掉最长段"],["longest","仅最长段"]);
+ if(d.rate)d.keys.forEach((k,i)=>options.push([k,"录音 "+time(k).slice(-8)]));
+ else if(real)options.push(["short","去掉最长段"],["longest","仅最长段"]);
  else for(const k of new Set(d.keys.map(x=>x.slice(0,8))))options.push([k,k.slice(0,4)+"-"+k.slice(4,6)+"-"+k.slice(6)]);
  fill("subset",options,"all");
  fill("level",real?[["main","原始录波"]]:[["main","四档合并"],...d.levels.map((n,i)=>[String(i),n+" dB"])],"main");
@@ -115,6 +116,7 @@ function changeStudy(){
  fill("baseline",methods,"A");
  fill("candidate",methods,id==="wsrt"||id==="fresh"?"CM":"C");
  el("description").textContent=d.subtitle;
+ el("stamp").textContent=d.rate?"录音文件时间标记（未校时）":"记录时刻 UTC";
  render();
 }
 function chart(items){
@@ -128,7 +130,7 @@ function render(){
  const base=el("baseline").value,cand=el("candidate").value;
  const i=a.indexOf(base),j=a.indexOf(cand),sub=el("subset").value,level=el("level").value;
  const ix=d.keys.map((x,k)=>k).filter(k=>sub==="all"||(
-  real?((d.bits[k]===Math.max(...d.bits))===(sub==="longest")):
+  d.rate?sub===d.keys[k]:real?((d.bits[k]===Math.max(...d.bits))===(sub==="longest")):
   sub==="extra"?!d.shared[k]:sub==="match"?d.shared[k]:d.keys[k].slice(0,8)===sub));
  const L=level==="main"?d.main:[Number(level)];
  const counts=(k,w,ls=L)=>sum(ls.map(l=>d.rows[k][l][w]));
@@ -140,7 +142,7 @@ function render(){
  const net=errors[i]-errors[j],million=1e6*net/selected;
  const wins=ix.filter(k=>focus(k)>0).length,ties=ix.filter(k=>focus(k)===0).length;
  const dayGroups={};
- ix.forEach(k=>{const key=real?"20250621":d.keys[k].slice(0,8);(dayGroups[key]??=[]).push(k)});
+ ix.forEach(k=>{const key=real&&!d.rate?"20250621":d.keys[k].slice(0,8);(dayGroups[key]??=[]).push(k)});
  const daily=Object.values(dayGroups).map(ks=>sum(ks.map(k=>focus(k)))*1e6/total(ks));
  const highlight=net>0?"best":net<0?"worse":"";
  const card=(label,key,caption,paint=false)=>'<div class="card '+(paint?highlight:"")+'"><small>'+label+'</small><b class="'+(paint?cls(net):"")+'">'+key+'</b><small>'+caption+'</small></div>';
@@ -151,11 +153,11 @@ function render(){
  const items=real||level!=="main"&&ix.length<=9?ix.map(k=>[time(d.keys[k]).slice(-8),focus(k)*1e6/weight(k)]):
  level==="main"?d.levels.map((v,l)=>[v+" dB",sum(ix.map(k=>focus(k,[l])))*1e6/sum(ix.map(k=>d.bits[k]))]):
  Object.keys(dayGroups).map((key,k)=>[key.slice(2,4)+"-"+key.slice(4,6)+"-"+key.slice(6),daily[k]]);
- el("chartTitle").textContent=base+" 与 "+cand+(real||level!=="main"&&ix.length<=9?" · 逐段差异":level==="main"?" · 各档差异":" · 各日差异");
+ el("chartTitle").textContent=base+" 与 "+cand+(d.rate?" · 逐文件差异":real||level!=="main"&&ix.length<=9?" · 逐段差异":level==="main"?" · 各档差异":" · 各日差异");
  chart(items);
  const stat=(label,t)=>'<li><span>'+label+'</span><strong>'+t+'</strong></li>';
  el("stats").innerHTML=stat("全程胜 / 平 / 负",wins+" / "+ties+" / "+(ix.length-wins-ties))+
- stat("时段等权净减 / 百万位",signed(sum(ix.map(k=>focus(k)*1e6/weight(k)))/ix.length,1))+
+ stat((d.rate?"文件":"时段")+"等权净减 / 百万位",signed(sum(ix.map(k=>focus(k)*1e6/weight(k)))/ix.length,1))+
  stat("日期等权净减 / 百万位",signed(sum(daily)/daily.length,1))+
  stat("相对基准的误码降幅",errors[i]?signed(100*net/errors[i],3)+"%":"未定义");
  const test=level==="main"&&sub==="all"?d.tests.find(q=>q.before===base&&q.after===cand):null;
@@ -168,9 +170,11 @@ function render(){
  const labels=d.first?DATA.priors:DATA.methods;
  el("methods").innerHTML=a.map((arm,k)=>'<tr class="'+(i===k?"base":j===k?"selected":"")+'"><td><b>'+arm+'</b>　'+labels[arm]+'</td><td>'+fmt(errors[k])+'</td><td>'+pct(errors[k],selected)+'</td>'+td(errors[i]-errors[k])+td((errors[i]-errors[k])*1e6/selected,1)+'</tr>').join("");
  el("segments").innerHTML=ix.map(k=>'<tr><td>'+time(d.keys[k])+'</td><td>'+fmt(weight(k))+'</td><td>'+fmt(counts(k,i))+'</td><td>'+fmt(counts(k,j))+'</td>'+td(focus(k))+td(focus(k)*1e6/weight(k),1)+'</tr>').join("");
- el("note").textContent=d.first?"本轮各方法只调整会话开始的时延功率。":
+ el("note").textContent=d.rate?"同一文件内多次发射先合并。R 前缀逐帧清空跟踪状态，N 后缀省略两个特征的物理网格换算，G 前缀沿用捕获分档保护。":
+ d.first?"本轮各方法只调整会话开始的时延功率。":
  "网络冻结，共用 PR-J 跟踪器。F 用最小二乘拟合基于相同特征的仿射权重。"+(a.includes("GCM")?"带 G 的方法仅根据捕获估噪决定是否采用校正。所有单窗组仍使用完整训练日的接收先验。":"");
  const combos=[["A","C","物理残差"],["B","C","直接与残差"],["F","C","网络与仿射"],["CR","C","相同更新步数"],["A","CM","匹配后残差"],["CR","CM","匹配后预训练"],["C01","CM1","单窗迁移"],["CM","GCM","分档保护"]];
+ if(d.rate)combos.push(["RA","A","持续跟踪"],["RC","C","校正与历史"],["CN","C","网格换算"]);
  if(d.first){combos[0][2]="功率先验";combos[1][2]="直接与偏置"}
  el("presets").replaceChildren();
  for(const [x,y,label] of combos){

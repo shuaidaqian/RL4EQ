@@ -10,14 +10,20 @@ from scripts.eme_abc_overview import DEST, data, get, page, csv_report, primary
 def test_linked_counts():
     info=data()
     sets=info["studies"]
-    assert set(sets)=={"short","real","long","fresh","wsrt","prior","prior_real"}
+    assert set(sets)=={"short","real","long","fresh","wsrt","prior","prior_real","rate10","rate20","rate40"}
     for k,n in (("short",44826624),("real",1512192),("long",215040000),
-                ("fresh",22413312),("wsrt",12582912),("prior",44826624),("prior_real",1512192)):
+                ("fresh",22413312),("wsrt",12582912),("prior",44826624),("prior_real",1512192),
+                ("rate10",470*768),("rate20",47*768),("rate40",672*768)):
         d=sets[k]
         x,bits=primary(d)
         assert bits.sum()==n and np.min(x)>=0 and np.all(x<=bits[:,None])
         assert len(set(d["keys"]))==len(d["keys"])
         assert len(d["arms"])==len(set(d["arms"]))
+    for r,files in [(10,11),(20,1),(40,4)]:
+        group=sets["rate"+str(r)]
+        assert group["rate"]==r and len(group["keys"])==files
+        assert all(k.startswith("20211216T") for k in group["keys"])
+        assert not group["tests"]
     assert len(sets["real"]["arms"])==27
     assert sum(sets["wsrt"]["shared"])==9
     assert [sets["fresh"]["levels"][i] for i in sets["fresh"]["main"]]==[0,5,10,15]
