@@ -75,6 +75,10 @@ header svg{opacity:.18}header p{max-width:100%}header>div{padding:28px 2px 40px}
 </section>
 <section><h2>配对结果</h2><ul id="stats" class="stats"></ul><div id="status"></div><p id="test"></p></section>
 </div>
+<section id="historyPanel" hidden><h2>把历史收益和校正收益分开</h2>
+<p class="caption">本表固定使用 A 作参照，随上方时段、信噪比切换。每列均为净少错的位数。正值表示改善。</p>
+<div class="scroller"><table><thead><tr><th>方法</th><th>保留历史的收益</th><th>持续时相对 A</th><th>预测时相对 PA</th><th>两项校正收益之差</th></tr></thead><tbody id="effects"></tbody></table></div>
+<p class="note">P 组只将首帧观测写入跨帧信道和频率状态，其后只传播预测。所有组仍用当前帧波形和导频解调。最后一列等于持续时的校正收益减去预测时的校正收益。</p></section>
 <section><h2>同一批数据上的全部方法</h2>
 <p class="caption">按实验中的方法顺序排列。蓝色行为基准，浅绿色行为候选。可在上方更换方法。</p>
 <div class="scroller"><table><thead><tr><th>方法与训练方式</th><th>错误位数</th><th>总 BER</th><th>相对基准净减</th><th>每百万位净减</th></tr></thead><tbody id="methods"></tbody></table></div>
@@ -82,7 +86,7 @@ header svg{opacity:.18}header p{max-width:100%}header>div{padding:28px 2px 40px}
 <details><summary>逐时段结果与计分量</summary><div class="scroller"><table><thead><tr><th id="stamp">记录时刻 UTC</th><th>计分位数</th><th>基准错误</th><th>候选错误</th><th>净减</th><th>每百万位净减</th></tr></thead><tbody id="segments"></tbody></table></div></details>
 <div class="foot">真实 BPSK 分为 2025 年 Stockert 同日六次发射与 2021 年 Dwingeloo 同日三种速率。异速率逐文件汇总。其余回放在实测复信道轨迹上合成载荷和噪声。不同范围可能复用时段，不能相加获得更多独立样本。<br>
 各对照使用相同导频与评分掩码。按位合并 BER 与按日期等权的结果可不同。预设检验以时段为单位，四档同源噪声只算一票。<br>
-页面内置六轮计数，可断网浏览。数据来源为 CAMRAS、Dwingeloo、Astropeiler Stockert、WSRT，按非商业研究用途处理。</div>
+页面内置七轮计数，可断网浏览。数据来源为 CAMRAS、Dwingeloo、Astropeiler Stockert、WSRT，按非商业研究用途处理。</div>
 </main>
 <script id="evidence" type="application/json">__EVIDENCE__</script>
 <script>
@@ -168,12 +172,19 @@ function render(){
  "此筛选范围或方向没有单列预设检验。这里只显示配对计数，不能据此认定统计显著或等效。";
  const td=(n,k=0)=>'<td class="'+cls(n)+'">'+signed(n,k)+'</td>';
  const labels=d.first?DATA.priors:DATA.methods;
+ el("historyPanel").hidden=!d.history;
+ el("effects").innerHTML=(d.history||[]).map(key=>{
+  const e=k=>errors[a.indexOf(k)];
+  const saved=e("P"+key)-e(key),joint=e("A")-e(key),anchor=e("PA")-e("P"+key);
+  return '<tr class="'+(key===cand||"P"+key===cand?"selected":"")+'"><td><b>'+key+'</b></td>'+td(saved)+td(joint)+td(anchor)+td(joint-anchor)+'</tr>'
+ }).join("");
  el("methods").innerHTML=a.map((arm,k)=>'<tr class="'+(i===k?"base":j===k?"selected":"")+'"><td><b>'+arm+'</b>　'+labels[arm]+'</td><td>'+fmt(errors[k])+'</td><td>'+pct(errors[k],selected)+'</td>'+td(errors[i]-errors[k])+td((errors[i]-errors[k])*1e6/selected,1)+'</tr>').join("");
  el("segments").innerHTML=ix.map(k=>'<tr><td>'+time(d.keys[k])+'</td><td>'+fmt(weight(k))+'</td><td>'+fmt(counts(k,i))+'</td><td>'+fmt(counts(k,j))+'</td>'+td(focus(k))+td(focus(k)*1e6/weight(k),1)+'</tr>').join("");
  el("note").textContent=d.rate?"同一文件内多次发射先合并。R 前缀逐帧清空跟踪状态，N 后缀省略两个特征的物理网格换算，G 前缀沿用捕获分档保护。":
  d.first?"本轮各方法只调整会话开始的时延功率。":
  "网络冻结，共用 PR-J 跟踪器。F 用最小二乘拟合基于相同特征的仿射权重。"+(a.includes("GCM")?"带 G 的方法仅根据捕获估噪决定是否采用校正。所有单窗组仍使用完整训练日的接收先验。":"");
  const combos=[["A","C","物理残差"],["B","C","直接与残差"],["F","C","网络与仿射"],["CR","C","相同更新步数"],["A","CM","匹配后残差"],["CR","CM","匹配后预训练"],["C01","CM1","单窗迁移"],["CM","GCM","分档保护"]];
+ if(d.history)combos.push(["PC","C","持续更新的收益"],["PA","PC","只预测时的校正"]);
  if(d.rate)combos.push(["RA","A","持续跟踪"],["RC","C","校正与历史"],["CN","C","网格换算"]);
  if(d.first){combos[0][2]="功率先验";combos[1][2]="直接与偏置"}
  el("presets").replaceChildren();

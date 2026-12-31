@@ -1,4 +1,4 @@
-"""离线核对六轮归档。仅读仓库内数据，不申请种子、不读取外部缓存、不重跑接收。"""
+"""离线核对七轮归档。仅读仓库内数据，不申请种子、不读取外部缓存、不重跑接收。"""
 from pathlib import Path
 import os
 import subprocess
@@ -24,7 +24,13 @@ def verify():
                     "from eme_ratecheck.analysis import analyze,read,OUT,check; "
                     "check(analyze()==read(OUT/'stats.json'),'异速率复核不一致')"],
                    cwd=ROOT,env=env,check=True)
-    print("六轮归档均通过逐位记录核验。")
+    print("核对第 7 轮归档",flush=True)
+    subprocess.run([sys.executable,"-B","-c",
+                    "from eme_historycheck.analysis import analyze,read,OUT,check; "
+                    "check(all(analyze(g)==read(OUT/(g+'.stats.json')) for g in ['real','long']),"
+                    "'两种历史的复核不一致')"],
+                   cwd=ROOT,env=env,check=True)
+    print("七轮归档均通过逐位记录核验。")
 
 
 if __name__=="__main__":

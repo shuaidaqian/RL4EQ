@@ -24,7 +24,13 @@ def test_linked_counts():
         assert group["rate"]==r and len(group["keys"])==files
         assert all(k.startswith("20211216T") for k in group["keys"])
         assert not group["tests"]
-    assert len(sets["real"]["arms"])==27
+    assert len(sets["real"]["arms"])==33
+    for field in ("real","long"):
+        d=sets[field]
+        assert d["history"]==["A","B","C","C0","CR","F"]
+        a,_=primary(d)
+        e={name:int(a[:, i].sum()) for i,name in enumerate(d["arms"])}
+        assert e["A"]-e["C"]-e["PA"]+e["PC"]=={"real":1294,"long":112971}[field]
     assert sum(sets["wsrt"]["shared"])==9
     assert [sets["fresh"]["levels"][i] for i in sets["fresh"]["main"]]==[0,5,10,15]
     real=sets["real"]

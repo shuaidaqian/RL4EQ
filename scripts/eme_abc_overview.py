@@ -43,6 +43,10 @@ for k in ("A","B","C","F"):
     NAMES["R"+k]=NAMES[k]+"，逐帧清空跟踪状态"
 
 
+for k in ("A","B","C","C0","CR","F"):
+    NAMES["P"+k]=k+"，仅首帧写入跨帧信道证据"
+
+
 def get(j,name):
     return read(ROOT/f"docs/results/eme_abc0{j}/{name}.json")
 
@@ -122,6 +126,25 @@ def data():
                            s1["arms"],f1["real"],[by_name[k] for k in f1["real"]],s1["real"],
                            first=True,snr=["实发"])
     }
+    # 第七轮使用前几轮相同的计分位，附加首帧后只做预测的列，不扩大样本量。
+    for field in ("long","real"):
+        ref=get(7,field)
+        d=studies[field]
+        check(set(ref["rows"])==set(d["keys"]) and ref["states"]==["joint","anchor"],
+              "两条历史的评分时段不同")
+        loc=[d["arms"].index(k) for k in ref["arms"]]
+        for i,t in enumerate(d["keys"]):
+            full,anchor=ref["rows"][t]["errors"]
+            check(len(d["rows"][i])==len(full)==len(anchor),"历史分档不全")
+            for j,v in enumerate(d["rows"][i]):
+                check([v[z] for z in loc]==full[j],"相同历史的接收结果出现偏差")
+                v.extend(anchor[j])
+        d["arms"].extend(["P"+k for k in ref["arms"]])
+        d["history"]=ref["arms"]
+        d["subtitle"]+=" 第七轮补充首帧后只预测的 P 组，保留各自软尾。"
+        check(np.array(primary(d)[0][:,-len(loc):]).sum(0).tolist()==
+              [get(7,field+".stats")["all"]["all"]["errors"]["anchor"][k] for k in ref["arms"]],
+              "预测路径的累计计数错误")
     # 每种速率单列，先合并同一文件里的多次发射。捕获失败只在研究记录中计数。
     r6=get(6,"stats")
     arms6=get(6,"summary")["arms"]
