@@ -10,11 +10,13 @@ from scripts.eme_abc_overview import DEST, data, get, page, csv_report, primary
 def test_linked_counts():
     info=data()
     sets=info["studies"]
-    assert set(sets)=={"short","real","long","fresh","wsrt","prior","prior_real","rate10","rate20","rate40","score_stockert","score_wsrt"}
+    assert set(sets)=={"short","real","long","fresh","wsrt","prior","prior_real","rate10","rate20","rate40","score_stockert","score_wsrt",
+                       "activation_stockert","activation_wsrt","activation_real"}
     for k,n in (("short",44826624),("real",1512192),("long",215040000),
                 ("fresh",22413312),("wsrt",12582912),("prior",44826624),("prior_real",1512192),
                 ("rate10",470*768),("rate20",47*768),("rate40",672*768),
-                ("score_stockert",44826624),("score_wsrt",9437184)):
+                ("score_stockert",44826624),("score_wsrt",9437184),
+                ("activation_stockert",44826624),("activation_wsrt",9437184),("activation_real",1512192)):
         d=sets[k]
         x,bits=primary(d)
         assert bits.sum()==n and np.min(x)>=0 and np.all(x<=bits[:,None])
@@ -25,6 +27,12 @@ def test_linked_counts():
         assert group["rate"]==r and len(group["keys"])==files
         assert all(k.startswith("20211216T") for k in group["keys"])
         assert not group["tests"]
+    for g in ("stockert","wsrt","real"):
+        d=sets["activation_"+g]
+        assert d["activation"] and len(d["arms"])==27 and len(d["tests"])==(0 if g=="real" else 13)
+        x,_=primary(d)
+        stat=get(9,"stats")[g]["all"]
+        assert x.sum(0).tolist()==[stat["errors"][a] for a in d["arms"]]
     assert len(sets["real"]["arms"])==41
     for site in ("stockert","wsrt"):
         q=sets["score_"+site]

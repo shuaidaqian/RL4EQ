@@ -75,6 +75,10 @@ header svg{opacity:.18}header p{max-width:100%}header>div{padding:28px 2px 40px}
 </section>
 <section><h2>配对结果</h2><ul id="stats" class="stats"></ul><div id="status"></div><p id="test"></p></section>
 </div>
+<section id="activationPanel" hidden><h2>只改变两层隐藏激活，差异有多大？</h2>
+<p class="caption">每行匹配同一训练路线与预算，正值表示带 SiLU 的方法少错。随时段和信噪比更新。</p>
+<div class="scroller"><table><thead><tr><th>路线</th><th>恒等激活错误数</th><th>SiLU 错误数</th><th>单路净减</th><th>校准后净减</th></tr></thead><tbody id="activationRows"></tbody></table></div>
+<p class="note">I 后缀保留三层仿射参数化，训练后可合为一层。T 前缀表示再与 A 作同预算非负软判决组合。两种激活在优化时的梯度不同。</p></section>
 <section id="historyPanel" hidden><h2>把历史收益和校正收益分开</h2>
 <p class="caption">本表固定使用 A 作参照，随上方时段、信噪比切换。每列均为净少错的位数。正值表示改善。</p>
 <div class="scroller"><table><thead><tr><th>方法</th><th>保留历史的收益</th><th>持续时相对 A</th><th>预测时相对 PA</th><th>两项校正收益之差</th></tr></thead><tbody id="effects"></tbody></table></div>
@@ -86,7 +90,7 @@ header svg{opacity:.18}header p{max-width:100%}header>div{padding:28px 2px 40px}
 <details><summary>逐时段结果与计分量</summary><div class="scroller"><table><thead><tr><th id="stamp">记录时刻 UTC</th><th>计分位数</th><th>基准错误</th><th>候选错误</th><th>净减</th><th>每百万位净减</th></tr></thead><tbody id="segments"></tbody></table></div></details>
 <div class="foot">真实 BPSK 分为 2025 年 Stockert 同日六次发射与 2021 年 Dwingeloo 同日三种速率。异速率逐文件汇总。其余回放在实测复信道轨迹上合成载荷和噪声。不同范围可能复用时段，不能相加获得更多独立样本。<br>
 各对照使用相同导频与评分掩码。按位合并 BER 与按日期等权的结果可不同。预设检验以时段为单位，四档同源噪声只算一票。<br>
-页面内置八轮计数，可断网浏览。数据来源为 CAMRAS、Dwingeloo、Astropeiler Stockert、WSRT，按非商业研究用途处理。</div>
+页面内置九轮计数，可断网浏览。数据来源为 CAMRAS、Dwingeloo、Astropeiler Stockert、WSRT，按非商业研究用途处理。</div>
 </main>
 <script id="evidence" type="application/json">__EVIDENCE__</script>
 <script>
@@ -117,8 +121,8 @@ function changeStudy(){
  fill("level",real?[["main","原始录波"]]:[["main","四档合并"],...d.levels.map((n,i)=>[String(i),n+" dB"])],"main");
  const labels=d.first?DATA.priors:DATA.methods;
  const methods=d.arms.map(k=>[k,k+"　"+labels[k]]);
- fill("baseline",methods,"A");
- fill("candidate",methods,d.calibrated&&!real?"TC":id==="wsrt"||id==="fresh"?"CM":"C");
+ fill("baseline",methods,d.activation?"TCRI":"A");
+ fill("candidate",methods,d.activation?"TCR":d.calibrated&&!real?"TC":id==="wsrt"||id==="fresh"?"CM":"C");
  el("description").textContent=d.subtitle;
  el("stamp").textContent=d.rate?"录音文件时间标记（未校时）":"记录时刻 UTC";
  render();
@@ -172,6 +176,12 @@ function render(){
  "此筛选范围或方向没有单列预设检验。这里只显示配对计数，不能据此认定统计显著或等效。";
  const td=(n,k=0)=>'<td class="'+cls(n)+'">'+signed(n,k)+'</td>';
  const labels=d.first?DATA.priors:DATA.methods;
+ el("activationPanel").hidden=!d.activation;
+ el("activationRows").innerHTML=(d.activation?["B","C","B0","C0","BR","CR"]:[]).map(key=>{
+  const e=k=>errors[a.indexOf(k)],id=key+"I";
+  const extra=e(id)-e(key),after=e("T"+id)-e("T"+key);
+  return '<tr><td><b>'+id+' → '+key+'</b></td><td>'+fmt(e(id))+'</td><td>'+fmt(e(key))+'</td>'+td(extra)+td(after)+'</tr>';
+ }).join("");
  el("historyPanel").hidden=!d.history;
  el("effects").innerHTML=(d.history||[]).map(key=>{
   const e=k=>errors[a.indexOf(k)];
@@ -185,6 +195,7 @@ function render(){
  "网络冻结，共用 PR-J 跟踪器。F 用最小二乘拟合基于相同特征的仿射权重。"+(a.includes("GCM")?"带 G 的方法仅根据捕获估噪决定是否采用校正。所有单窗组仍使用完整训练日的接收先验。":"");
  if(d.calibrated)el("note").textContent="T 前缀表示按训练日已知数据位学习的两路非负软判决组合。捕获估噪决定插值权重。F 使用仿射系数。G 前缀为第四轮的固定分档保护。";
  const combos=[["A","C","物理残差"],["B","C","直接与残差"],["F","C","网络与仿射"],["CR","C","相同更新步数"],["A","CM","匹配后残差"],["CR","CM","匹配后预训练"],["C01","CM1","单窗迁移"],["CM","GCM","分档保护"]];
+ if(d.activation)combos.push(["TCRI","TCR","隐藏激活"],["CRI","CR","单路激活"],["TCI","TC","预训练后的激活"],["F","CR","单路仿射"] );
  if(d.calibrated)combos.push(["A","TC","组合收益"],["C","TC","校准增量"],["TF","TCR","实测直训网络"],["TCR","TC","预训练增量"]);
  if(d.history)combos.push(["PC","C","持续更新的收益"],["PA","PC","只预测时的校正"]);
  if(d.rate)combos.push(["RA","A","持续跟踪"],["RC","C","校正与历史"],["CN","C","网格换算"]);

@@ -51,6 +51,11 @@ for k in ("B","C","B0","C0","BR","CR","F","CM"):
     NAMES["T"+k]=k+" 与 A 的软判决，按训练日数据位校准"
 
 
+for k in ("B","C","B0","C0","BR","CR"):
+    NAMES[k+"I"]=k+" 的同深度恒等激活对照"
+    NAMES["T"+k+"I"]=k+"I 与 A 的软判决组合"
+
+
 def get(j,name):
     return read(ROOT/f"docs/results/eme_abc0{j}/{name}.json")
 
@@ -177,6 +182,23 @@ def data():
     r["arms"].extend([k for k in extra["arms"] if k not in r["arms"]])
     check(all(len(v[0])==len(r["arms"]) for v in r["rows"]),"实发接入标定读出失败")
     r["calibrated"]=True
+    # 第九轮同名网络使用新的成对初始化，分开展示，实发是同一批录波。
+    matched=get(9,"stats")
+    for label,place in (("stockert","Stockert 回放"),("wsrt","WSRT 回放"),("real","六段实发")):
+        src=get(9,label)
+        ref=matched[label]
+        target=ref["all"]
+        tests=[]
+        for name,rule in ref.get("tests",{}).items():
+            u,v=name.split("_")
+            tests.append(dict(before=u,after=v,net=target["changes"][name]["net"],wins=rule["wins"],
+                              adjusted=rule["holm"],support=rule["supported"]))
+        totals=dict(bits=target["bits"],errors=[target["errors"][k] for k in src["arms"]])
+        desc="第九轮。三组新初始化，逐对匹配样本、初值和训练步骤。"
+        desc+="沿用同六段实发。" if label=="real" else "独立刺激，每段 192 帧。"
+        d=study(place+" · 激活对照",desc,src["arms"],src["rows"],[r["frames"] for r in src["rows"].values()],
+                totals,tests=tests,snr=["实发"] if label=="real" else BASE,site=label=="wsrt")
+        studies["activation_"+label]=dict(d,activation=True,calibrated=True)
     # 每种速率单列，先合并同一文件里的多次发射。捕获失败只在研究记录中计数。
     r6=get(6,"stats")
     arms6=get(6,"summary")["arms"]
